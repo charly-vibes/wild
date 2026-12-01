@@ -265,7 +265,7 @@ jobs:
             dist/wild_${VERSION}_darwin_amd64.tar.gz \
             dist/wild_${VERSION}_darwin_arm64.tar.gz \
             dist/wild_${VERSION}_windows_amd64.zip \
-            dist/wild_${VERSION}-contract-bundle.tar.gz \
+            dist/wild-${VERSION}-contract-bundle.tar.gz \
             dist/checksums.txt \
             dist/provenance.json
         env:
