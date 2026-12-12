@@ -1,4 +1,7 @@
+plugins = []
+
 [project]
 name = "wild"
-version = "0.1.0"
+version = "2026.11.17"
 description = "Design decisions for Wild; task tracking remains in Beads."
+tool_commit = "5a9a135"
