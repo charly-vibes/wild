@@ -102,6 +102,10 @@ jobs:
           ls -la "$HOME/.ddl/store/openspec/2.1.0/linux-amd64/bin/" 2>&1 || true
           chmod 0755 "$HOME/.ddl/shims/"* 2>/dev/null || true
           "$HOME/.ddl/shims/openspec" --version 2>&1 | head -3 || true
+          # ddl shims specodelic only under its bin name `spk`, but the
+          # corpus gate (tests/test_spec_corpus.py) invokes `specodelic`
+          # directly — provide the alias shim.
+          cp "$HOME/.ddl/shims/spk" "$HOME/.ddl/shims/specodelic"
 
       - name: Run CI pipeline
         run: just ci
