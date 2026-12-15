@@ -95,13 +95,6 @@ jobs:
             ddl install "$t"
           done
           echo "$HOME/.ddl/shims" >> "$GITHUB_PATH"
-          # Diagnostics (DDL-5f0m follow-up): the openspec spawn fails at the
-          # OS level in the ah corpus test — show the shim chain and make sure
-          # the shim mode allows exec.
-          ls -la "$HOME/.ddl/shims/" | sed -n '1,20p'
-          ls -la "$HOME/.ddl/store/openspec/2.1.0/linux-amd64/bin/" 2>&1 || true
-          chmod 0755 "$HOME/.ddl/shims/"* 2>/dev/null || true
-          "$HOME/.ddl/shims/openspec" --version 2>&1 | head -3 || true
           # ddl shims specodelic only under its bin name `spk`, but the
           # corpus gate (tests/test_spec_corpus.py) invokes `specodelic`
           # directly — provide the alias shim.
