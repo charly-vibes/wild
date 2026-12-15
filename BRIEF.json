@@ -6,19 +6,19 @@
   "data": {
     "schema_version": "brief.v1",
     "as_of": "2026-12-15",
-    "generated_at": "2026-12-15T18:48:24.564003695Z",
+    "generated_at": "2026-12-15T18:49:16.259951240Z",
     "sources": [
       {
         "name": "beads",
-        "status": "present",
-        "observed_at": "2026-12-01T14:54:37Z",
-        "staleness": "stale",
-        "detail": null
+        "status": "missing",
+        "observed_at": null,
+        "staleness": "unknown",
+        "detail": ".beads/issues.jsonl does not exist"
       },
       {
         "name": "git",
         "status": "present",
-        "observed_at": "2026-12-15T15:46:53Z",
+        "observed_at": "2026-12-15T18:49:15Z",
         "staleness": "fresh",
         "detail": null
       },
@@ -50,203 +50,18 @@
     },
     "purpose_lite": null,
     "focus": [],
-    "in_flight": [
-      {
-        "id": "wild-cyn",
-        "title": "Adopt kaya: research record as the single source of truth",
-        "status": "open",
-        "priority": 1,
-        "blocked_by": [],
-        "age_days": 20,
-        "reason": null,
-        "confirmed_at": null
-      },
-      {
-        "id": "wild-cyn.5",
-        "title": "kaya record gates: hooks, CI parity, record-lag",
-        "status": "open",
-        "priority": 1,
-        "blocked_by": [],
-        "age_days": 20,
-        "reason": null,
-        "confirmed_at": null
-      },
-      {
-        "id": "wild-cyn.6",
-        "title": "kaya publication: generated dossier in docs + link check",
-        "status": "open",
-        "priority": 1,
-        "blocked_by": [
-          "wild-cyn.5"
-        ],
-        "age_days": 20,
-        "reason": null,
-        "confirmed_at": null
-      },
-      {
-        "id": "wild-cyn.7",
-        "title": "kaya SSOT cutover: versions.ddl.toml pin + duplicate-doc retirement",
-        "status": "open",
-        "priority": 1,
-        "blocked_by": [
-          "wild-cyn.6"
-        ],
-        "age_days": 20,
-        "reason": null,
-        "confirmed_at": null
-      },
-      {
-        "id": "wild-dr2",
-        "title": "Implement Hegel property tests",
-        "status": "open",
-        "priority": 1,
-        "blocked_by": [],
-        "age_days": 29,
-        "reason": null,
-        "confirmed_at": null
-      },
-      {
-        "id": "wild-6fe",
-        "title": "Option A follow-up: typed-receiver facts as extraction inputs",
-        "status": "open",
-        "priority": 2,
-        "blocked_by": [],
-        "age_days": 18,
-        "reason": null,
-        "confirmed_at": null
-      },
-      {
-        "id": "wild-c41",
-        "title": "Authoring-cost study for contract authoring/maintenance",
-        "status": "open",
-        "priority": 2,
-        "blocked_by": [],
-        "age_days": 34,
-        "reason": null,
-        "confirmed_at": null
-      },
-      {
-        "id": "wild-ee4",
-        "title": "tmpfs near-full: /tmp at 18G/25.4G quota after compile-oracle run - Errno 122 risk for next heavy cargo/pytest run",
-        "status": "open",
-        "priority": 2,
-        "blocked_by": [],
-        "age_days": 34,
-        "reason": null,
-        "confirmed_at": null
-      },
-      {
-        "id": "wild-xgd",
-        "title": "ddl: bundle verify + base-contract cache + shadow verdict rendering in upgrade",
-        "status": "in_progress",
-        "priority": 2,
-        "blocked_by": [],
-        "age_days": 62,
-        "reason": null,
-        "confirmed_at": null
-      },
-      {
-        "id": "wild-qe4",
-        "title": "stale wild shim on PATH: bare 'wild' resolves to deleted /tmp/wild-pre; release scripts need WILD_BIN override",
-        "status": "open",
-        "priority": 3,
-        "blocked_by": [],
-        "age_days": 18,
-        "reason": null,
-        "confirmed_at": null
-      },
-      {
-        "id": "wild-77c",
-        "title": "release: bump Node-20 actions to Node-24-compatible versions (checkout@v6, download-artifact@v7) - deprecation warnings in release runs",
-        "status": "open",
-        "priority": 4,
-        "blocked_by": [],
-        "age_days": 18,
-        "reason": null,
-        "confirmed_at": null
-      }
-    ],
-    "blocked": [
-      {
-        "id": "wild-cyn.6",
-        "title": "kaya publication: generated dossier in docs + link check",
-        "status": "open",
-        "priority": 1,
-        "blocked_by": [
-          "wild-cyn.5"
-        ],
-        "age_days": 20,
-        "reason": null,
-        "confirmed_at": null
-      },
-      {
-        "id": "wild-cyn.7",
-        "title": "kaya SSOT cutover: versions.ddl.toml pin + duplicate-doc retirement",
-        "status": "open",
-        "priority": 1,
-        "blocked_by": [
-          "wild-cyn.6"
-        ],
-        "age_days": 20,
-        "reason": null,
-        "confirmed_at": null
-      }
-    ],
-    "next": [
-      {
-        "id": "wild-cyn",
-        "title": "Adopt kaya: research record as the single source of truth",
-        "status": "open",
-        "priority": 1,
-        "blocked_by": [],
-        "age_days": 20,
-        "reason": null,
-        "confirmed_at": null
-      },
-      {
-        "id": "wild-cyn.5",
-        "title": "kaya record gates: hooks, CI parity, record-lag",
-        "status": "open",
-        "priority": 1,
-        "blocked_by": [],
-        "age_days": 20,
-        "reason": null,
-        "confirmed_at": null
-      },
-      {
-        "id": "wild-dr2",
-        "title": "Implement Hegel property tests",
-        "status": "open",
-        "priority": 1,
-        "blocked_by": [],
-        "age_days": 29,
-        "reason": null,
-        "confirmed_at": null
-      },
-      {
-        "id": "wild-6fe",
-        "title": "Option A follow-up: typed-receiver facts as extraction inputs",
-        "status": "open",
-        "priority": 2,
-        "blocked_by": [],
-        "age_days": 18,
-        "reason": null,
-        "confirmed_at": null
-      },
-      {
-        "id": "wild-c41",
-        "title": "Authoring-cost study for contract authoring/maintenance",
-        "status": "open",
-        "priority": 2,
-        "blocked_by": [],
-        "age_days": 34,
-        "reason": null,
-        "confirmed_at": null
-      }
-    ],
+    "in_flight": [],
+    "blocked": [],
+    "next": [],
     "parked": [],
     "needs_retriage": [],
     "recent": [
+      {
+        "sha": "8b96500c8d62db1e48c8e9ec096868261670bee5",
+        "committed_at": "2026-12-15T18:49:15Z",
+        "subject": "chore: fleet pass - ddl 0.15.0, verified bajan/kaya/podras releases, retire versions.ddl.toml, drop unverified escape",
+        "outcome": null
+      },
       {
         "sha": "82bbb09bde241189bfb353f4e48ea143eb43f93d",
         "committed_at": "2026-12-15T15:46:53Z",
@@ -270,36 +85,30 @@
         "committed_at": "2026-12-15T15:31:33Z",
         "subject": "ci: add shim-chain diagnostics + exec-mode guard to the provision step (openspec spawn follow-up)",
         "outcome": null
-      },
-      {
-        "sha": "5e9578e8970fb018d3ff665693bb0c9846e2bb58",
-        "committed_at": "2026-12-15T15:23:37Z",
-        "subject": "chore: bump ddl pin to 0.14.3 (coordinated fleet bump, npm-bind wrapper fix)",
-        "outcome": null
       }
     ],
     "health": {
-      "status": "amber",
-      "basis": "signals",
-      "signals": [
-        {
-          "kind": "orphan_commits",
-          "reason": "10 commits in the 14-day window link no tracker id or open work-item path: 33fb453711efa7f162076184b365c9e27192d231 (ci: add shim-chain diagnostics + exec-mode guard to the provision step (openspec spawn follow-up)); 4c4914c2ab730cc338f1c0fbfb1a69cdb17a6a54 (fix(release): gh release attach matches the bundle's hyphen filename — wild_\\${VERSION}-contract-bundle.tar.gz never matched the script's wild-<version>-... asset; surfaced by ddl's v0.12.0 port hitting the same mismatch (ddl run 46720400304, DDL-eki4)); 5e9578e8970fb018d3ff665693bb0c9846e2bb58 (chore: bump ddl pin to 0.14.3 (coordinated fleet bump, npm-bind wrapper fix)); 6b84d1c0e4d3abbac99e0aef709989678411b3ae (chore(corpus): add scenario bindings tables for specodelic 0.16.0 (pin bump follow-through)); 82bbb09bde241189bfb353f4e48ea143eb43f93d (Merge pull request #1 from charly-vibes/feat/ddl-5f0m-env-rollout); 8d8d1de1737a4ea9246893bf3b1139e7565619ac (chore: declare the tool environment and convert CI to the lock (DDL-5f0m)); 934717fb9495ebfea061ffbe431d88bba0de780b (ci: drop the shim-chain diagnostics — the alias shim was the fix); ac931131547255ed9195a85d435d5be6c748b52b (fix(ci): create ~/.cargo-gates/bin before the lefthook install — the removed cargo-install step implicitly created it); bf6e88b53c25a7d013a0b0c337f9a1fcb0c12848 (ci: provide the specodelic alias shim — ddl installs it only as spk, the corpus gate spawns specodelic); e5294498402456eb50f5cb9fe616039e7b649024 (chore(gates): arm EGRP gates via ddl init --gates (DDL-c0a9.11))"
-        }
-      ],
+      "status": "unknown",
+      "basis": "none",
+      "signals": [],
       "owner": null,
-      "reason": "orphan_commits: 10 commits in the 14-day window link no tracker id or open work-item path: 33fb453711efa7f162076184b365c9e27192d231 (ci: add shim-chain diagnostics + exec-mode guard to the provision step (openspec spawn follow-up)); 4c4914c2ab730cc338f1c0fbfb1a69cdb17a6a54 (fix(release): gh release attach matches the bundle's hyphen filename — wild_\\${VERSION}-contract-bundle.tar.gz never matched the script's wild-<version>-... asset; surfaced by ddl's v0.12.0 port hitting the same mismatch (ddl run 46720400304, DDL-eki4)); 5e9578e8970fb018d3ff665693bb0c9846e2bb58 (chore: bump ddl pin to 0.14.3 (coordinated fleet bump, npm-bind wrapper fix)); 6b84d1c0e4d3abbac99e0aef709989678411b3ae (chore(corpus): add scenario bindings tables for specodelic 0.16.0 (pin bump follow-through)); 82bbb09bde241189bfb353f4e48ea143eb43f93d (Merge pull request #1 from charly-vibes/feat/ddl-5f0m-env-rollout); 8d8d1de1737a4ea9246893bf3b1139e7565619ac (chore: declare the tool environment and convert CI to the lock (DDL-5f0m)); 934717fb9495ebfea061ffbe431d88bba0de780b (ci: drop the shim-chain diagnostics — the alias shim was the fix); ac931131547255ed9195a85d435d5be6c748b52b (fix(ci): create ~/.cargo-gates/bin before the lefthook install — the removed cargo-install step implicitly created it); bf6e88b53c25a7d013a0b0c337f9a1fcb0c12848 (ci: provide the specodelic alias shim — ddl installs it only as spk, the corpus gate spawns specodelic); e5294498402456eb50f5cb9fe616039e7b649024 (chore(gates): arm EGRP gates via ddl init --gates (DDL-c0a9.11))"
+      "reason": null
     },
     "truncation": {
       "applied": true,
       "omitted_counts": {
-        "next": 3,
         "recent": 195
       }
     },
-    "head_sha": "82bbb09bde241189bfb353f4e48ea143eb43f93d",
-    "source_hash": "09d485c29cb42786f8f6f885c29a6003a179f9c925a43a70ebdb2107f5c46962",
-    "warnings": []
+    "head_sha": "8b96500c8d62db1e48c8e9ec096868261670bee5",
+    "source_hash": "6e9c223911f9fcadf627d37d0c2e0f761ab1194ad7a79e1df33014e02637bab5",
+    "warnings": [
+      {
+        "source": "beads",
+        "code": "beads_missing",
+        "detail": "missing .beads/issues.jsonl"
+      }
+    ]
   },
   "warnings": [],
   "hints": [],
