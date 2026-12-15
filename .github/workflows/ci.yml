@@ -50,6 +50,7 @@ jobs:
       # likewise outside the declared environment.
       - name: Install lefthook (unmanaged, pinned)
         run: |
+          mkdir -p "$HOME/.cargo-gates/bin"
           tmp=$(mktemp -d)
           curl -fsSL "https://github.com/evilmartians/lefthook/releases/download/v1.13.6/lefthook_1.13.6_Linux_x86_64.gz" \
             | gunzip > "$HOME/.cargo-gates/bin/lefthook"
