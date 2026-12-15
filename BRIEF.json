@@ -1,12 +1,12 @@
 {
   "ok": true,
   "envelope_version": "0.1",
-  "cli_version": "0.4.0",
+  "cli_version": "0.5.0",
   "envelope_kind": "ok",
   "data": {
     "schema_version": "brief.v1",
-    "as_of": "2026-12-12",
-    "generated_at": "2026-12-12T14:23:25.083263718Z",
+    "as_of": "2026-12-15",
+    "generated_at": "2026-12-15T18:48:24.564003695Z",
     "sources": [
       {
         "name": "beads",
@@ -18,15 +18,15 @@
       {
         "name": "git",
         "status": "present",
-        "observed_at": "2026-12-01T20:17:04Z",
-        "staleness": "stale",
+        "observed_at": "2026-12-15T15:46:53Z",
+        "staleness": "fresh",
         "detail": null
       },
       {
         "name": "openspec",
         "status": "present",
-        "observed_at": "2026-11-27T23:21:19.285382463Z",
-        "staleness": "stale",
+        "observed_at": "2026-12-15T14:52:58Z",
+        "staleness": "fresh",
         "detail": null
       },
       {
@@ -57,7 +57,7 @@
         "status": "open",
         "priority": 1,
         "blocked_by": [],
-        "age_days": 17,
+        "age_days": 20,
         "reason": null,
         "confirmed_at": null
       },
@@ -67,7 +67,7 @@
         "status": "open",
         "priority": 1,
         "blocked_by": [],
-        "age_days": 17,
+        "age_days": 20,
         "reason": null,
         "confirmed_at": null
       },
@@ -79,7 +79,7 @@
         "blocked_by": [
           "wild-cyn.5"
         ],
-        "age_days": 17,
+        "age_days": 20,
         "reason": null,
         "confirmed_at": null
       },
@@ -91,7 +91,7 @@
         "blocked_by": [
           "wild-cyn.6"
         ],
-        "age_days": 17,
+        "age_days": 20,
         "reason": null,
         "confirmed_at": null
       },
@@ -101,7 +101,7 @@
         "status": "open",
         "priority": 1,
         "blocked_by": [],
-        "age_days": 26,
+        "age_days": 29,
         "reason": null,
         "confirmed_at": null
       },
@@ -111,7 +111,7 @@
         "status": "open",
         "priority": 2,
         "blocked_by": [],
-        "age_days": 15,
+        "age_days": 18,
         "reason": null,
         "confirmed_at": null
       },
@@ -121,7 +121,7 @@
         "status": "open",
         "priority": 2,
         "blocked_by": [],
-        "age_days": 31,
+        "age_days": 34,
         "reason": null,
         "confirmed_at": null
       },
@@ -131,7 +131,7 @@
         "status": "open",
         "priority": 2,
         "blocked_by": [],
-        "age_days": 31,
+        "age_days": 34,
         "reason": null,
         "confirmed_at": null
       },
@@ -141,7 +141,7 @@
         "status": "in_progress",
         "priority": 2,
         "blocked_by": [],
-        "age_days": 59,
+        "age_days": 62,
         "reason": null,
         "confirmed_at": null
       },
@@ -151,7 +151,7 @@
         "status": "open",
         "priority": 3,
         "blocked_by": [],
-        "age_days": 15,
+        "age_days": 18,
         "reason": null,
         "confirmed_at": null
       },
@@ -161,7 +161,7 @@
         "status": "open",
         "priority": 4,
         "blocked_by": [],
-        "age_days": 15,
+        "age_days": 18,
         "reason": null,
         "confirmed_at": null
       }
@@ -175,7 +175,7 @@
         "blocked_by": [
           "wild-cyn.5"
         ],
-        "age_days": 17,
+        "age_days": 20,
         "reason": null,
         "confirmed_at": null
       },
@@ -187,7 +187,7 @@
         "blocked_by": [
           "wild-cyn.6"
         ],
-        "age_days": 17,
+        "age_days": 20,
         "reason": null,
         "confirmed_at": null
       }
@@ -199,7 +199,7 @@
         "status": "open",
         "priority": 1,
         "blocked_by": [],
-        "age_days": 17,
+        "age_days": 20,
         "reason": null,
         "confirmed_at": null
       },
@@ -209,7 +209,7 @@
         "status": "open",
         "priority": 1,
         "blocked_by": [],
-        "age_days": 17,
+        "age_days": 20,
         "reason": null,
         "confirmed_at": null
       },
@@ -219,7 +219,7 @@
         "status": "open",
         "priority": 1,
         "blocked_by": [],
-        "age_days": 26,
+        "age_days": 29,
         "reason": null,
         "confirmed_at": null
       },
@@ -229,7 +229,7 @@
         "status": "open",
         "priority": 2,
         "blocked_by": [],
-        "age_days": 15,
+        "age_days": 18,
         "reason": null,
         "confirmed_at": null
       },
@@ -239,7 +239,7 @@
         "status": "open",
         "priority": 2,
         "blocked_by": [],
-        "age_days": 31,
+        "age_days": 34,
         "reason": null,
         "confirmed_at": null
       }
@@ -248,33 +248,33 @@
     "needs_retriage": [],
     "recent": [
       {
-        "sha": "4c4914c2ab730cc338f1c0fbfb1a69cdb17a6a54",
-        "committed_at": "2026-12-01T20:17:04Z",
-        "subject": "fix(release): gh release attach matches the bundle's hyphen filename — wild_\\${VERSION}-contract-bundle.tar.gz never matched the script's wild-<version>-... asset; surfaced by ddl's v0.12.0 port hitting the same mismatch (ddl run 46720400304, DDL-eki4)",
+        "sha": "82bbb09bde241189bfb353f4e48ea143eb43f93d",
+        "committed_at": "2026-12-15T15:46:53Z",
+        "subject": "Merge pull request #1 from charly-vibes/feat/ddl-5f0m-env-rollout",
         "outcome": null
       },
       {
-        "sha": "cc360b790fe12076a91e4a6e51b2a96e0481f177",
-        "committed_at": "2026-12-01T14:55:13Z",
-        "subject": "beads: record wild-twd ddl-side landing (PR #122, branch dfc490e)",
+        "sha": "934717fb9495ebfea061ffbe431d88bba0de780b",
+        "committed_at": "2026-12-15T15:42:21Z",
+        "subject": "ci: drop the shim-chain diagnostics — the alias shim was the fix",
         "outcome": null
       },
       {
-        "sha": "315685a26828c9426839be0e99272940fe90888e",
-        "committed_at": "2026-11-28T00:09:39Z",
-        "subject": "style: fix remaining clippy warnings",
+        "sha": "bf6e88b53c25a7d013a0b0c337f9a1fcb0c12848",
+        "committed_at": "2026-12-15T15:37:19Z",
+        "subject": "ci: provide the specodelic alias shim — ddl installs it only as spk, the corpus gate spawns specodelic",
         "outcome": null
       },
       {
-        "sha": "c6271293b72dab6d1fe7a1362d8ee9711ffbc309",
-        "committed_at": "2026-11-28T00:02:30Z",
-        "subject": "style: rustfmt reflows from finished sessions + cv assessment docs",
+        "sha": "33fb453711efa7f162076184b365c9e27192d231",
+        "committed_at": "2026-12-15T15:31:33Z",
+        "subject": "ci: add shim-chain diagnostics + exec-mode guard to the provision step (openspec spawn follow-up)",
         "outcome": null
       },
       {
-        "sha": "dc0353e4159457649ece34f2a924d38359fb9d26",
-        "committed_at": "2026-11-27T23:32:24Z",
-        "subject": "docs(pipeline): quality ledger and gate-fix record for widen run",
+        "sha": "5e9578e8970fb018d3ff665693bb0c9846e2bb58",
+        "committed_at": "2026-12-15T15:23:37Z",
+        "subject": "chore: bump ddl pin to 0.14.3 (coordinated fleet bump, npm-bind wrapper fix)",
         "outcome": null
       }
     ],
@@ -284,11 +284,11 @@
       "signals": [
         {
           "kind": "orphan_commits",
-          "reason": "3 commits in the 14-day window link no tracker id or open work-item path: 315685a26828c9426839be0e99272940fe90888e (style: fix remaining clippy warnings); 4c4914c2ab730cc338f1c0fbfb1a69cdb17a6a54 (fix(release): gh release attach matches the bundle's hyphen filename — wild_\\${VERSION}-contract-bundle.tar.gz never matched the script's wild-<version>-... asset; surfaced by ddl's v0.12.0 port hitting the same mismatch (ddl run 46720400304, DDL-eki4)); c6271293b72dab6d1fe7a1362d8ee9711ffbc309 (style: rustfmt reflows from finished sessions + cv assessment docs)"
+          "reason": "10 commits in the 14-day window link no tracker id or open work-item path: 33fb453711efa7f162076184b365c9e27192d231 (ci: add shim-chain diagnostics + exec-mode guard to the provision step (openspec spawn follow-up)); 4c4914c2ab730cc338f1c0fbfb1a69cdb17a6a54 (fix(release): gh release attach matches the bundle's hyphen filename — wild_\\${VERSION}-contract-bundle.tar.gz never matched the script's wild-<version>-... asset; surfaced by ddl's v0.12.0 port hitting the same mismatch (ddl run 46720400304, DDL-eki4)); 5e9578e8970fb018d3ff665693bb0c9846e2bb58 (chore: bump ddl pin to 0.14.3 (coordinated fleet bump, npm-bind wrapper fix)); 6b84d1c0e4d3abbac99e0aef709989678411b3ae (chore(corpus): add scenario bindings tables for specodelic 0.16.0 (pin bump follow-through)); 82bbb09bde241189bfb353f4e48ea143eb43f93d (Merge pull request #1 from charly-vibes/feat/ddl-5f0m-env-rollout); 8d8d1de1737a4ea9246893bf3b1139e7565619ac (chore: declare the tool environment and convert CI to the lock (DDL-5f0m)); 934717fb9495ebfea061ffbe431d88bba0de780b (ci: drop the shim-chain diagnostics — the alias shim was the fix); ac931131547255ed9195a85d435d5be6c748b52b (fix(ci): create ~/.cargo-gates/bin before the lefthook install — the removed cargo-install step implicitly created it); bf6e88b53c25a7d013a0b0c337f9a1fcb0c12848 (ci: provide the specodelic alias shim — ddl installs it only as spk, the corpus gate spawns specodelic); e5294498402456eb50f5cb9fe616039e7b649024 (chore(gates): arm EGRP gates via ddl init --gates (DDL-c0a9.11))"
         }
       ],
       "owner": null,
-      "reason": "orphan_commits: 3 commits in the 14-day window link no tracker id or open work-item path: 315685a26828c9426839be0e99272940fe90888e (style: fix remaining clippy warnings); 4c4914c2ab730cc338f1c0fbfb1a69cdb17a6a54 (fix(release): gh release attach matches the bundle's hyphen filename — wild_\\${VERSION}-contract-bundle.tar.gz never matched the script's wild-<version>-... asset; surfaced by ddl's v0.12.0 port hitting the same mismatch (ddl run 46720400304, DDL-eki4)); c6271293b72dab6d1fe7a1362d8ee9711ffbc309 (style: rustfmt reflows from finished sessions + cv assessment docs)"
+      "reason": "orphan_commits: 10 commits in the 14-day window link no tracker id or open work-item path: 33fb453711efa7f162076184b365c9e27192d231 (ci: add shim-chain diagnostics + exec-mode guard to the provision step (openspec spawn follow-up)); 4c4914c2ab730cc338f1c0fbfb1a69cdb17a6a54 (fix(release): gh release attach matches the bundle's hyphen filename — wild_\\${VERSION}-contract-bundle.tar.gz never matched the script's wild-<version>-... asset; surfaced by ddl's v0.12.0 port hitting the same mismatch (ddl run 46720400304, DDL-eki4)); 5e9578e8970fb018d3ff665693bb0c9846e2bb58 (chore: bump ddl pin to 0.14.3 (coordinated fleet bump, npm-bind wrapper fix)); 6b84d1c0e4d3abbac99e0aef709989678411b3ae (chore(corpus): add scenario bindings tables for specodelic 0.16.0 (pin bump follow-through)); 82bbb09bde241189bfb353f4e48ea143eb43f93d (Merge pull request #1 from charly-vibes/feat/ddl-5f0m-env-rollout); 8d8d1de1737a4ea9246893bf3b1139e7565619ac (chore: declare the tool environment and convert CI to the lock (DDL-5f0m)); 934717fb9495ebfea061ffbe431d88bba0de780b (ci: drop the shim-chain diagnostics — the alias shim was the fix); ac931131547255ed9195a85d435d5be6c748b52b (fix(ci): create ~/.cargo-gates/bin before the lefthook install — the removed cargo-install step implicitly created it); bf6e88b53c25a7d013a0b0c337f9a1fcb0c12848 (ci: provide the specodelic alias shim — ddl installs it only as spk, the corpus gate spawns specodelic); e5294498402456eb50f5cb9fe616039e7b649024 (chore(gates): arm EGRP gates via ddl init --gates (DDL-c0a9.11))"
     },
     "truncation": {
       "applied": true,
@@ -297,8 +297,8 @@
         "recent": 195
       }
     },
-    "head_sha": "4c4914c2ab730cc338f1c0fbfb1a69cdb17a6a54",
-    "source_hash": "a321a30b69e9ebf5cf63bc6c0b09c6dcaf4639e6650355d50079bfbaaa710546",
+    "head_sha": "82bbb09bde241189bfb353f4e48ea143eb43f93d",
+    "source_hash": "09d485c29cb42786f8f6f885c29a6003a179f9c925a43a70ebdb2107f5c46962",
     "warnings": []
   },
   "warnings": [],
