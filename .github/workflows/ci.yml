@@ -89,10 +89,8 @@ jobs:
             ddl install "$t"
           done
           echo "$HOME/.ddl/shims" >> "$GITHUB_PATH"
-          # ddl shims specodelic only under its bin name `spk`, but the
-          # corpus gate (tests/test_spec_corpus.py) invokes `specodelic`
-          # directly — provide the alias shim.
-          cp "$HOME/.ddl/shims/spk" "$HOME/.ddl/shims/specodelic"
+          # ddl >= 0.15.0 installs BOTH shim names (spk + specodelic) —
+          # the manual alias shim this step used to create is native now.
 
       - name: Run CI pipeline
         run: just ci
