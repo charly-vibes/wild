@@ -1,0 +1,25 @@
+# Declared tool environment — exact versions only.
+# Edit deliberately; `ddl sync` applies it.
+#
+# The 11 fleet pins are imported from the fleet pins (charly-vibes/
+# dulce-de-leche serves fleet-pins.toml from its own .ddl/tools.toml;
+# docs.yml republishes on every main push). The two extra rows are wild's
+# repo-local gate tools (`ah`/espectacular and `specodelic`), kept at the
+# versions wild's CI already installs — they are not fleet pins.
+# Supersedes versions.ddl.toml as the CI source (Standardization §4 as
+# amended by DDL-5e98.1.12) — DDL-5f0m rollout.
+
+[tools]
+ah = "0.13.0"
+bajan = "0.1.0"
+bd = "1.3.4"
+ddl = "0.14.2"
+dont = "0.2.2"
+kaya = "0.4.1"
+openspec = "2.1.0"
+podras = "0.3.0"
+pretender = "0.12.0"
+sad = "0.2.0"
+specodelic = "0.16.0"
+testaruda = "0.5.11"
+wai = "2026.11.17"
