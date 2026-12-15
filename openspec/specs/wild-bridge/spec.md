@@ -254,3 +254,9 @@ The design corpus SHALL expose this capability's constraints as normative, self-
 - **THEN** every constraint has a corresponding rule and acceptance case
 - **AND** both referenced files exist and the schema is valid JSON Schema draft 2020-12
 - **AND** this capability is discoverable by strict OpenSpec validation
+
+## Scenario bindings
+
+| id | status | given | on | asserts | verifies |
+|----|--------|-------|----|---------|----------|
+| wild-bridge-design-is-self-contained | confirmed | [[wild.bridge.break_found]] | [[wild.bridge.draft_adapter]] | [[wild.bridge.consumer_migrated]] | [[wild.bridge.break_requires_adapter]] |

@@ -379,3 +379,15 @@ The system SHALL satisfy `conveys_forwarding_scoped` as defined in the Constrain
 - **WHEN** the `scoped_substitution` check runs
 - **THEN** the refusal lists the newly introduced required input exactly as without the clause
 
+
+## Scenario bindings
+
+| id | status | given | on | asserts | verifies |
+|----|--------|-------|----|---------|----------|
+| wild-compose-design-is-self-contained | confirmed | [[wild.compose.demanded]] | [[wild.compose.resolve]] | [[wild.compose.refused]] | [[wild.compose.assembly_is_bindings]] |
+| new-provider-dependency-is-not-hidden-by-demand-restriction | confirmed | [[wild.compose.demanded]] | [[wild.compose.certify]] | [[wild.compose.refused]] | [[wild.compose.binding_well_formed]] |
+| unknown-dependency-remains-visible | confirmed | [[wild.compose.demanded]] | [[wild.compose.verify]] | [[wild.compose.refused]] | [[wild.compose.required_slots_bound]] |
+| local-pin-does-not-claim-newest-lineage-tip | confirmed | [[wild.compose.demanded]] | [[wild.compose.flag_boundary]] | [[wild.compose.refused]] | [[wild.compose.substitution_preserves_assembly]] |
+| conveyed-slot-is-claimed-not-rejected | confirmed | [[wild.compose.demanded]] | [[wild.compose.bridge]] | [[wild.compose.refused]] | [[wild.compose.scoped_substitution]] |
+| undeclared-unknown-slot-is-still-refused | confirmed | [[wild.compose.demanded]] | [[wild.compose.refuse_unbound]] | [[wild.compose.refused]] | [[wild.compose.conveys_forwarding_scoped]] |
+| conveyance-never-hides-newly-introduced-required-inputs | confirmed | [[wild.compose.demanded]] | [[wild.compose.refuse_invalid]] | [[wild.compose.refused]] | [[wild.compose.resolution_by_lineage]] |

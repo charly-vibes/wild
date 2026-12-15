@@ -292,3 +292,14 @@ The system SHALL satisfy `absence_observed_at_runtime` as defined in the Constra
 - **WHEN** absence of the input is observed by canary or replayed traffic
 - **THEN** the absence is recorded as tier-3 scoped evidence while the static verdict kinds and structural results remain unchanged
 
+
+## Scenario bindings
+
+| id | status | given | on | asserts | verifies |
+|----|--------|-------|----|---------|----------|
+| wild-tiers-design-is-self-contained | confirmed | [[wild.tiers.draft]] | [[wild.tiers.identify]] | [[wild.tiers.rejected]] | [[wild.tiers.fail_fast_ordering]] |
+| candidate-edits-its-own-judge | confirmed | [[wild.tiers.draft]] | [[wild.tiers.shape_check]] | [[wild.tiers.rejected]] | [[wild.tiers.exact_tiers_pure]] |
+| authorized-bug-fix-changes-an-old-obligation | confirmed | [[wild.tiers.draft]] | [[wild.tiers.law_check]] | [[wild.tiers.rejected]] | [[wild.tiers.verdict_lattice]] |
+| same-contract-but-changed-implementation | confirmed | [[wild.tiers.draft]] | [[wild.tiers.publish]] | [[wild.tiers.rejected]] | [[wild.tiers.policy_names_min_tier]] |
+| unsupported-law-isolation | confirmed | [[wild.tiers.draft]] | [[wild.tiers.observe]] | [[wild.tiers.rejected]] | [[wild.tiers.rejection_explains]] |
+| absence-is-tier-3-evidence-not-a-static-verdict | confirmed | [[wild.tiers.draft]] | [[wild.tiers.attest]] | [[wild.tiers.rejected]] | [[wild.tiers.laws_cumulative]] |

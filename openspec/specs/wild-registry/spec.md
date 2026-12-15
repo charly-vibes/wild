@@ -334,3 +334,18 @@ The design corpus SHALL expose this capability's constraints as normative, self-
 - **THEN** every constraint has a corresponding rule and acceptance case
 - **AND** both referenced files exist and the schema is valid JSON Schema draft 2020-12
 - **AND** this capability is discoverable by strict OpenSpec validation
+
+## Scenario bindings
+
+| id | status | given | on | asserts | verifies |
+|----|--------|-------|----|---------|----------|
+| declared-bump-added-only-minor | confirmed | [[wild.registry.submitted]] | [[wild.registry.sign]] | [[wild.registry.retracted]] | [[wild.registry.registry_append_only]] |
+| declared-bump-revocation-major | confirmed | [[wild.registry.submitted]] | [[wild.registry.append]] | [[wild.registry.retracted]] | [[wild.registry.consistency_proofs]] |
+| declared-bump-rename-major | confirmed | [[wild.registry.submitted]] | [[wild.registry.advise]] | [[wild.registry.retracted]] | [[wild.registry.signature_required]] |
+| declared-bump-aggregates-changes | confirmed | [[wild.registry.submitted]] | [[wild.registry.retract]] | [[wild.registry.retracted]] | [[wild.registry.namespace_ownership]] |
+| declared-bump-row-only-patch | confirmed | [[wild.registry.submitted]] | [[wild.registry.sign]] | [[wild.registry.retracted]] | [[wild.registry.key_rotation_signed]] |
+| declared-bump-empty-delta-patch | confirmed | [[wild.registry.submitted]] | [[wild.registry.append]] | [[wild.registry.retracted]] | [[wild.registry.lock_pins_hashes]] |
+| declared-bump-missing-base-unknown | confirmed | [[wild.registry.submitted]] | [[wild.registry.advise]] | [[wild.registry.retracted]] | [[wild.registry.sidecar_binds_artifact_digest]] |
+| bump-override-raise-records-reason | confirmed | [[wild.registry.submitted]] | [[wild.registry.retract]] | [[wild.registry.retracted]] | [[wild.registry.ecosystem_untouched]] |
+| bump-override-lowering-refused | confirmed | [[wild.registry.submitted]] | [[wild.registry.sign]] | [[wild.registry.retracted]] | [[wild.registry.advisories_never_delete]] |
+| wild-registry-design-is-self-contained | confirmed | [[wild.registry.submitted]] | [[wild.registry.append]] | [[wild.registry.retracted]] | [[wild.registry.retraction_only_experimental]] |
