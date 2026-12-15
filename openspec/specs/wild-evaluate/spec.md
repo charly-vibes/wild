@@ -177,3 +177,20 @@ The design corpus SHALL expose this capability's constraints as normative, self-
 - **THEN** every constraint has a corresponding rule and acceptance case and all local references resolve
 
 
+
+## Scenario bindings
+
+| id | status | given | on | asserts | verifies |
+|----|--------|-------|----|---------|----------|
+| candidate-cannot-read-its-oracle | confirmed | [[wild.evaluate.registered]] | [[wild.evaluate.execute]] | [[wild.evaluate.summarized]] | [[wild.evaluate.oracle_isolation]] |
+| requested-and-graded-artifacts-differ | confirmed | [[wild.evaluate.registered]] | [[wild.evaluate.summarize]] | [[wild.evaluate.summarized]] | [[wild.evaluate.equal_arms_enforcement]] |
+| missing-margins-prevent-confirmatory-claims | confirmed | [[wild.evaluate.registered]] | [[wild.evaluate.execute]] | [[wild.evaluate.summarized]] | [[wild.evaluate.real_range_strata]] |
+| baseline-can-attempt-the-same-major-update | confirmed | [[wild.evaluate.registered]] | [[wild.evaluate.summarize]] | [[wild.evaluate.summarized]] | [[wild.evaluate.denominators_exact]] |
+| deleted-accepted-check-does-not-disappear | confirmed | [[wild.evaluate.registered]] | [[wild.evaluate.execute]] | [[wild.evaluate.summarized]] | [[wild.evaluate.oracle_isolation]] |
+| range-barrier-is-actually-overcome | confirmed | [[wild.evaluate.registered]] | [[wild.evaluate.summarize]] | [[wild.evaluate.summarized]] | [[wild.evaluate.equal_arms_enforcement]] |
+| unsupported-dynamic-usage-is-retained | confirmed | [[wild.evaluate.registered]] | [[wild.evaluate.execute]] | [[wild.evaluate.summarized]] | [[wild.evaluate.real_range_strata]] |
+| six-candidate-confusion-table | confirmed | [[wild.evaluate.registered]] | [[wild.evaluate.summarize]] | [[wild.evaluate.summarized]] | [[wild.evaluate.denominators_exact]] |
+| ineligible-and-unresolved-cases-remain-visible | confirmed | [[wild.evaluate.registered]] | [[wild.evaluate.execute]] | [[wild.evaluate.summarized]] | [[wild.evaluate.oracle_isolation]] |
+| no-delivered-update | confirmed | [[wild.evaluate.registered]] | [[wild.evaluate.summarize]] | [[wild.evaluate.summarized]] | [[wild.evaluate.equal_arms_enforcement]] |
+| multiple-attempts-do-not-inflate-completion | confirmed | [[wild.evaluate.registered]] | [[wild.evaluate.execute]] | [[wild.evaluate.summarized]] | [[wild.evaluate.real_range_strata]] |
+| wild-evaluate-design-is-self-contained | confirmed | [[wild.evaluate.registered]] | [[wild.evaluate.summarize]] | [[wild.evaluate.summarized]] | [[wild.evaluate.denominators_exact]] |

@@ -411,3 +411,19 @@ A record or sum declared with `open: false` SHALL carry a non-empty `closed_reas
 - **GIVEN** a published revision with a record or sum declared `open: false` and a non-empty `closed_reason`
 - **WHEN** a candidate changes only that `closed_reason` text (or flips `open`)
 - **THEN** the candidate is not an accretion — the change is a break and must start a new lineage, because `closed_reason` is part of the canonical form and immutable within its lineage
+
+## Scenario bindings
+
+| id | status | given | on | asserts | verifies |
+|----|--------|-------|----|---------|----------|
+| prototype-accretion-pipeline-reports-round-1-verdicts | confirmed | [[wild.core.drafted]] | [[wild.core.canonicalize]] | [[wild.core.rejected]] | [[wild.core.identity_content_addressed]] |
+| wild-core-design-is-self-contained | confirmed | [[wild.core.drafted]] | [[wild.core.identify]] | [[wild.core.rejected]] | [[wild.core.canonical_form_stable]] |
+| fallible-absence-is-a-handled-value-outcome | confirmed | [[wild.core.drafted]] | [[wild.core.accrete]] | [[wild.core.rejected]] | [[wild.core.hash_algorithm_in_identity]] |
+| clause-direction-is-accretion-then-break | confirmed | [[wild.core.drafted]] | [[wild.core.break]] | [[wild.core.rejected]] | [[wild.core.lineage_name_versionless]] |
+| fallible-slots-stay-in-closure-validation | confirmed | [[wild.core.drafted]] | [[wild.core.reject]] | [[wild.core.rejected]] | [[wild.core.name_meaning_immutable]] |
+| omitted-open-resolves-open | confirmed | [[wild.core.drafted]] | [[wild.core.canonicalize]] | [[wild.core.rejected]] | [[wild.core.slot_shapes_closed]] |
+| omitted-open-and-explicit-true-are-distinct-ids-that-accrete | confirmed | [[wild.core.drafted]] | [[wild.core.identify]] | [[wild.core.rejected]] | [[wild.core.accretion_monotone]] |
+| explicit-declarations-keep-their-semantics | confirmed | [[wild.core.drafted]] | [[wild.core.accrete]] | [[wild.core.rejected]] | [[wild.core.polarity_openness_declared]] |
+| unjustified-closure-rejected | confirmed | [[wild.core.drafted]] | [[wild.core.break]] | [[wild.core.rejected]] | [[wild.core.limits_are_slots]] |
+| justified-closure-keeps-the-break-rules | confirmed | [[wild.core.drafted]] | [[wild.core.reject]] | [[wild.core.rejected]] | [[wild.core.defaults_are_slots]] |
+| editing-a-closure-justification-is-a-break | confirmed | [[wild.core.drafted]] | [[wild.core.canonicalize]] | [[wild.core.rejected]] | [[wild.core.opaque_is_frozen]] |

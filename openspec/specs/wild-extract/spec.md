@@ -378,3 +378,36 @@ Enum-variant demand paths SHALL resolve as supported demand when the variant is 
 - **WHEN** extraction runs
 - **THEN** the report retains the incomplete-demand gap naming each path and refuses scoped acceptance with Unknown structural assurance
 
+
+## Scenario bindings
+
+| id | status | given | on | asserts | verifies |
+|----|--------|-------|----|---------|----------|
+| wild-extract-design-is-self-contained | confirmed | [[wild.extract.source_read]] | [[wild.extract.parse]] | [[wild.extract.failed]] | [[wild.extract.extractor_contract]] |
+| repeated-extraction-and-formatting | confirmed | [[wild.extract.source_read]] | [[wild.extract.map]] | [[wild.extract.failed]] | [[wild.extract.law_harness]] |
+| generated-export-cannot-disappear | confirmed | [[wild.extract.source_read]] | [[wild.extract.report]] | [[wild.extract.failed]] | [[wild.extract.extraction_total]] |
+| changed-build-input-requires-new-extraction | confirmed | [[wild.extract.source_read]] | [[wild.extract.fail_read]] | [[wild.extract.failed]] | [[wild.extract.extractor_deterministic]] |
+| text-taking-public-functions-become-genuine-slots | confirmed | [[wild.extract.source_read]] | [[wild.extract.fail_parse]] | [[wild.extract.failed]] | [[wild.extract.extractor_isolated]] |
+| mutable-and-bare-text-stays-unsupported | confirmed | [[wild.extract.source_read]] | [[wild.extract.fail_map]] | [[wild.extract.failed]] | [[wild.extract.ir_versioned]] |
+| public-enum-variants-become-named-slots | confirmed | [[wild.extract.source_read]] | [[wild.extract.parse]] | [[wild.extract.failed]] | [[wild.extract.data_plane_extractors]] |
+| trait-impls-and-restricted-impl-items-are-disclosed-per-construct | confirmed | [[wild.extract.source_read]] | [[wild.extract.map]] | [[wild.extract.failed]] | [[wild.extract.ecosystems_pluggable]] |
+| used-and-unused-removals-differ | confirmed | [[wild.extract.source_read]] | [[wild.extract.report]] | [[wild.extract.failed]] | [[wild.extract.extractor_coverage_reported]] |
+| hidden-usage-blocks-a-scoped-claim | confirmed | [[wild.extract.source_read]] | [[wild.extract.fail_read]] | [[wild.extract.failed]] | [[wild.extract.failure_reported]] |
+| argument-confined-std-macro-does-not-block-a-scoped-claim | confirmed | [[wild.extract.source_read]] | [[wild.extract.fail_parse]] | [[wild.extract.failed]] | [[wild.extract.extractor_noise_reported]] |
+| demands-inside-supported-macro-arguments-are-recorded | confirmed | [[wild.extract.source_read]] | [[wild.extract.fail_map]] | [[wild.extract.failed]] | [[wild.extract.extractor_contract]] |
+| unsupported-macro-remains-disclosed | confirmed | [[wild.extract.source_read]] | [[wild.extract.parse]] | [[wild.extract.failed]] | [[wild.extract.law_harness]] |
+| format-args-does-not-block-a-scoped-claim | confirmed | [[wild.extract.source_read]] | [[wild.extract.map]] | [[wild.extract.failed]] | [[wild.extract.extraction_total]] |
+| demands-inside-format-args-arguments-are-recorded | confirmed | [[wild.extract.source_read]] | [[wild.extract.report]] | [[wild.extract.failed]] | [[wild.extract.extractor_deterministic]] |
+| demands-inside-format-args-named-argument-values-are-recorded | confirmed | [[wild.extract.source_read]] | [[wild.extract.fail_read]] | [[wild.extract.failed]] | [[wild.extract.extractor_isolated]] |
+| format-capture-naming-a-provider-item-is-disclosed | confirmed | [[wild.extract.source_read]] | [[wild.extract.fail_parse]] | [[wild.extract.failed]] | [[wild.extract.ir_versioned]] |
+| resolved-method-call-becomes-supported-demand | confirmed | [[wild.extract.source_read]] | [[wild.extract.fail_map]] | [[wild.extract.failed]] | [[wild.extract.data_plane_extractors]] |
+| cross-file-constructor-flow-resolves | confirmed | [[wild.extract.source_read]] | [[wild.extract.parse]] | [[wild.extract.failed]] | [[wild.extract.ecosystems_pluggable]] |
+| let-bound-local-resolves-through-its-initializer | confirmed | [[wild.extract.source_read]] | [[wild.extract.map]] | [[wild.extract.failed]] | [[wild.extract.extractor_coverage_reported]] |
+| field-access-receiver-resolves-via-inventoried-field-type | confirmed | [[wild.extract.source_read]] | [[wild.extract.report]] | [[wild.extract.failed]] | [[wild.extract.failure_reported]] |
+| self-receiver-inside-an-inherent-impl-body-resolves | confirmed | [[wild.extract.source_read]] | [[wild.extract.fail_read]] | [[wild.extract.failed]] | [[wild.extract.extractor_noise_reported]] |
+| chain-with-recorded-return-types-resolves-hop-by-hop | confirmed | [[wild.extract.source_read]] | [[wild.extract.fail_parse]] | [[wild.extract.failed]] | [[wild.extract.extractor_contract]] |
+| method-absent-from-inventory-keeps-gap | confirmed | [[wild.extract.source_read]] | [[wild.extract.fail_map]] | [[wild.extract.failed]] | [[wild.extract.law_harness]] |
+| unbounded-method-receiver-keeps-gap | confirmed | [[wild.extract.source_read]] | [[wild.extract.parse]] | [[wild.extract.failed]] | [[wild.extract.extraction_total]] |
+| non-syntactic-receivers-stay-disclosed | confirmed | [[wild.extract.source_read]] | [[wild.extract.map]] | [[wild.extract.failed]] | [[wild.extract.extractor_deterministic]] |
+| variant-demand-paths-resolve | confirmed | [[wild.extract.source_read]] | [[wild.extract.report]] | [[wild.extract.failed]] | [[wild.extract.extractor_isolated]] |
+| unknown-variant-paths-keep-the-gap | confirmed | [[wild.extract.source_read]] | [[wild.extract.fail_read]] | [[wild.extract.failed]] | [[wild.extract.ir_versioned]] |

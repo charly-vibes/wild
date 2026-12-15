@@ -396,3 +396,25 @@ Wild SHALL classify manifest/lock-only changes as direct updates and supplied co
 - **WHEN** evaluation runs without a separately authorized intent transition
 - **THEN** the original obligation remains required and the deletion cannot make delivery pass
 
+
+## Scenario bindings
+
+| id | status | given | on | asserts | verifies |
+|----|--------|-------|----|---------|----------|
+| declared-claim-audited | confirmed | [[wild.adopt.unmanaged]] | [[wild.adopt.observe]] | [[wild.adopt.native]] | [[wild.adopt.history_reconstructed]] |
+| declared-disagreement-listed-not-reconciled | confirmed | [[wild.adopt.unmanaged]] | [[wild.adopt.shadow]] | [[wild.adopt.native]] | [[wild.adopt.past_claims_audited]] |
+| absent-claim-stays-unknown | confirmed | [[wild.adopt.unmanaged]] | [[wild.adopt.gate]] | [[wild.adopt.native]] | [[wild.adopt.declared_bump_recorded]] |
+| wild-adopt-design-is-self-contained | confirmed | [[wild.adopt.unmanaged]] | [[wild.adopt.go_native]] | [[wild.adopt.native]] | [[wild.adopt.adoption_levels_ordered]] |
+| first-result-in-an-existing-repository | confirmed | [[wild.adopt.unmanaged]] | [[wild.adopt.step_down]] | [[wild.adopt.native]] | [[wild.adopt.observe_is_read_only]] |
+| a-result-separates-policy-from-execution | confirmed | [[wild.adopt.unmanaged]] | [[wild.adopt.observe]] | [[wild.adopt.native]] | [[wild.adopt.shadow_never_blocks]] |
+| regeneration-cannot-erase-intent | confirmed | [[wild.adopt.unmanaged]] | [[wild.adopt.shadow]] | [[wild.adopt.native]] | [[wild.adopt.gate_scoped_to_new_changes]] |
+| human-and-agent-predicates-receive-equal-checking | confirmed | [[wild.adopt.unmanaged]] | [[wild.adopt.gate]] | [[wild.adopt.native]] | [[wild.adopt.baseline_ack_expires]] |
+| plan-without-changing-the-application | confirmed | [[wild.adopt.unmanaged]] | [[wild.adopt.go_native]] | [[wild.adopt.native]] | [[wild.adopt.first_run_is_baseline]] |
+| candidate-self-authorization-fails | confirmed | [[wild.adopt.unmanaged]] | [[wild.adopt.step_down]] | [[wild.adopt.native]] | [[wild.adopt.lock_import_lossless]] |
+| compatible-release-outside-the-old-range | confirmed | [[wild.adopt.unmanaged]] | [[wild.adopt.observe]] | [[wild.adopt.native]] | [[wild.adopt.demand_derived_from_code]] |
+| permitted-patch-breaks-a-consumer | confirmed | [[wild.adopt.unmanaged]] | [[wild.adopt.shadow]] | [[wild.adopt.native]] | [[wild.adopt.safe_update_advice]] |
+| cargo-selects-a-different-artifact | confirmed | [[wild.adopt.unmanaged]] | [[wild.adopt.gate]] | [[wild.adopt.native]] | [[wild.adopt.consumer_demand_trackable]] |
+| environment-constraint-survives-range-relaxation | confirmed | [[wild.adopt.unmanaged]] | [[wild.adopt.go_native]] | [[wild.adopt.native]] | [[wild.adopt.integration_points_share_core]] |
+| failed-persistence-or-stale-base-cannot-deliver | confirmed | [[wild.adopt.unmanaged]] | [[wild.adopt.step_down]] | [[wild.adopt.native]] | [[wild.adopt.init_needs_no_edits]] |
+| consumer-repair-is-a-migration | confirmed | [[wild.adopt.unmanaged]] | [[wild.adopt.observe]] | [[wild.adopt.native]] | [[wild.adopt.unsupported_ecosystem_degrades]] |
+| removed-assertion-is-not-preserved-behavior | confirmed | [[wild.adopt.unmanaged]] | [[wild.adopt.shadow]] | [[wild.adopt.native]] | [[wild.adopt.adoption_progress_reported]] |

@@ -305,3 +305,10 @@ The design corpus SHALL expose this capability's constraints as normative, self-
 - **THEN** every constraint has a corresponding rule and acceptance case
 - **AND** both referenced files exist and the schema is valid JSON Schema draft 2020-12
 - **AND** this capability is discoverable by strict OpenSpec validation
+
+## Scenario bindings
+
+| id | status | given | on | asserts | verifies |
+|----|--------|-------|----|---------|----------|
+| prototype-deployment-simulation-runs-clean | confirmed | [[wild.deploy.committed]] | [[wild.deploy.check]] | [[wild.deploy.contracted]] | [[wild.deploy.deploy_requires_published_revision]] |
+| wild-deploy-design-is-self-contained | confirmed | [[wild.deploy.committed]] | [[wild.deploy.gate]] | [[wild.deploy.contracted]] | [[wild.deploy.floor_declared]] |

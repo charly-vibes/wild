@@ -226,3 +226,11 @@ The design corpus SHALL expose this capability's constraints as normative, self-
 - **THEN** every constraint has a corresponding rule and acceptance case
 - **AND** both referenced files exist and the schema is valid JSON Schema draft 2020-12
 - **AND** this capability is discoverable by strict OpenSpec validation
+
+## Scenario bindings
+
+| id | status | given | on | asserts | verifies |
+|----|--------|-------|----|---------|----------|
+| spec-corpus-stays-lint-clean-and-reference-closed | confirmed | [[wild.requested]] | [[wild.resolve]] | [[wild.refused]] | [[wild.compatibility_computed]] |
+| gates-wired-and-standard-true | confirmed | [[wild.requested]] | [[wild.certify]] | [[wild.refused]] | [[wild.decision_autonomous]] |
+| wild-design-is-self-contained | confirmed | [[wild.requested]] | [[wild.verify]] | [[wild.refused]] | [[wild.decision_verifiable]] |
