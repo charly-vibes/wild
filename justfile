@@ -14,7 +14,14 @@ install:
     cargo install --path .
 
 # CI: same command lefthook pre-push runs. Exactly one entry point.
-ci: ah-gate pretender-gate spec-lint testaruda-gate
+ci: ah-gate pretender-gate spec-lint testaruda-gate standard-gate
+
+# DDL fleet standard gate (DDL-3jm9 enrollment): hard gate against the
+# fleet standard. Accepted gaps live in .ddl/standard.toml with an
+# expiry; delete them as they are fixed. Runs here and via the lefthook
+# pre-push chain.
+standard-gate:
+    ddl gates standard
 
 # ah: hard gate — structure + contract-test execution.
 ah-gate:

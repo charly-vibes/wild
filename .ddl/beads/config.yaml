@@ -71,7 +71,6 @@
 # - linear.api_key  → use LINEAR_API_KEY env var instead
 # - github.token    → use GITHUB_TOKEN env var instead
 
-sync.remote: "git+ssh://git@cv/charly-vibes/wild.git"
 no-db: true
 # ddl-ticket-schema:start
 # Ticket metadata schema — bd validates issue metadata against these
@@ -84,19 +83,22 @@ no-db: true
 # edit this span to change the schema; `ddl init --gates` never rewrites
 # an existing span.
 validation:
-  on-close: error
-  metadata:
-    mode: error
-    fields:
-      lane:
-        type: enum
-        required: false
-        unless: epic
-        values: [afk, hitl, design, review]
-      estimate_minutes:
-        type: int
-        required: false
-        unless: epic
-        min: 5
-        max: 240
+    on-close: error
+    metadata:
+        mode: error
+        fields:
+            lane:
+                type: enum
+                required: false
+                unless: epic
+                values: [afk, hitl, design, review]
+            estimate_minutes:
+                type: int
+                required: false
+                unless: epic
+                min: 5
+                max: 240
 # ddl-ticket-schema:end
+
+sync:
+    remote: "git+ssh://git@cv/charly-vibes/wild.git"
