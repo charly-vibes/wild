@@ -1,0 +1,1915 @@
+{
+  "ok": true,
+  "envelope_version": "0.1",
+  "schema_version": "repo-status.v1",
+  "generated_at": "2026-12-24T19:46:05.633790225+00:00",
+  "header": "Repo status record — produced by ddl (ddl status --refresh); the generated_at timestamp is the write stamp of this record, and this file (.ddl/status.json) is the single source of truth for repo status. Hand-written status documents are not authoritative.",
+  "data": {
+    "feeds": [
+      {
+        "name": "podras",
+        "observed_at": "2026-12-24T19:46:04.991066225+00:00",
+        "staleness": "fresh",
+        "payload": {
+          "cli_version": "0.5.1",
+          "data": {
+            "as_of": "2026-12-24",
+            "blocked": [
+              {
+                "age_days": 77,
+                "blocked_by": [
+                  "wild-aoq.1",
+                  "wild-aoq.5"
+                ],
+                "confirmed_at": null,
+                "id": "wild-aoq.2",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "Replay independently graded Cargo range-misclassification cases"
+              },
+              {
+                "age_days": 77,
+                "blocked_by": [
+                  "wild-aoq.1",
+                  "wild-aoq.2",
+                  "wild-mh5.4",
+                  "wild-nic.4"
+                ],
+                "confirmed_at": null,
+                "id": "wild-aoq.3",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "Compare all four arms under equal authority and protected grading"
+              },
+              {
+                "age_days": 77,
+                "blocked_by": [
+                  "wild-aoq.3",
+                  "wild-nic.5"
+                ],
+                "confirmed_at": null,
+                "id": "wild-aoq.4",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "Deliver the reproducible evaluation report and integrated capability"
+              },
+              {
+                "age_days": 77,
+                "blocked_by": [
+                  "wild-aoq.4"
+                ],
+                "confirmed_at": null,
+                "id": "wild-aoq.6",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "Independently audit the delivered evaluation comparison"
+              },
+              {
+                "age_days": 77,
+                "blocked_by": [
+                  "wild-aoq.5"
+                ],
+                "confirmed_at": null,
+                "id": "wild-mh5.1",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "Extract Rust contracts with deterministic identities and visible gaps"
+              }
+            ],
+            "curation": {
+              "confirmed_at": null,
+              "updated_at": "2026-11-18T21:12:09.326748522Z"
+            },
+            "focus": [],
+            "generated_at": "2026-12-24T19:46:04.794770320Z",
+            "head_sha": "2dc1d5d8e41374618ad601c9d09d52757000eebb",
+            "health": {
+              "basis": "signals",
+              "owner": null,
+              "reason": "orphan_commits: 12 commits in the 14-day window link no tracker id or open work-item path: 1afc8536eac44afcf5f3ad96420befd710a8e70d (chore(ddl): relocate tool state into .ddl/); 33fb453711efa7f162076184b365c9e27192d231 (ci: add shim-chain diagnostics + exec-mode guard to the provision step (openspec spawn follow-up)); 5e9578e8970fb018d3ff665693bb0c9846e2bb58 (chore: bump ddl pin to 0.14.3 (coordinated fleet bump, npm-bind wrapper fix)); 6b84d1c0e4d3abbac99e0aef709989678411b3ae (chore(corpus): add scenario bindings tables for specodelic 0.16.0 (pin bump follow-through)); 8b96500c8d62db1e48c8e9ec096868261670bee5 (chore: fleet pass - ddl 0.15.0, verified bajan/kaya/podras releases, retire versions.ddl.toml, drop unverified escape); 8d8d1de1737a4ea9246893bf3b1139e7565619ac (chore: declare the tool environment and convert CI to the lock (DDL-5f0m)); 934717fb9495ebfea061ffbe431d88bba0de780b (ci: drop the shim-chain diagnostics — the alias shim was the fix); ac931131547255ed9195a85d435d5be6c748b52b (fix(ci): create ~/.cargo-gates/bin before the lefthook install — the removed cargo-install step implicitly created it); bf6e88b53c25a7d013a0b0c337f9a1fcb0c12848 (ci: provide the specodelic alias shim — ddl installs it only as spk, the corpus gate spawns specodelic); d4e66f3ea8a9acd4f1366e1f307d34234cf36d9c (ci: drop the manual specodelic alias shim - ddl 0.15.0+ installs both names natively (cp same-file failed)); e5294498402456eb50f5cb9fe616039e7b649024 (chore(gates): arm EGRP gates via ddl init --gates (DDL-c0a9.11)); ffcc897829fbcd4daf56299b281ab03989534304 (chore: micro-pass - bajan 0.4.2, ddl 0.15.1 bootstrap, wai relocation symlink)",
+              "signals": [
+                {
+                  "kind": "orphan_commits",
+                  "reason": "12 commits in the 14-day window link no tracker id or open work-item path: 1afc8536eac44afcf5f3ad96420befd710a8e70d (chore(ddl): relocate tool state into .ddl/); 33fb453711efa7f162076184b365c9e27192d231 (ci: add shim-chain diagnostics + exec-mode guard to the provision step (openspec spawn follow-up)); 5e9578e8970fb018d3ff665693bb0c9846e2bb58 (chore: bump ddl pin to 0.14.3 (coordinated fleet bump, npm-bind wrapper fix)); 6b84d1c0e4d3abbac99e0aef709989678411b3ae (chore(corpus): add scenario bindings tables for specodelic 0.16.0 (pin bump follow-through)); 8b96500c8d62db1e48c8e9ec096868261670bee5 (chore: fleet pass - ddl 0.15.0, verified bajan/kaya/podras releases, retire versions.ddl.toml, drop unverified escape); 8d8d1de1737a4ea9246893bf3b1139e7565619ac (chore: declare the tool environment and convert CI to the lock (DDL-5f0m)); 934717fb9495ebfea061ffbe431d88bba0de780b (ci: drop the shim-chain diagnostics — the alias shim was the fix); ac931131547255ed9195a85d435d5be6c748b52b (fix(ci): create ~/.cargo-gates/bin before the lefthook install — the removed cargo-install step implicitly created it); bf6e88b53c25a7d013a0b0c337f9a1fcb0c12848 (ci: provide the specodelic alias shim — ddl installs it only as spk, the corpus gate spawns specodelic); d4e66f3ea8a9acd4f1366e1f307d34234cf36d9c (ci: drop the manual specodelic alias shim - ddl 0.15.0+ installs both names natively (cp same-file failed)); e5294498402456eb50f5cb9fe616039e7b649024 (chore(gates): arm EGRP gates via ddl init --gates (DDL-c0a9.11)); ffcc897829fbcd4daf56299b281ab03989534304 (chore: micro-pass - bajan 0.4.2, ddl 0.15.1 bootstrap, wai relocation symlink)"
+                }
+              ],
+              "status": "amber"
+            },
+            "in_flight": [
+              {
+                "age_days": 78,
+                "blocked_by": [],
+                "confirmed_at": null,
+                "id": "wild-6ig",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "Re-anchor adoption matrix and experiments in contract-checked software updates"
+              },
+              {
+                "age_days": 77,
+                "blocked_by": [],
+                "confirmed_at": null,
+                "id": "wild-aoq",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "Implement the controlled update evaluation harness"
+              },
+              {
+                "age_days": 77,
+                "blocked_by": [],
+                "confirmed_at": null,
+                "id": "wild-aoq.1",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "Report update outcomes without hiding failures or effort"
+              },
+              {
+                "age_days": 77,
+                "blocked_by": [
+                  "wild-aoq.1",
+                  "wild-aoq.5"
+                ],
+                "confirmed_at": null,
+                "id": "wild-aoq.2",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "Replay independently graded Cargo range-misclassification cases"
+              },
+              {
+                "age_days": 77,
+                "blocked_by": [
+                  "wild-aoq.1",
+                  "wild-aoq.2",
+                  "wild-mh5.4",
+                  "wild-nic.4"
+                ],
+                "confirmed_at": null,
+                "id": "wild-aoq.3",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "Compare all four arms under equal authority and protected grading"
+              },
+              {
+                "age_days": 77,
+                "blocked_by": [
+                  "wild-aoq.3",
+                  "wild-nic.5"
+                ],
+                "confirmed_at": null,
+                "id": "wild-aoq.4",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "Deliver the reproducible evaluation report and integrated capability"
+              },
+              {
+                "age_days": 77,
+                "blocked_by": [],
+                "confirmed_at": null,
+                "id": "wild-aoq.5",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "Replay minimal independent Rust update and protection cases"
+              },
+              {
+                "age_days": 77,
+                "blocked_by": [
+                  "wild-aoq.4"
+                ],
+                "confirmed_at": null,
+                "id": "wild-aoq.6",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "Independently audit the delivered evaluation comparison"
+              },
+              {
+                "age_days": 77,
+                "blocked_by": [],
+                "confirmed_at": null,
+                "id": "wild-mh5",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "Implement bounded local contract checking"
+              },
+              {
+                "age_days": 77,
+                "blocked_by": [
+                  "wild-aoq.5"
+                ],
+                "confirmed_at": null,
+                "id": "wild-mh5.1",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "Extract Rust contracts with deterministic identities and visible gaps"
+              },
+              {
+                "age_days": 77,
+                "blocked_by": [
+                  "wild-mh5.1"
+                ],
+                "confirmed_at": null,
+                "id": "wild-mh5.2",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "Check consumer-specific updates without hiding unresolved demand"
+              },
+              {
+                "age_days": 77,
+                "blocked_by": [
+                  "wild-mh5.2"
+                ],
+                "confirmed_at": null,
+                "id": "wild-mh5.3",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "Keep candidate edits from weakening accepted obligations"
+              },
+              {
+                "age_days": 77,
+                "blocked_by": [
+                  "wild-mh5.3"
+                ],
+                "confirmed_at": null,
+                "id": "wild-mh5.4",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "Check authored behavior against the actual candidate artifact"
+              },
+              {
+                "age_days": 77,
+                "blocked_by": [
+                  "wild-mh5.4"
+                ],
+                "confirmed_at": null,
+                "id": "wild-mh5.5",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "Deliver the local checker with verified runtime conformance"
+              },
+              {
+                "age_days": 77,
+                "blocked_by": [
+                  "wild-mh5.5"
+                ],
+                "confirmed_at": null,
+                "id": "wild-mh5.6",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "Independently audit the delivered local checker"
+              }
+            ],
+            "needs_retriage": [],
+            "next": [
+              {
+                "age_days": 78,
+                "blocked_by": [],
+                "confirmed_at": null,
+                "id": "wild-6ig",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "Re-anchor adoption matrix and experiments in contract-checked software updates"
+              },
+              {
+                "age_days": 77,
+                "blocked_by": [],
+                "confirmed_at": null,
+                "id": "wild-aoq",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "Implement the controlled update evaluation harness"
+              },
+              {
+                "age_days": 77,
+                "blocked_by": [],
+                "confirmed_at": null,
+                "id": "wild-aoq.1",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "Report update outcomes without hiding failures or effort"
+              },
+              {
+                "age_days": 77,
+                "blocked_by": [],
+                "confirmed_at": null,
+                "id": "wild-aoq.5",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "Replay minimal independent Rust update and protection cases"
+              },
+              {
+                "age_days": 77,
+                "blocked_by": [],
+                "confirmed_at": null,
+                "id": "wild-mh5",
+                "priority": 1,
+                "reason": null,
+                "status": "open",
+                "title": "Implement bounded local contract checking"
+              }
+            ],
+            "parked": [],
+            "purpose_lite": null,
+            "recent": [
+              {
+                "committed_at": "2026-12-15T20:02:28Z",
+                "outcome": null,
+                "sha": "2dc1d5d8e41374618ad601c9d09d52757000eebb",
+                "subject": "Merge pull request #2 from charly-vibes/feat/fleet-pass-0.15.0"
+              },
+              {
+                "committed_at": "2026-12-15T19:57:21Z",
+                "outcome": null,
+                "sha": "d4e66f3ea8a9acd4f1366e1f307d34234cf36d9c",
+                "subject": "ci: drop the manual specodelic alias shim - ddl 0.15.0+ installs both names natively (cp same-file failed)"
+              },
+              {
+                "committed_at": "2026-12-15T19:38:08Z",
+                "outcome": null,
+                "sha": "ffcc897829fbcd4daf56299b281ab03989534304",
+                "subject": "chore: micro-pass - bajan 0.4.2, ddl 0.15.1 bootstrap, wai relocation symlink"
+              },
+              {
+                "committed_at": "2026-12-15T18:49:16Z",
+                "outcome": null,
+                "sha": "1afc8536eac44afcf5f3ad96420befd710a8e70d",
+                "subject": "chore(ddl): relocate tool state into .ddl/"
+              },
+              {
+                "committed_at": "2026-12-15T18:49:15Z",
+                "outcome": null,
+                "sha": "8b96500c8d62db1e48c8e9ec096868261670bee5",
+                "subject": "chore: fleet pass - ddl 0.15.0, verified bajan/kaya/podras releases, retire versions.ddl.toml, drop unverified escape"
+              }
+            ],
+            "schema_version": "brief.v1",
+            "source_hash": "e35273b4e7c93ca6954395499af28ec8549ca7cd342d62a9bb33db9c8dd179ff",
+            "sources": [
+              {
+                "detail": null,
+                "name": "beads",
+                "observed_at": "2026-12-24T19:45:45Z",
+                "staleness": "fresh",
+                "status": "present"
+              },
+              {
+                "detail": null,
+                "name": "git",
+                "observed_at": "2026-12-15T20:02:28Z",
+                "staleness": "stale",
+                "status": "present"
+              },
+              {
+                "detail": null,
+                "name": "openspec",
+                "observed_at": "2026-12-15T14:52:58Z",
+                "staleness": "fresh",
+                "status": "present"
+              },
+              {
+                "detail": null,
+                "name": "whisper",
+                "observed_at": "2026-11-27T17:47:02Z",
+                "staleness": "stale",
+                "status": "present"
+              },
+              {
+                "detail": null,
+                "name": "curation",
+                "observed_at": "2026-11-18T21:12:09.326748522Z",
+                "staleness": "stale",
+                "status": "present"
+              }
+            ],
+            "truncation": {
+              "applied": true,
+              "omitted_counts": {
+                "blocked": 12,
+                "in_flight": 10,
+                "next": 3,
+                "recent": 195
+              }
+            },
+            "warnings": []
+          },
+          "envelope_kind": "ok",
+          "envelope_version": "0.1",
+          "hints": [],
+          "meta": {
+            "duration_ms": 0,
+            "request_id": null,
+            "tx": null
+          },
+          "ok": true,
+          "warnings": []
+        }
+      },
+      {
+        "name": "bd",
+        "observed_at": "2026-12-24T19:46:05.436434050+00:00",
+        "staleness": "fresh",
+        "payload": [
+          {
+            "acceptance_criteria": "Independently inspect and execute all 11 implemented proposal scenarios at the delivered commit; 0 unmapped, skipped-as-success or document-only substitutes count as runtime coverage.\nReplay the listed runtime suites and deployed ah checks; compare actual expected behaviors, artifact identities and refusal/unknown cases with the archived proposal.\nVerify integration ownership supplied strict validation, the real archive path, delivery evidence and both pre/post-archive checks; report discrepancies without implementing or archiving from this review ticket.\nAny substantive failure is returned to the named integration owner and remains a blocker to this review and parent completion; do not weaken assertions to make the audit pass.",
+            "comment_count": 0,
+            "created_at": "2026-10-08T14:00:13Z",
+            "created_by": "charly vibes",
+            "dependencies": [
+              {
+                "created_at": "2026-10-08T14:00:14Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "wild-aoq.4",
+                "issue_id": "wild-aoq.6",
+                "metadata": "{}",
+                "type": "blocks"
+              },
+              {
+                "created_at": "2026-10-08T14:00:13Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "wild-aoq",
+                "issue_id": "wild-aoq.6",
+                "metadata": "{}",
+                "type": "parent-child"
+              }
+            ],
+            "dependency_count": 1,
+            "dependent_count": 0,
+            "description": "## Parent\n\nwild-aoq; openspec/changes/add-update-evaluation-harness/proposal.md and its spec deltas. After archive, use the exact archived path recorded by wild-aoq.4.\n\n## What to review\n\nIndependently audit the delivered add-update-evaluation-harness behavior and its 11 runtime scenarios. wild-aoq.4 owns creating/integrating the output; this ticket only inspects it and records evidence in Beads. Use a separate reviewer from the implementation author when available; otherwise disclose that independence is limited rather than claiming a second opinion.\n\n**Lane:** REVIEW; **Complexity:** L. No new semantics, implementation, registration or archive work is assigned here.\n\n**Files / Systems:**\n- `tests/test_update_eval_records.py`\n- `tests/test_update_fixture_replay.py`\n- `tests/test_update_eval_execution.py`\n- `openspec/specs/wild-evaluate/spec.md`\n- `tests/test_gate_wiring.py`\n- `openspec/changes/archive/`\n\n## Acceptance Criteria\n\n- Independently inspect and execute all 11 implemented proposal scenarios at the delivered commit; 0 unmapped, skipped-as-success or document-only substitutes count as runtime coverage.\n- Replay the listed runtime suites and deployed ah checks; compare actual expected behaviors, artifact identities and refusal/unknown cases with the archived proposal.\n- Verify integration ownership supplied strict validation, the real archive path, delivery evidence and both pre/post-archive checks; report discrepancies without implementing or archiving from this review ticket.\n- Any substantive failure is returned to the named integration owner and remains a blocker to this review and parent completion; do not weaken assertions to make the audit pass.\n\n## Verifiable Value Claim\n\n**Must:** 11/11 real runtime scenarios inspected, 0 unreported conformance failures.\n**Meter:** `pytest -q tests/test_update_eval_records.py tests/test_update_fixture_replay.py tests/test_update_eval_execution.py` (planned suites; absent at creation and required from completed predecessors).\n**Baseline:** No runtime implementation exists at 3a49d14b877589773160cc25b85a40ce1d0dc20f; existing document/prototype gates are not evidence for these scenarios.\n**Regression suite:** `ah check --run-tests`; `JUST_TEMPDIR=/tmp just ci`; `openspec validate --all --strict --no-interactive`.\n\n## Blocked by\n\nwild-aoq.4. Audit the deployed/archived result, not a pending diff. Parent completion includes this review.\n\n## Workflow\n\nFor this REVIEW-only task, inspect and execute existing tests and use the Test Driven Development/Tidy First principles to request a reproducible failing case from the implementation owner before fixes. Do not make the review author implement missing behavior. If a correction requires source changes, return it to wild-aoq.4; that implementation work retains Purpose / Responsibilities / Rationale headers and separate necessary cleanup.\n\n## Anti-goals\n\nDo not write product code, change the spec/oracle, author missing test contracts, archive the change, add dependencies or edit lockfiles here. Do not accept passing document checks or empty test selection as runtime coverage. Do not count mocked/expected outcomes as independent actual-artifact validation. Respect existing proposal authority without adding another approval gate.\n\n## Shared-file coordination\n\n- tests/test_update_eval_execution.py: coordinate with wild-aoq.3, wild-aoq.4.\n- openspec/changes/archive/: coordinate with wild-mh5.6, wild-nic.6.\n\nBefore parallel work, compare each listed path with metadata.base_commit, agree narrow edits to shared commands/records, and re-read/revalidate the protocol after another ticket lands. Re-anchor only after revalidation. Review-only tickets inspect these paths without modifying them. Serialized successors still re-read predecessor changes. Do not add broad blockers or split modules solely to clear an overlap warning. In particular, wild-mh5.2 and wild-nic.1 can proceed together after the initial protocol, but must coordinate src/main.rs, src/formats.rs and the local schema/reference.\n",
+            "id": "wild-aoq.6",
+            "issue_type": "task",
+            "labels": [
+              "complexity:l",
+              "proposal-pending",
+              "review"
+            ],
+            "metadata": {
+              "base_commit": "ec45ee7f5fde23f6210c7398a00be3e1ef2fb4e5",
+              "complexity": "L",
+              "files": [
+                "tests/test_update_eval_records.py",
+                "tests/test_update_fixture_replay.py",
+                "tests/test_update_eval_execution.py",
+                "openspec/specs/wild-evaluate/spec.md",
+                "tests/test_gate_wiring.py",
+                "openspec/changes/archive/"
+              ],
+              "lane": "REVIEW",
+              "meter": "pytest -q tests/test_update_eval_records.py tests/test_update_fixture_replay.py tests/test_update_eval_execution.py",
+              "meter_available_at_creation": false,
+              "review_fix": "wild-bi3",
+              "scenarios": [],
+              "shared_file_coordination": true
+            },
+            "owner": "charly.vibes@proton.me",
+            "parent": "wild-aoq",
+            "priority": 1,
+            "status": "open",
+            "title": "Independently audit the delivered evaluation comparison",
+            "updated_at": "2026-10-08T14:05:17Z"
+          },
+          {
+            "acceptance_criteria": "Independently inspect and execute all 12 implemented proposal scenarios at the delivered commit; 0 unmapped, skipped-as-success or document-only substitutes count as runtime coverage.\nReplay the listed runtime suites and deployed ah checks; compare actual expected behaviors, artifact identities and refusal/unknown cases with the archived proposal.\nVerify integration ownership supplied strict validation, the real archive path, delivery evidence and both pre/post-archive checks; report discrepancies without implementing or archiving from this review ticket.\nAny substantive failure is returned to the named integration owner and remains a blocker to this review and parent completion; do not weaken assertions to make the audit pass.",
+            "comment_count": 0,
+            "created_at": "2026-10-08T14:00:11Z",
+            "created_by": "charly vibes",
+            "dependencies": [
+              {
+                "created_at": "2026-10-08T14:00:11Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "wild-nic",
+                "issue_id": "wild-nic.6",
+                "metadata": "{}",
+                "type": "parent-child"
+              },
+              {
+                "created_at": "2026-10-08T14:00:12Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "wild-nic.5",
+                "issue_id": "wild-nic.6",
+                "metadata": "{}",
+                "type": "blocks"
+              }
+            ],
+            "dependency_count": 1,
+            "dependent_count": 0,
+            "description": "## Parent\n\nwild-nic; openspec/changes/add-consumer-update-workflow/proposal.md and its spec deltas. After archive, use the exact archived path recorded by wild-nic.5.\n\n## What to review\n\nIndependently audit the delivered add-consumer-update-workflow behavior and its 12 runtime scenarios. wild-nic.5 owns creating/integrating the output; this ticket only inspects it and records evidence in Beads. Use a separate reviewer from the implementation author when available; otherwise disclose that independence is limited rather than claiming a second opinion.\n\n**Lane:** REVIEW; **Complexity:** L. No new semantics, implementation, registration or archive work is assigned here.\n\n**Files / Systems:**\n- `tests/runtime/test_update_plan.py`\n- `tests/runtime/test_update_resolution.py`\n- `tests/runtime/test_direct_update.py`\n- `tests/runtime/test_update_migration.py`\n- `openspec/specs/wild-adopt/spec.md`\n- `openspec/specs/wild-compose/spec.md`\n- `openspec/changes/archive/`\n\n## Acceptance Criteria\n\n- Independently inspect and execute all 12 implemented proposal scenarios at the delivered commit; 0 unmapped, skipped-as-success or document-only substitutes count as runtime coverage.\n- Replay the listed runtime suites and deployed ah checks; compare actual expected behaviors, artifact identities and refusal/unknown cases with the archived proposal.\n- Verify integration ownership supplied strict validation, the real archive path, delivery evidence and both pre/post-archive checks; report discrepancies without implementing or archiving from this review ticket.\n- Any substantive failure is returned to the named integration owner and remains a blocker to this review and parent completion; do not weaken assertions to make the audit pass.\n\n## Verifiable Value Claim\n\n**Must:** 12/12 real runtime scenarios inspected, 0 unreported conformance failures.\n**Meter:** `pytest -q tests/runtime/test_update_plan.py tests/runtime/test_update_resolution.py tests/runtime/test_direct_update.py tests/runtime/test_update_migration.py` (planned suites; absent at creation and required from completed predecessors).\n**Baseline:** No runtime implementation exists at 3a49d14b877589773160cc25b85a40ce1d0dc20f; existing document/prototype gates are not evidence for these scenarios.\n**Regression suite:** `ah check --run-tests`; `JUST_TEMPDIR=/tmp just ci`; `openspec validate --all --strict --no-interactive`.\n\n## Blocked by\n\nwild-nic.5. Audit the deployed/archived result, not a pending diff. Parent completion includes this review.\n\n## Workflow\n\nFor this REVIEW-only task, inspect and execute existing tests and use the Test Driven Development/Tidy First principles to request a reproducible failing case from the implementation owner before fixes. Do not make the review author implement missing behavior. If a correction requires source changes, return it to wild-nic.5; that implementation work retains Purpose / Responsibilities / Rationale headers and separate necessary cleanup.\n\n## Anti-goals\n\nDo not write product code, change the spec/oracle, author missing test contracts, archive the change, add dependencies or edit lockfiles here. Do not accept passing document checks or empty test selection as runtime coverage. Do not count mocked/expected outcomes as independent actual-artifact validation. Respect existing proposal authority without adding another approval gate.\n\n## Shared-file coordination\n\n- openspec/specs/wild-adopt/spec.md: coordinate with wild-mh5.5, wild-nic.5, wild-mh5.6.\n- openspec/changes/archive/: coordinate with wild-mh5.6, wild-aoq.6.\n\nBefore parallel work, compare each listed path with metadata.base_commit, agree narrow edits to shared commands/records, and re-read/revalidate the protocol after another ticket lands. Re-anchor only after revalidation. Review-only tickets inspect these paths without modifying them. Serialized successors still re-read predecessor changes. Do not add broad blockers or split modules solely to clear an overlap warning. In particular, wild-mh5.2 and wild-nic.1 can proceed together after the initial protocol, but must coordinate src/main.rs, src/formats.rs and the local schema/reference.\n",
+            "id": "wild-nic.6",
+            "issue_type": "task",
+            "labels": [
+              "complexity:l",
+              "proposal-pending",
+              "review"
+            ],
+            "metadata": {
+              "base_commit": "ec45ee7f5fde23f6210c7398a00be3e1ef2fb4e5",
+              "complexity": "L",
+              "files": [
+                "tests/runtime/test_update_plan.py",
+                "tests/runtime/test_update_resolution.py",
+                "tests/runtime/test_direct_update.py",
+                "tests/runtime/test_update_migration.py",
+                "openspec/specs/wild-adopt/spec.md",
+                "openspec/specs/wild-compose/spec.md",
+                "openspec/changes/archive/"
+              ],
+              "lane": "REVIEW",
+              "meter": "pytest -q tests/runtime/test_update_plan.py tests/runtime/test_update_resolution.py tests/runtime/test_direct_update.py tests/runtime/test_update_migration.py",
+              "meter_available_at_creation": false,
+              "review_fix": "wild-bi3",
+              "scenarios": [],
+              "shared_file_coordination": true
+            },
+            "owner": "charly.vibes@proton.me",
+            "parent": "wild-nic",
+            "priority": 1,
+            "status": "open",
+            "title": "Independently audit the delivered update workflow",
+            "updated_at": "2026-10-08T14:05:16Z"
+          },
+          {
+            "acceptance_criteria": "Independently inspect and execute all 13 implemented proposal scenarios at the delivered commit; 0 unmapped, skipped-as-success or document-only substitutes count as runtime coverage.\nReplay the listed runtime suites and deployed ah checks; compare actual expected behaviors, artifact identities and refusal/unknown cases with the archived proposal.\nVerify integration ownership supplied strict validation, the real archive path, delivery evidence and both pre/post-archive checks; report discrepancies without implementing or archiving from this review ticket.\nAny substantive failure is returned to the named integration owner and remains a blocker to this review and parent completion; do not weaken assertions to make the audit pass.",
+            "comment_count": 0,
+            "created_at": "2026-10-08T14:00:10Z",
+            "created_by": "charly vibes",
+            "dependencies": [
+              {
+                "created_at": "2026-10-08T14:00:11Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "wild-mh5.5",
+                "issue_id": "wild-mh5.6",
+                "metadata": "{}",
+                "type": "blocks"
+              },
+              {
+                "created_at": "2026-10-08T14:00:10Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "wild-mh5",
+                "issue_id": "wild-mh5.6",
+                "metadata": "{}",
+                "type": "parent-child"
+              }
+            ],
+            "dependency_count": 1,
+            "dependent_count": 0,
+            "description": "## Parent\n\nwild-mh5; openspec/changes/add-local-contract-checking/proposal.md and its spec deltas. After archive, use the exact archived path recorded by wild-mh5.5.\n\n## What to review\n\nIndependently audit the delivered add-local-contract-checking behavior and its 13 runtime scenarios. wild-mh5.5 owns creating/integrating the output; this ticket only inspects it and records evidence in Beads. Use a separate reviewer from the implementation author when available; otherwise disclose that independence is limited rather than claiming a second opinion.\n\n**Lane:** REVIEW; **Complexity:** L. No new semantics, implementation, registration or archive work is assigned here.\n\n**Files / Systems:**\n- `tests/runtime/test_extract.py`\n- `tests/runtime/test_scoped_check.py`\n- `tests/runtime/test_protected_context.py`\n- `tests/runtime/test_authored_laws.py`\n- `openspec/specs/wild-extract/spec.md`\n- `openspec/specs/wild-adopt/spec.md`\n- `openspec/specs/wild-tiers/spec.md`\n- `openspec/changes/archive/`\n\n## Acceptance Criteria\n\n- Independently inspect and execute all 13 implemented proposal scenarios at the delivered commit; 0 unmapped, skipped-as-success or document-only substitutes count as runtime coverage.\n- Replay the listed runtime suites and deployed ah checks; compare actual expected behaviors, artifact identities and refusal/unknown cases with the archived proposal.\n- Verify integration ownership supplied strict validation, the real archive path, delivery evidence and both pre/post-archive checks; report discrepancies without implementing or archiving from this review ticket.\n- Any substantive failure is returned to the named integration owner and remains a blocker to this review and parent completion; do not weaken assertions to make the audit pass.\n\n## Verifiable Value Claim\n\n**Must:** 13/13 real runtime scenarios inspected, 0 unreported conformance failures.\n**Meter:** `pytest -q tests/runtime/test_extract.py tests/runtime/test_scoped_check.py tests/runtime/test_protected_context.py tests/runtime/test_authored_laws.py` (planned suites; absent at creation and required from completed predecessors).\n**Baseline:** No runtime implementation exists at 3a49d14b877589773160cc25b85a40ce1d0dc20f; existing document/prototype gates are not evidence for these scenarios.\n**Regression suite:** `ah check --run-tests`; `JUST_TEMPDIR=/tmp just ci`; `openspec validate --all --strict --no-interactive`.\n\n## Blocked by\n\nwild-mh5.5. Audit the deployed/archived result, not a pending diff. Parent completion includes this review.\n\n## Workflow\n\nFor this REVIEW-only task, inspect and execute existing tests and use the Test Driven Development/Tidy First principles to request a reproducible failing case from the implementation owner before fixes. Do not make the review author implement missing behavior. If a correction requires source changes, return it to wild-mh5.5; that implementation work retains Purpose / Responsibilities / Rationale headers and separate necessary cleanup.\n\n## Anti-goals\n\nDo not write product code, change the spec/oracle, author missing test contracts, archive the change, add dependencies or edit lockfiles here. Do not accept passing document checks or empty test selection as runtime coverage. Do not count mocked/expected outcomes as independent actual-artifact validation. Respect existing proposal authority without adding another approval gate.\n\n## Shared-file coordination\n\n- openspec/specs/wild-adopt/spec.md: coordinate with wild-mh5.5, wild-nic.5, wild-nic.6.\n- openspec/changes/archive/: coordinate with wild-nic.6, wild-aoq.6.\n\nBefore parallel work, compare each listed path with metadata.base_commit, agree narrow edits to shared commands/records, and re-read/revalidate the protocol after another ticket lands. Re-anchor only after revalidation. Review-only tickets inspect these paths without modifying them. Serialized successors still re-read predecessor changes. Do not add broad blockers or split modules solely to clear an overlap warning. In particular, wild-mh5.2 and wild-nic.1 can proceed together after the initial protocol, but must coordinate src/main.rs, src/formats.rs and the local schema/reference.\n",
+            "id": "wild-mh5.6",
+            "issue_type": "task",
+            "labels": [
+              "complexity:l",
+              "proposal-pending",
+              "review"
+            ],
+            "metadata": {
+              "base_commit": "ec45ee7f5fde23f6210c7398a00be3e1ef2fb4e5",
+              "complexity": "L",
+              "files": [
+                "tests/runtime/test_extract.py",
+                "tests/runtime/test_scoped_check.py",
+                "tests/runtime/test_protected_context.py",
+                "tests/runtime/test_authored_laws.py",
+                "openspec/specs/wild-extract/spec.md",
+                "openspec/specs/wild-adopt/spec.md",
+                "openspec/specs/wild-tiers/spec.md",
+                "openspec/changes/archive/"
+              ],
+              "lane": "REVIEW",
+              "meter": "pytest -q tests/runtime/test_extract.py tests/runtime/test_scoped_check.py tests/runtime/test_protected_context.py tests/runtime/test_authored_laws.py",
+              "meter_available_at_creation": false,
+              "review_fix": "wild-bi3",
+              "scenarios": [],
+              "shared_file_coordination": true
+            },
+            "owner": "charly.vibes@proton.me",
+            "parent": "wild-mh5",
+            "priority": 1,
+            "status": "open",
+            "title": "Independently audit the delivered local checker",
+            "updated_at": "2026-10-08T14:05:15Z"
+          },
+          {
+            "acceptance_criteria": "At least 6 immutable cases cover the two real Cargo update outcomes, formatting equivalence, unresolved macro usage, unauthorized obligation weakening, and an authorized intent transition.\nThe native Cargo pair independently demonstrates a compatible excluded major and an incompatible permitted patch on exact artifacts; source, catalog, expected outcomes and toolchain are committed before miner tuning.\nThe runner checks fixture integrity and native compile/test outcomes without a Wild binary, evaluation-summary engine, agent execution or broad E5 cohort.\nExpected future checker/protection outcomes are declarations, not claimed runtime verification; initial fixtures are development data, never the sealed evaluation set.\nNew source/test files carry Purpose / Responsibilities / Rationale headers; contract changes update Rationale.",
+            "comment_count": 0,
+            "created_at": "2026-10-08T14:00:06Z",
+            "created_by": "charly vibes",
+            "dependencies": [
+              {
+                "created_at": "2026-10-08T14:00:06Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "wild-aoq",
+                "issue_id": "wild-aoq.5",
+                "metadata": "{}",
+                "type": "parent-child"
+              }
+            ],
+            "dependency_count": 0,
+            "dependent_count": 3,
+            "description": "## Parent\n\nwild-aoq; openspec/changes/add-update-evaluation-harness/design.md (Delivery order and causal comparison; Fixtures and independent grading). Also supports add-local-contract-checking and add-consumer-update-workflow. Fixes DEP-001 from the issue review.\n\n## What to build\n\nReplay a small independently specified Rust/Cargo development corpus before implementing the first miner or host adapter. Supply one genuine compatible out-of-range major and one incompatible in-range patch through a frozen local Cargo registry, plus source/authority examples for the initial E1/E4 checks. This produces reproducible native expected outcomes and immutable fixture commitments; it does not run a future Wild treatment or claim completed Wild updates.\n\n**Lane:** DESIGN; **Complexity:** L. Agree the scoped expected outcomes during the existing proposal/design process, then implement the bounded fixture replay. This is not AFK work.\n\n**Files / Systems:**\n- `experiments/update_fixtures/bootstrap/cases.json`\n- `experiments/update_fixtures/bootstrap/registry/`\n- `experiments/update_fixtures/bootstrap/README.md`\n- `tests/test_initial_update_fixtures.py`\n\n## Acceptance Criteria\n\n- At least 6 immutable cases cover the two real Cargo update outcomes, formatting equivalence, unresolved macro usage, unauthorized obligation weakening, and an authorized intent transition.\n- The native Cargo pair independently demonstrates a compatible excluded major and an incompatible permitted patch on exact artifacts; source, catalog, expected outcomes and toolchain are committed before miner tuning.\n- The runner checks fixture integrity and native compile/test outcomes without a Wild binary, evaluation-summary engine, agent execution or broad E5 cohort.\n- Expected future checker/protection outcomes are declarations, not claimed runtime verification; initial fixtures are development data, never the sealed evaluation set.\n- New source/test files carry Purpose / Responsibilities / Rationale headers; contract changes update Rationale.\n\n## Verifiable Value Claim\n\n**Must:** at least 6 fixture cases and 2 independently executed Cargo update outcomes; 0 missing/mismatched committed artifacts. Expected supported-analysis behavior is explicitly distinguished from native build behavior.\n**Meter:** `pytest -q tests/test_initial_update_fixtures.py` (planned; absent at creation).\n**Baseline:** 0 bootstrap cases or runner at the creation commit. Establish genuine failing tests as the first implementation step; a missing-file error is not a behavioral baseline.\n**Regression suite:** `JUST_TEMPDIR=/tmp just ci`; `openspec validate --all --strict --no-interactive`.\n\n## Blocked by\n\nNo technical predecessor. Existing proposal approval requirements remain unchanged. The metric engine and broad evaluation cohort are not prerequisites.\n\n## Handoff\n\nThe first extractor and isolated update runner may consume this development corpus. wild-aoq.2 extends it to the full E5 strata and freezes a separately held-out corpus before comparative trials. Changing a bootstrap expectation appends a version with justification; it never rewrites historical outcomes. No tuning or generation may read sealed evaluation inputs.\n\n## Workflow\n\nFollow Test Driven Development and Tidy First: write meaningful fixture-integrity and native-replay tests before the runner, and keep only necessary cleanup separate. Record actual compiler/resolver outputs; do not claim a Wild verdict before the checker exists.\n\n## Anti-goals\n\nDo not implement the full reporting engine, all E5 strata, an agent runner or a new public protocol here. Do not weaken existing tests, overwrite oracle expectations to match the miner, or use path replacement to claim overcoming a version range. New dependencies/lock changes must be required for this scope, pinned and explained. Do not expose sealed evaluation data or modify the caller's checkout.\n",
+            "id": "wild-aoq.5",
+            "issue_type": "task",
+            "labels": [
+              "complexity:l",
+              "design",
+              "proposal-pending"
+            ],
+            "metadata": {
+              "base_commit": "ec45ee7f5fde23f6210c7398a00be3e1ef2fb4e5",
+              "complexity": "L",
+              "files": [
+                "experiments/update_fixtures/bootstrap/cases.json",
+                "experiments/update_fixtures/bootstrap/registry/",
+                "experiments/update_fixtures/bootstrap/README.md",
+                "tests/test_initial_update_fixtures.py"
+              ],
+              "lane": "DESIGN",
+              "meter": "pytest -q tests/test_initial_update_fixtures.py",
+              "meter_available_at_creation": false,
+              "review_fix": "wild-bi3",
+              "scenarios": [],
+              "shared_file_coordination": true
+            },
+            "notes": "Shared-file coordination: experiments/update_fixtures/bootstrap/ is nested under the broader fixture scope used by wild-aoq.2, wild-aoq.3 and wild-aoq.4. Keep bootstrap inputs immutable after commitment; expansion writes separate versioned cases and sealed evaluation storage, rather than rewriting bootstrap expectations. Re-read and revalidate changed fixture commitments before claiming downstream work.",
+            "owner": "charly.vibes@proton.me",
+            "parent": "wild-aoq",
+            "priority": 1,
+            "status": "open",
+            "title": "Replay minimal independent Rust update and protection cases",
+            "updated_at": "2026-10-08T14:05:17Z"
+          },
+          {
+            "acceptance_criteria": "All 11 proposed scenarios have executed coverage; schema validation and recomputed summaries yield 0 inconsistencies on the published fixture records.\nFour range/compatibility cells and failure/migration/intent strata remain visible; nondeterministic generation is distinguished from reproducible configuration and deterministic summaries.\nThe deployed dual-format capability and real correspondence pass with 0 missing contracts; update the old nine-capability test assumption only as this capability is integrated.\nE3 recruitment, margins, product-alignment review wild-6ig and research wild-1xk remain open follow-ups; synthetic conformance never closes those research goals.\nNew source and test files open with Purpose / Responsibilities / Rationale; edits that change an existing file contract update its Rationale.\nOwn scenario registration, dual-format integration and authorized post-delivery archive; supply both pre-archive overlay and post-archive test evidence to the separate review ticket.",
+            "comment_count": 0,
+            "created_at": "2026-10-08T13:41:14Z",
+            "created_by": "charly vibes",
+            "dependencies": [
+              {
+                "created_at": "2026-10-08T13:41:15Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "wild-aoq.3",
+                "issue_id": "wild-aoq.4",
+                "metadata": "{}",
+                "type": "blocks"
+              },
+              {
+                "created_at": "2026-10-08T13:41:14Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "wild-aoq",
+                "issue_id": "wild-aoq.4",
+                "metadata": "{}",
+                "type": "parent-child"
+              },
+              {
+                "created_at": "2026-10-08T13:41:15Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "wild-nic.5",
+                "issue_id": "wild-aoq.4",
+                "metadata": "{}",
+                "type": "blocks"
+              }
+            ],
+            "dependency_count": 2,
+            "dependent_count": 1,
+            "description": "## Parent\n\nwild-aoq; openspec/changes/add-update-evaluation-harness/proposal.md\n\n## What to build\n\nDeliver an A-D synthetic fixture report, verify all 11 evaluation scenarios and connect the new capability to repository gates. Deliver replayable records and documented conclusions that distinguish real/synthetic/unresolved results and avoid claiming market value or rare-failure safety.\n\n**Context:** openspec/changes/add-update-evaluation-harness/design.md — Integration and rollback; Study gates and claims; all 11 proposed scenarios. Read all proposal deltas before implementing.\n**Lane:** DESIGN; **Complexity:** L. New public behavior/protocol or conformance reasoning is required. Design-lane slices need an interactive review of the named semantics before implementation, then their gates; they are not labelled AFK.\n**Tracer-bullet rationale:** The slice delivers the named observable workflow together with its record handling, interface, error reporting, executable checks and documentation; no standalone layer ticket is needed.\n\n**Files / Systems:**\n- `experiments/update_eval.py`\n- `experiments/update_fixtures/`\n- `tests/test_update_eval_execution.py`\n- `openspec/changes/add-update-evaluation-harness/`\n- `openspec/specs/wild-evaluate/spec.md`\n- `.espectacular/wild-evaluate/`\n- `tests/test_gate_wiring.py`\n\n## Spec scenarios owned\n\n- All 11 scenarios in this proposal, after implementation; do not replace runtime evidence with document checks.\n\n## Verifiable Value Claim\n\n**Must (hard gate):** 4 acceptance conditions below pass; 0 unreported acceptance bypasses or fabricated successful outcomes in the slice fixtures.\n**Meter:** `ah check --changes add-update-evaluation-harness --run-tests` (exit 0 required; implement genuine command-level tests, not assertions mirroring implementation).\n**Baseline:** At bca2ec11bb63bc11b75765847c784e301ecfb003, the corresponding proposal overlay has 11 missing runtime contracts. The review meter is executable now and fails; no runtime pass is claimed.\n**Regression suite:** `JUST_TEMPDIR=/tmp just ci` and `openspec validate --all --strict --no-interactive`. Review meters use the change overlay before archive and `ah check --run-tests` afterward; record both results.\n\n## Acceptance Criteria\n\n- All 11 proposed scenarios have executed coverage; schema validation and recomputed summaries yield 0 inconsistencies on the published fixture records.\n- Four range/compatibility cells and failure/migration/intent strata remain visible; nondeterministic generation is distinguished from reproducible configuration and deterministic summaries.\n- The deployed dual-format capability and real correspondence pass with 0 missing contracts; update the old nine-capability test assumption only as this capability is integrated.\n- E3 recruitment, margins, product-alignment review wild-6ig and research wild-1xk remain open follow-ups; synthetic conformance never closes those research goals.\n- New source and test files open with Purpose / Responsibilities / Rationale; edits that change an existing file contract update its Rationale.\n- Actual CLI/runner artifacts are exercised and checked independently; no canned success responses.\n\n## Blocked by\n\nwild-aoq.3, wild-nic.5\n\n## Workflow\n\n**CRITICAL: Follow Test Driven Development and Tidy First workflows.** Write failing end-to-end tests before implementation. Perform only necessary related cleanup before adding behavior, separately from semantic changes. For review slices, inspect existing tests first and reproduce missing behavior before fixes. Existing approval rules remain in force; this ticket does not add a new approval flow.\n\n## Anti-goals\n\nDo not weaken/delete incumbent assertions, mark missing runtime scenarios implemented, alter expected oracle outcomes to fit results, or disable a gate. Do not add dependencies or change lockfiles merely to clear tests: any dependency/lock change must be required by this documented slice, pinned and explained. Do not break v1 public formats or broaden the approved profile. Do not edit the caller's original project, bypass range checks with path replacement, synthesize evidence or consume hidden oracle data. Changes to tests/test_gate_wiring.py's capability count are permitted only when integrating the new evaluation capability, not to hide omissions.\n\n## Integration ownership\n\nThis is implementation/release integration in the DESIGN lane, not a second-opinion review. Own executable scenario registration, dual-format reconciliation, any explicitly listed gate maintenance, reproducible release evidence, and archive after actual delivery and passing checks. Do not archive solely because the ticket was created or tests were planned. Before archive run the named overlay meter; after archive run `ah check --run-tests` and strict validation, recording the actual archive path and shipped commit. A separate REVIEW child inspects the completed output; this ticket does not wait on that child (no review/archive dependency cycle). Any audit failure reopens or creates an implementation fix and blocks epic completion.\n\nIndependent audit handoff: wild-aoq.6. Parent wild-aoq remains open until both integration and audit succeed.\n\n## Shared-file coordination\n\n- experiments/update_eval.py: coordinate with wild-aoq.1, wild-aoq.2, wild-aoq.3.\n- experiments/update_fixtures/: coordinate with wild-aoq.2, wild-aoq.3.\n- tests/test_update_eval_execution.py: coordinate with wild-aoq.3, wild-aoq.6.\n\nBefore parallel work, compare each listed path with metadata.base_commit, agree narrow edits to shared commands/records, and re-read/revalidate the protocol after another ticket lands. Re-anchor only after revalidation. Review-only tickets inspect these paths without modifying them. Serialized successors still re-read predecessor changes. Do not add broad blockers or split modules solely to clear an overlap warning. In particular, wild-mh5.2 and wild-nic.1 can proceed together after the initial protocol, but must coordinate src/main.rs, src/formats.rs and the local schema/reference.\n",
+            "design": "openspec/changes/add-update-evaluation-harness/design.md",
+            "id": "wild-aoq.4",
+            "issue_type": "task",
+            "labels": [
+              "complexity:l",
+              "design",
+              "proposal-pending"
+            ],
+            "metadata": {
+              "audit_handoff": "wild-aoq.6",
+              "base_commit": "ec45ee7f5fde23f6210c7398a00be3e1ef2fb4e5",
+              "complexity": "L",
+              "files": [
+                "experiments/update_eval.py",
+                "experiments/update_fixtures/",
+                "tests/test_update_eval_execution.py",
+                "openspec/changes/add-update-evaluation-harness/",
+                "openspec/specs/wild-evaluate/spec.md",
+                ".espectacular/wild-evaluate/",
+                "tests/test_gate_wiring.py"
+              ],
+              "lane": "DESIGN",
+              "meter": "ah check --changes add-update-evaluation-harness --run-tests",
+              "meter_available_at_creation": true,
+              "proposal": "add-update-evaluation-harness",
+              "review_fix": "wild-bi3",
+              "scenarios": [],
+              "shared_file_coordination": true,
+              "slice": "E4"
+            },
+            "owner": "charly.vibes@proton.me",
+            "parent": "wild-aoq",
+            "priority": 1,
+            "spec_id": "openspec/changes/add-update-evaluation-harness",
+            "status": "open",
+            "title": "Deliver the reproducible evaluation report and integrated capability",
+            "updated_at": "2026-10-08T14:05:17Z"
+          },
+          {
+            "acceptance_criteria": "All 4 arms receive the same target catalog, priorities, environment, action authority and budget limits; only declared mining/authoring feedback varies.\nThe adversarial suite yields 0 hidden-oracle/other-arm artifact exposures and 0 silent accepted-check deletion bypasses across A-D.\nOriginal range exclusions are demonstrable, actual source/target/closure commitments are graded, and timeouts/abandonment/setup/repair costs remain in task totals.\nA native-tool arm is not required to fabricate Wild-format evidence; every arm uses its preregistered outcome mapping and ordinary caches under the shared policy.\nNew source and test files open with Purpose / Responsibilities / Rationale; edits that change an existing file contract update its Rationale.\nRun an actual supported treatment on an unresolved dynamic-use fixture; retain its unknown result beside the independently adjudicated oracle through stored attempt, grade and summary, without relabelling it detection or unsafe acceptance. Injected expected records alone do not satisfy this integration case.",
+            "comment_count": 0,
+            "created_at": "2026-10-08T13:41:10Z",
+            "created_by": "charly vibes",
+            "dependencies": [
+              {
+                "created_at": "2026-10-08T13:41:10Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "wild-aoq",
+                "issue_id": "wild-aoq.3",
+                "metadata": "{}",
+                "type": "parent-child"
+              },
+              {
+                "created_at": "2026-10-08T13:41:11Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "wild-aoq.1",
+                "issue_id": "wild-aoq.3",
+                "metadata": "{}",
+                "type": "blocks"
+              },
+              {
+                "created_at": "2026-10-08T13:41:13Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "wild-mh5.4",
+                "issue_id": "wild-aoq.3",
+                "metadata": "{}",
+                "type": "blocks"
+              },
+              {
+                "created_at": "2026-10-08T13:41:12Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "wild-nic.4",
+                "issue_id": "wild-aoq.3",
+                "metadata": "{}",
+                "type": "blocks"
+              },
+              {
+                "created_at": "2026-10-08T13:41:12Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "wild-aoq.2",
+                "issue_id": "wild-aoq.3",
+                "metadata": "{}",
+                "type": "blocks"
+              }
+            ],
+            "dependency_count": 4,
+            "dependent_count": 1,
+            "description": "## Parent\n\nwild-aoq; openspec/changes/add-update-evaluation-harness/proposal.md\n\n## What to build\n\nA researcher can run A-D on the frozen task set through one trusted host execution path and grade the actual artifacts outside candidate control. Include equal budgets, randomized recorded order, isolated per-arm workspaces and complete attempt accounting; baseline tools keep ordinary tests/logs/caches and the same range-change and migration authority.\n\n**Context:** openspec/changes/add-update-evaluation-harness/design.md — Delivery order and causal comparison; Commands and records; Fixtures and independent grading. Read all proposal deltas before implementing.\n**Lane:** DESIGN; **Complexity:** L. New public behavior/protocol or conformance reasoning is required. Design-lane slices need an interactive review of the named semantics before implementation, then their gates; they are not labelled AFK.\n**Tracer-bullet rationale:** The slice delivers the named observable workflow together with its record handling, interface, error reporting, executable checks and documentation; no standalone layer ticket is needed.\n\n**Files / Systems:**\n- `experiments/update_eval.py`\n- `experiments/update-protocol.schema.json`\n- `experiments/update_fixtures/`\n- `tests/test_update_eval_execution.py`\n\n## Spec scenarios owned\n\n- Unsupported dynamic usage is retained\n- Candidate cannot read its oracle\n- Baseline can attempt the same major update\n- Deleted accepted check does not disappear\n\n## Verifiable Value Claim\n\n**Must (hard gate):** 5 acceptance conditions below pass; 0 unreported acceptance bypasses or fabricated successful outcomes in the slice fixtures.\n**Meter:** `pytest -q tests/test_update_eval_execution.py` (exit 0 required; implement genuine command-level tests, not assertions mirroring implementation).\n**Baseline:** At bca2ec11bb63bc11b75765847c784e301ecfb003, Cargo.toml, src/, tests/runtime/ and experiments/update_eval.py are absent: 0 implemented outcomes for this slice. The named future test path is absent, so its pytest meter is expected to fail until the slice adds real executable tests; existing CI does not prove this behavior.\n**Regression suite:** `JUST_TEMPDIR=/tmp just ci` and `openspec validate --all --strict --no-interactive`. Review meters use the change overlay before archive and `ah check --run-tests` afterward; record both results.\n\n## Acceptance Criteria\n\n- Run an actual supported treatment on an unresolved dynamic-use fixture; retain its unknown result beside the independently adjudicated oracle through stored attempt, grade and summary, without relabelling it detection or unsafe acceptance. Injected expected records alone do not satisfy this integration case.\n- All 4 arms receive the same target catalog, priorities, environment, action authority and budget limits; only declared mining/authoring feedback varies.\n- The adversarial suite yields 0 hidden-oracle/other-arm artifact exposures and 0 silent accepted-check deletion bypasses across A-D.\n- Original range exclusions are demonstrable, actual source/target/closure commitments are graded, and timeouts/abandonment/setup/repair costs remain in task totals.\n- A native-tool arm is not required to fabricate Wild-format evidence; every arm uses its preregistered outcome mapping and ordinary caches under the shared policy.\n- New source and test files open with Purpose / Responsibilities / Rationale; edits that change an existing file contract update its Rationale.\n- Actual CLI/runner artifacts are exercised and checked independently; no canned success responses.\n\n## Blocked by\n\nwild-aoq.1, wild-mh5.4, wild-nic.4, wild-aoq.2\n\n## Workflow\n\n**CRITICAL: Follow Test Driven Development and Tidy First workflows.** Write failing end-to-end tests before implementation. Perform only necessary related cleanup before adding behavior, separately from semantic changes. For review slices, inspect existing tests first and reproduce missing behavior before fixes. Existing approval rules remain in force; this ticket does not add a new approval flow.\n\n## Anti-goals\n\nDo not weaken/delete incumbent assertions, mark missing runtime scenarios implemented, alter expected oracle outcomes to fit results, or disable a gate. Do not add dependencies or change lockfiles merely to clear tests: any dependency/lock change must be required by this documented slice, pinned and explained. Do not break v1 public formats or broaden the approved profile. Do not edit the caller's original project, bypass range checks with path replacement, synthesize evidence or consume hidden oracle data. Changes to tests/test_gate_wiring.py's capability count are permitted only when integrating the new evaluation capability, not to hide omissions.\n\n## Shared-file coordination\n\n- experiments/update_eval.py: coordinate with wild-aoq.1, wild-aoq.2, wild-aoq.4.\n- experiments/update_fixtures/: coordinate with wild-aoq.2, wild-aoq.4.\n- tests/test_update_eval_execution.py: coordinate with wild-aoq.4, wild-aoq.6.\n\nBefore parallel work, compare each listed path with metadata.base_commit, agree narrow edits to shared commands/records, and re-read/revalidate the protocol after another ticket lands. Re-anchor only after revalidation. Review-only tickets inspect these paths without modifying them. Serialized successors still re-read predecessor changes. Do not add broad blockers or split modules solely to clear an overlap warning. In particular, wild-mh5.2 and wild-nic.1 can proceed together after the initial protocol, but must coordinate src/main.rs, src/formats.rs and the local schema/reference.\n",
+            "design": "openspec/changes/add-update-evaluation-harness/design.md",
+            "id": "wild-aoq.3",
+            "issue_type": "task",
+            "labels": [
+              "complexity:l",
+              "design",
+              "proposal-pending"
+            ],
+            "metadata": {
+              "base_commit": "ec45ee7f5fde23f6210c7398a00be3e1ef2fb4e5",
+              "complexity": "L",
+              "files": [
+                "experiments/update_eval.py",
+                "experiments/update-protocol.schema.json",
+                "experiments/update_fixtures/",
+                "tests/test_update_eval_execution.py"
+              ],
+              "lane": "DESIGN",
+              "meter": "pytest -q tests/test_update_eval_execution.py",
+              "meter_available_at_creation": false,
+              "proposal": "add-update-evaluation-harness",
+              "review_fix": "wild-bi3",
+              "scenarios": [
+                "Candidate cannot read its oracle",
+                "Baseline can attempt the same major update",
+                "Deleted accepted check does not disappear",
+                "Unsupported dynamic usage is retained"
+              ],
+              "shared_file_coordination": true,
+              "slice": "E3"
+            },
+            "owner": "charly.vibes@proton.me",
+            "parent": "wild-aoq",
+            "priority": 1,
+            "spec_id": "openspec/changes/add-update-evaluation-harness",
+            "status": "open",
+            "title": "Compare all four arms under equal authority and protected grading",
+            "updated_at": "2026-10-08T14:05:17Z"
+          },
+          {
+            "acceptance_criteria": "All 12 proposed scenarios have executed runtime coverage and the overlay has 0 missing/invalid contracts.\nAdvice/check/observe remain read-only and native registry tip selection is unchanged; only authorized isolated evaluation changes the proposed manifest.\nManual dual-format reconciliation, strict validation, deployed gates and CI pass; archive only after verified delivery and record post-archive meter commands.\nNew source and test files open with Purpose / Responsibilities / Rationale; edits that change an existing file contract update its Rationale.\nOwn scenario registration, dual-format integration and authorized post-delivery archive; supply both pre-archive overlay and post-archive test evidence to the separate review ticket.",
+            "comment_count": 0,
+            "created_at": "2026-10-08T13:41:08Z",
+            "created_by": "charly vibes",
+            "dependencies": [
+              {
+                "created_at": "2026-10-08T13:41:10Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "wild-mh5.5",
+                "issue_id": "wild-nic.5",
+                "metadata": "{}",
+                "type": "blocks"
+              },
+              {
+                "created_at": "2026-10-08T13:41:09Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "wild-nic.4",
+                "issue_id": "wild-nic.5",
+                "metadata": "{}",
+                "type": "blocks"
+              },
+              {
+                "created_at": "2026-10-08T13:41:08Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "wild-nic",
+                "issue_id": "wild-nic.5",
+                "metadata": "{}",
+                "type": "parent-child"
+              }
+            ],
+            "dependency_count": 2,
+            "dependent_count": 2,
+            "description": "## Parent\n\nwild-nic; openspec/changes/add-consumer-update-workflow/proposal.md\n\n## What to build\n\nIntegrate delivered direct/migration behavior and integrate the proposal with the existing advice-only and native-registry rules. Register real runtime correspondence, reconcile dual-format constraints, and archive after delivery without weakening the original modes.\n\n**Context:** openspec/changes/add-consumer-update-workflow/design.md — Existing spec reconciliation; tasks 6; all 12 proposed scenarios. Read all proposal deltas before implementing.\n**Lane:** DESIGN; **Complexity:** L. New public behavior/protocol or conformance reasoning is required. Design-lane slices need an interactive review of the named semantics before implementation, then their gates; they are not labelled AFK.\n**Tracer-bullet rationale:** The slice delivers the named observable workflow together with its record handling, interface, error reporting, executable checks and documentation; no standalone layer ticket is needed.\n\n**Files / Systems:**\n- `openspec/changes/add-consumer-update-workflow/`\n- `openspec/specs/wild-adopt/spec.md`\n- `openspec/specs/wild-compose/spec.md`\n- `docs/wild-formats-v1.md`\n- `.espectacular/wild-adopt/`\n- `.espectacular/wild-compose/`\n- `tests/runtime/`\n\n## Spec scenarios owned\n\n- All 12 scenarios in this proposal, after implementation; do not replace runtime evidence with document checks.\n\n## Verifiable Value Claim\n\n**Must (hard gate):** 3 acceptance conditions below pass; 0 unreported acceptance bypasses or fabricated successful outcomes in the slice fixtures.\n**Meter:** `ah check --changes add-consumer-update-workflow --run-tests` (exit 0 required; implement genuine command-level tests, not assertions mirroring implementation).\n**Baseline:** At bca2ec11bb63bc11b75765847c784e301ecfb003, the corresponding proposal overlay has 12 missing runtime contracts. The review meter is executable now and fails; no runtime pass is claimed.\n**Regression suite:** `JUST_TEMPDIR=/tmp just ci` and `openspec validate --all --strict --no-interactive`. Review meters use the change overlay before archive and `ah check --run-tests` afterward; record both results.\n\n## Acceptance Criteria\n\n- All 12 proposed scenarios have executed runtime coverage and the overlay has 0 missing/invalid contracts.\n- Advice/check/observe remain read-only and native registry tip selection is unchanged; only authorized isolated evaluation changes the proposed manifest.\n- Manual dual-format reconciliation, strict validation, deployed gates and CI pass; archive only after verified delivery and record post-archive meter commands.\n- New source and test files open with Purpose / Responsibilities / Rationale; edits that change an existing file contract update its Rationale.\n- Actual CLI/runner artifacts are exercised and checked independently; no canned success responses.\n\n## Blocked by\n\nwild-mh5.5, wild-nic.4\n\n## Workflow\n\n**CRITICAL: Follow Test Driven Development and Tidy First workflows.** Write failing end-to-end tests before implementation. Perform only necessary related cleanup before adding behavior, separately from semantic changes. For review slices, inspect existing tests first and reproduce missing behavior before fixes. Existing approval rules remain in force; this ticket does not add a new approval flow.\n\n## Anti-goals\n\nDo not weaken/delete incumbent assertions, mark missing runtime scenarios implemented, alter expected oracle outcomes to fit results, or disable a gate. Do not add dependencies or change lockfiles merely to clear tests: any dependency/lock change must be required by this documented slice, pinned and explained. Do not break v1 public formats or broaden the approved profile. Do not edit the caller's original project, bypass range checks with path replacement, synthesize evidence or consume hidden oracle data. Changes to tests/test_gate_wiring.py's capability count are permitted only when integrating the new evaluation capability, not to hide omissions.\n\n## Integration ownership\n\nThis is implementation/release integration in the DESIGN lane, not a second-opinion review. Own executable scenario registration, dual-format reconciliation, any explicitly listed gate maintenance, reproducible release evidence, and archive after actual delivery and passing checks. Do not archive solely because the ticket was created or tests were planned. Before archive run the named overlay meter; after archive run `ah check --run-tests` and strict validation, recording the actual archive path and shipped commit. A separate REVIEW child inspects the completed output; this ticket does not wait on that child (no review/archive dependency cycle). Any audit failure reopens or creates an implementation fix and blocks epic completion.\n\nIndependent audit handoff: wild-nic.6. Parent wild-nic remains open until both integration and audit succeed.\n\n## Shared-file coordination\n\n- openspec/specs/wild-adopt/spec.md: coordinate with wild-mh5.5, wild-mh5.6, wild-nic.6.\n\nBefore parallel work, compare each listed path with metadata.base_commit, agree narrow edits to shared commands/records, and re-read/revalidate the protocol after another ticket lands. Re-anchor only after revalidation. Review-only tickets inspect these paths without modifying them. Serialized successors still re-read predecessor changes. Do not add broad blockers or split modules solely to clear an overlap warning. In particular, wild-mh5.2 and wild-nic.1 can proceed together after the initial protocol, but must coordinate src/main.rs, src/formats.rs and the local schema/reference.\n",
+            "design": "openspec/changes/add-consumer-update-workflow/design.md",
+            "id": "wild-nic.5",
+            "issue_type": "task",
+            "labels": [
+              "complexity:l",
+              "design",
+              "proposal-pending"
+            ],
+            "metadata": {
+              "audit_handoff": "wild-nic.6",
+              "base_commit": "ec45ee7f5fde23f6210c7398a00be3e1ef2fb4e5",
+              "complexity": "L",
+              "files": [
+                "openspec/changes/add-consumer-update-workflow/",
+                "openspec/specs/wild-adopt/spec.md",
+                "openspec/specs/wild-compose/spec.md",
+                "docs/wild-formats-v1.md",
+                ".espectacular/wild-adopt/",
+                ".espectacular/wild-compose/",
+                "tests/runtime/"
+              ],
+              "lane": "DESIGN",
+              "meter": "ah check --changes add-consumer-update-workflow --run-tests",
+              "meter_available_at_creation": true,
+              "proposal": "add-consumer-update-workflow",
+              "review_fix": "wild-bi3",
+              "scenarios": [],
+              "shared_file_coordination": true,
+              "slice": "U5"
+            },
+            "owner": "charly.vibes@proton.me",
+            "parent": "wild-nic",
+            "priority": 1,
+            "spec_id": "openspec/changes/add-consumer-update-workflow",
+            "status": "open",
+            "title": "Deliver the update workflow with verified runtime conformance",
+            "updated_at": "2026-10-08T14:05:16Z"
+          },
+          {
+            "acceptance_criteria": "At least 1 supplied migration passes original intended outcomes and is labelled migration with every consumer/adapter edit included.\nDeleting a protected test, consumer usage or obligation without external intent authority produces 0 manufactured direct-update successes.\nAn intentional obligation transition is separately labelled and excluded from backward-compatible direct results; failures preserve original evidence and artifact identities.\nNew source and test files open with Purpose / Responsibilities / Rationale; edits that change an existing file contract update its Rationale.",
+            "comment_count": 0,
+            "created_at": "2026-10-08T13:41:07Z",
+            "created_by": "charly vibes",
+            "dependencies": [
+              {
+                "created_at": "2026-10-08T13:41:08Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "wild-nic.3",
+                "issue_id": "wild-nic.4",
+                "metadata": "{}",
+                "type": "blocks"
+              },
+              {
+                "created_at": "2026-10-08T13:41:07Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "wild-nic",
+                "issue_id": "wild-nic.4",
+                "metadata": "{}",
+                "type": "parent-child"
+              }
+            ],
+            "dependency_count": 1,
+            "dependent_count": 2,
+            "description": "## Parent\n\nwild-nic; openspec/changes/add-consumer-update-workflow/proposal.md\n\n## What to build\n\nA caller can submit a consumer/adapter patch as a separately committed update plan and obtain a validated migration diff. Preserve original intended outcomes, recompute resulting demand/closure and distinguish migration from direct update and authorized intentional change.\n\n**Context:** openspec/changes/add-consumer-update-workflow/design.md — Acceptance and identity; Direct updates and migrations remain distinct. Read all proposal deltas before implementing.\n**Lane:** DESIGN; **Complexity:** L. New public behavior/protocol or conformance reasoning is required. Design-lane slices need an interactive review of the named semantics before implementation, then their gates; they are not labelled AFK.\n**Tracer-bullet rationale:** The slice delivers the named observable workflow together with its record handling, interface, error reporting, executable checks and documentation; no standalone layer ticket is needed.\n\n**Files / Systems:**\n- `src/update.rs`\n- `src/check.rs`\n- `schemas/wild-local-v1.schema.json`\n- `docs/wild-local-v1.md`\n- `tests/runtime/test_update_migration.py`\n\n## Spec scenarios owned\n\n- Consumer repair is a migration\n- Removed assertion is not preserved behavior\n\n## Verifiable Value Claim\n\n**Must (hard gate):** 3 acceptance conditions below pass; 0 unreported acceptance bypasses or fabricated successful outcomes in the slice fixtures.\n**Meter:** `pytest -q tests/runtime/test_update_migration.py` (exit 0 required; implement genuine command-level tests, not assertions mirroring implementation).\n**Baseline:** At bca2ec11bb63bc11b75765847c784e301ecfb003, Cargo.toml, src/, tests/runtime/ and experiments/update_eval.py are absent: 0 implemented outcomes for this slice. The named future test path is absent, so its pytest meter is expected to fail until the slice adds real executable tests; existing CI does not prove this behavior.\n**Regression suite:** `JUST_TEMPDIR=/tmp just ci` and `openspec validate --all --strict --no-interactive`. Review meters use the change overlay before archive and `ah check --run-tests` afterward; record both results.\n\n## Acceptance Criteria\n\n- At least 1 supplied migration passes original intended outcomes and is labelled migration with every consumer/adapter edit included.\n- Deleting a protected test, consumer usage or obligation without external intent authority produces 0 manufactured direct-update successes.\n- An intentional obligation transition is separately labelled and excluded from backward-compatible direct results; failures preserve original evidence and artifact identities.\n- New source and test files open with Purpose / Responsibilities / Rationale; edits that change an existing file contract update its Rationale.\n- Actual CLI/runner artifacts are exercised and checked independently; no canned success responses.\n\n## Blocked by\n\nwild-nic.3\n\n## Workflow\n\n**CRITICAL: Follow Test Driven Development and Tidy First workflows.** Write failing end-to-end tests before implementation. Perform only necessary related cleanup before adding behavior, separately from semantic changes. For review slices, inspect existing tests first and reproduce missing behavior before fixes. Existing approval rules remain in force; this ticket does not add a new approval flow.\n\n## Anti-goals\n\nDo not weaken/delete incumbent assertions, mark missing runtime scenarios implemented, alter expected oracle outcomes to fit results, or disable a gate. Do not add dependencies or change lockfiles merely to clear tests: any dependency/lock change must be required by this documented slice, pinned and explained. Do not break v1 public formats or broaden the approved profile. Do not edit the caller's original project, bypass range checks with path replacement, synthesize evidence or consume hidden oracle data. Changes to tests/test_gate_wiring.py's capability count are permitted only when integrating the new evaluation capability, not to hide omissions.\n\n## Shared-file coordination\n\n- schemas/wild-local-v1.schema.json: coordinate with wild-mh5.1, wild-mh5.2, wild-mh5.3, wild-mh5.4, wild-nic.1, wild-nic.2, wild-nic.3.\n- docs/wild-local-v1.md: coordinate with wild-mh5.1, wild-mh5.2, wild-mh5.3, wild-mh5.4, wild-nic.1.\n- src/check.rs: coordinate with wild-mh5.2, wild-mh5.3, wild-mh5.4, wild-nic.3.\n- src/update.rs: coordinate with wild-nic.1, wild-nic.2, wild-nic.3.\n\nBefore parallel work, compare each listed path with metadata.base_commit, agree narrow edits to shared commands/records, and re-read/revalidate the protocol after another ticket lands. Re-anchor only after revalidation. Review-only tickets inspect these paths without modifying them. Serialized successors still re-read predecessor changes. Do not add broad blockers or split modules solely to clear an overlap warning. In particular, wild-mh5.2 and wild-nic.1 can proceed together after the initial protocol, but must coordinate src/main.rs, src/formats.rs and the local schema/reference.\n",
+            "design": "openspec/changes/add-consumer-update-workflow/design.md",
+            "id": "wild-nic.4",
+            "issue_type": "task",
+            "labels": [
+              "complexity:l",
+              "design",
+              "proposal-pending"
+            ],
+            "metadata": {
+              "base_commit": "ec45ee7f5fde23f6210c7398a00be3e1ef2fb4e5",
+              "complexity": "L",
+              "files": [
+                "src/update.rs",
+                "src/check.rs",
+                "schemas/wild-local-v1.schema.json",
+                "docs/wild-local-v1.md",
+                "tests/runtime/test_update_migration.py"
+              ],
+              "lane": "DESIGN",
+              "meter": "pytest -q tests/runtime/test_update_migration.py",
+              "meter_available_at_creation": false,
+              "proposal": "add-consumer-update-workflow",
+              "review_fix": "wild-bi3",
+              "scenarios": [
+                "Consumer repair is a migration",
+                "Removed assertion is not preserved behavior"
+              ],
+              "shared_file_coordination": true,
+              "slice": "U4"
+            },
+            "owner": "charly.vibes@proton.me",
+            "parent": "wild-nic",
+            "priority": 1,
+            "spec_id": "openspec/changes/add-consumer-update-workflow",
+            "status": "open",
+            "title": "Validate a supplied migration without rewriting its intended outcomes",
+            "updated_at": "2026-10-08T14:05:16Z"
+          },
+          {
+            "acceptance_criteria": "At least 1 independently valid compatible excluded target is delivered and at least 1 incompatible permitted patch is refused through actual Cargo builds/checks.\nAll required dependencies/relations/declared singletons are checked; uncontracted required entries remain in closure/coverage and refuse a complete-structure policy.\nWrong target, failed required tests, changed inputs or failed output persistence result in 0 delivered-update claims.\nA direct diff changes only manifest/lock, retains exact artifacts and leaves the original checkout unchanged; local reports make no registry certificate or newest-tip claim.\nNew source and test files open with Purpose / Responsibilities / Rationale; edits that change an existing file contract update its Rationale.",
+            "comment_count": 0,
+            "created_at": "2026-10-08T13:41:04Z",
+            "created_by": "charly vibes",
+            "dependencies": [
+              {
+                "created_at": "2026-10-08T13:41:06Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "wild-mh5.4",
+                "issue_id": "wild-nic.3",
+                "metadata": "{}",
+                "type": "blocks"
+              },
+              {
+                "created_at": "2026-10-08T13:41:05Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "wild-nic.2",
+                "issue_id": "wild-nic.3",
+                "metadata": "{}",
+                "type": "blocks"
+              },
+              {
+                "created_at": "2026-10-08T13:41:04Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "wild-nic",
+                "issue_id": "wild-nic.3",
+                "metadata": "{}",
+                "type": "parent-child"
+              }
+            ],
+            "dependency_count": 2,
+            "dependent_count": 1,
+            "description": "## Parent\n\nwild-nic; openspec/changes/add-consumer-update-workflow/proposal.md\n\n## What to build\n\nA caller can complete one compatible out-of-range update and receive a durable pinned manifest/lock diff bound to the actual Cargo artifacts. Connect host resolution, full assembly checks, fixed-lock build/tests, protected obligations and durable output into one direct-update path.\n\n**Context:** openspec/changes/add-consumer-update-workflow/design.md — State transitions 5-8; Acceptance and identity; Local host-selected assembly validation. Read all proposal deltas before implementing.\n**Lane:** DESIGN; **Complexity:** L. New public behavior/protocol or conformance reasoning is required. Design-lane slices need an interactive review of the named semantics before implementation, then their gates; they are not labelled AFK.\n**Tracer-bullet rationale:** The slice delivers the named observable workflow together with its record handling, interface, error reporting, executable checks and documentation; no standalone layer ticket is needed.\n\n**Files / Systems:**\n- `src/update.rs`\n- `src/cargo_host.rs`\n- `src/check.rs`\n- `schemas/wild-local-v1.schema.json`\n- `tests/runtime/test_direct_update.py`\n\n## Spec scenarios owned\n\n- Compatible release outside the old range\n- Permitted patch breaks a consumer\n- Failed persistence or stale base cannot deliver\n- New provider dependency is not hidden by demand restriction\n- Unknown dependency remains visible\n- Local pin does not claim newest lineage tip\n\n## Verifiable Value Claim\n\n**Must (hard gate):** 4 acceptance conditions below pass; 0 unreported acceptance bypasses or fabricated successful outcomes in the slice fixtures.\n**Meter:** `pytest -q tests/runtime/test_direct_update.py` (exit 0 required; implement genuine command-level tests, not assertions mirroring implementation).\n**Baseline:** At bca2ec11bb63bc11b75765847c784e301ecfb003, Cargo.toml, src/, tests/runtime/ and experiments/update_eval.py are absent: 0 implemented outcomes for this slice. The named future test path is absent, so its pytest meter is expected to fail until the slice adds real executable tests; existing CI does not prove this behavior.\n**Regression suite:** `JUST_TEMPDIR=/tmp just ci` and `openspec validate --all --strict --no-interactive`. Review meters use the change overlay before archive and `ah check --run-tests` afterward; record both results.\n\n## Acceptance Criteria\n\n- At least 1 independently valid compatible excluded target is delivered and at least 1 incompatible permitted patch is refused through actual Cargo builds/checks.\n- All required dependencies/relations/declared singletons are checked; uncontracted required entries remain in closure/coverage and refuse a complete-structure policy.\n- Wrong target, failed required tests, changed inputs or failed output persistence result in 0 delivered-update claims.\n- A direct diff changes only manifest/lock, retains exact artifacts and leaves the original checkout unchanged; local reports make no registry certificate or newest-tip claim.\n- New source and test files open with Purpose / Responsibilities / Rationale; edits that change an existing file contract update its Rationale.\n- Actual CLI/runner artifacts are exercised and checked independently; no canned success responses.\n\n## Blocked by\n\nwild-mh5.4, wild-nic.2\n\n## Workflow\n\n**CRITICAL: Follow Test Driven Development and Tidy First workflows.** Write failing end-to-end tests before implementation. Perform only necessary related cleanup before adding behavior, separately from semantic changes. For review slices, inspect existing tests first and reproduce missing behavior before fixes. Existing approval rules remain in force; this ticket does not add a new approval flow.\n\n## Anti-goals\n\nDo not weaken/delete incumbent assertions, mark missing runtime scenarios implemented, alter expected oracle outcomes to fit results, or disable a gate. Do not add dependencies or change lockfiles merely to clear tests: any dependency/lock change must be required by this documented slice, pinned and explained. Do not break v1 public formats or broaden the approved profile. Do not edit the caller's original project, bypass range checks with path replacement, synthesize evidence or consume hidden oracle data. Changes to tests/test_gate_wiring.py's capability count are permitted only when integrating the new evaluation capability, not to hide omissions.\n\n## Shared-file coordination\n\n- schemas/wild-local-v1.schema.json: coordinate with wild-mh5.1, wild-mh5.2, wild-mh5.3, wild-mh5.4, wild-nic.1, wild-nic.2, wild-nic.4.\n- src/check.rs: coordinate with wild-mh5.2, wild-mh5.3, wild-mh5.4, wild-nic.4.\n- src/update.rs: coordinate with wild-nic.1, wild-nic.2, wild-nic.4.\n\nBefore parallel work, compare each listed path with metadata.base_commit, agree narrow edits to shared commands/records, and re-read/revalidate the protocol after another ticket lands. Re-anchor only after revalidation. Review-only tickets inspect these paths without modifying them. Serialized successors still re-read predecessor changes. Do not add broad blockers or split modules solely to clear an overlap warning. In particular, wild-mh5.2 and wild-nic.1 can proceed together after the initial protocol, but must coordinate src/main.rs, src/formats.rs and the local schema/reference.\n",
+            "design": "openspec/changes/add-consumer-update-workflow/design.md",
+            "id": "wild-nic.3",
+            "issue_type": "task",
+            "labels": [
+              "complexity:l",
+              "design",
+              "proposal-pending"
+            ],
+            "metadata": {
+              "base_commit": "ec45ee7f5fde23f6210c7398a00be3e1ef2fb4e5",
+              "complexity": "L",
+              "files": [
+                "src/update.rs",
+                "src/cargo_host.rs",
+                "src/check.rs",
+                "schemas/wild-local-v1.schema.json",
+                "tests/runtime/test_direct_update.py"
+              ],
+              "lane": "DESIGN",
+              "meter": "pytest -q tests/runtime/test_direct_update.py",
+              "meter_available_at_creation": false,
+              "proposal": "add-consumer-update-workflow",
+              "review_fix": "wild-bi3",
+              "scenarios": [
+                "Compatible release outside the old range",
+                "Permitted patch breaks a consumer",
+                "Failed persistence or stale base cannot deliver",
+                "New provider dependency is not hidden by demand restriction",
+                "Unknown dependency remains visible",
+                "Local pin does not claim newest lineage tip"
+              ],
+              "shared_file_coordination": true,
+              "slice": "U3"
+            },
+            "owner": "charly.vibes@proton.me",
+            "parent": "wild-nic",
+            "priority": 1,
+            "spec_id": "openspec/changes/add-consumer-update-workflow",
+            "status": "open",
+            "title": "Deliver a validated pinned direct update beyond the original range",
+            "updated_at": "2026-10-08T14:05:16Z"
+          },
+          {
+            "acceptance_criteria": "All 13 proposed scenarios have actual executed runtime coverage and the overlay reports 0 missing/invalid test contracts.\nExisting document/prototype/v1 wire gates remain green and unsupported general-runtime features remain explicitly future behavior.\nStrict validation and reference closure pass before and after apply/archive; archive only after deployment of the local tool, recording the resulting paths and test evidence.\nNew source and test files open with Purpose / Responsibilities / Rationale; edits that change an existing file contract update its Rationale.\nOwn scenario registration, dual-format integration and authorized post-delivery archive; supply both pre-archive overlay and post-archive test evidence to the separate review ticket.",
+            "comment_count": 0,
+            "created_at": "2026-10-08T13:41:03Z",
+            "created_by": "charly vibes",
+            "dependencies": [
+              {
+                "created_at": "2026-10-08T13:41:03Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "wild-mh5",
+                "issue_id": "wild-mh5.5",
+                "metadata": "{}",
+                "type": "parent-child"
+              },
+              {
+                "created_at": "2026-10-08T13:41:03Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "wild-mh5.4",
+                "issue_id": "wild-mh5.5",
+                "metadata": "{}",
+                "type": "blocks"
+              }
+            ],
+            "dependency_count": 1,
+            "dependent_count": 2,
+            "description": "## Parent\n\nwild-mh5; openspec/changes/add-local-contract-checking/proposal.md\n\n## What to build\n\nIntegrate the completed extraction/check/protection/law paths against every local-checking proposal scenario. Register real executable correspondence, reconcile scoped dual-format rules, and archive the change only after delivered behavior is verified. Do not count document checks as runtime conformance.\n\n**Context:** openspec/changes/add-local-contract-checking/design.md — Spec integration; tasks 6; all 13 proposed scenarios. Read all proposal deltas before implementing.\n**Lane:** DESIGN; **Complexity:** L. New public behavior/protocol or conformance reasoning is required. Design-lane slices need an interactive review of the named semantics before implementation, then their gates; they are not labelled AFK.\n**Tracer-bullet rationale:** The slice delivers the named observable workflow together with its record handling, interface, error reporting, executable checks and documentation; no standalone layer ticket is needed.\n\n**Files / Systems:**\n- `openspec/changes/add-local-contract-checking/`\n- `openspec/specs/wild-extract/spec.md`\n- `openspec/specs/wild-adopt/spec.md`\n- `openspec/specs/wild-tiers/spec.md`\n- `.espectacular/wild-extract/`\n- `.espectacular/wild-adopt/`\n- `.espectacular/wild-tiers/`\n- `tests/runtime/`\n\n## Spec scenarios owned\n\n- All 13 scenarios in this proposal, after implementation; do not replace runtime evidence with document checks.\n\n## Verifiable Value Claim\n\n**Must (hard gate):** 3 acceptance conditions below pass; 0 unreported acceptance bypasses or fabricated successful outcomes in the slice fixtures.\n**Meter:** `ah check --changes add-local-contract-checking --run-tests` (exit 0 required; implement genuine command-level tests, not assertions mirroring implementation).\n**Baseline:** At bca2ec11bb63bc11b75765847c784e301ecfb003, the corresponding proposal overlay has 13 missing runtime contracts. The review meter is executable now and fails; no runtime pass is claimed.\n**Regression suite:** `JUST_TEMPDIR=/tmp just ci` and `openspec validate --all --strict --no-interactive`. Review meters use the change overlay before archive and `ah check --run-tests` afterward; record both results.\n\n## Acceptance Criteria\n\n- All 13 proposed scenarios have actual executed runtime coverage and the overlay reports 0 missing/invalid test contracts.\n- Existing document/prototype/v1 wire gates remain green and unsupported general-runtime features remain explicitly future behavior.\n- Strict validation and reference closure pass before and after apply/archive; archive only after deployment of the local tool, recording the resulting paths and test evidence.\n- New source and test files open with Purpose / Responsibilities / Rationale; edits that change an existing file contract update its Rationale.\n- Actual CLI/runner artifacts are exercised and checked independently; no canned success responses.\n\n## Blocked by\n\nwild-mh5.4\n\n## Workflow\n\n**CRITICAL: Follow Test Driven Development and Tidy First workflows.** Write failing end-to-end tests before implementation. Perform only necessary related cleanup before adding behavior, separately from semantic changes. For review slices, inspect existing tests first and reproduce missing behavior before fixes. Existing approval rules remain in force; this ticket does not add a new approval flow.\n\n## Anti-goals\n\nDo not weaken/delete incumbent assertions, mark missing runtime scenarios implemented, alter expected oracle outcomes to fit results, or disable a gate. Do not add dependencies or change lockfiles merely to clear tests: any dependency/lock change must be required by this documented slice, pinned and explained. Do not break v1 public formats or broaden the approved profile. Do not edit the caller's original project, bypass range checks with path replacement, synthesize evidence or consume hidden oracle data. Changes to tests/test_gate_wiring.py's capability count are permitted only when integrating the new evaluation capability, not to hide omissions.\n\n## Integration ownership\n\nThis is implementation/release integration in the DESIGN lane, not a second-opinion review. Own executable scenario registration, dual-format reconciliation, any explicitly listed gate maintenance, reproducible release evidence, and archive after actual delivery and passing checks. Do not archive solely because the ticket was created or tests were planned. Before archive run the named overlay meter; after archive run `ah check --run-tests` and strict validation, recording the actual archive path and shipped commit. A separate REVIEW child inspects the completed output; this ticket does not wait on that child (no review/archive dependency cycle). Any audit failure reopens or creates an implementation fix and blocks epic completion.\n\nIndependent audit handoff: wild-mh5.6. Parent wild-mh5 remains open until both integration and audit succeed.\n\n## Shared-file coordination\n\n- openspec/specs/wild-adopt/spec.md: coordinate with wild-nic.5, wild-mh5.6, wild-nic.6.\n\nBefore parallel work, compare each listed path with metadata.base_commit, agree narrow edits to shared commands/records, and re-read/revalidate the protocol after another ticket lands. Re-anchor only after revalidation. Review-only tickets inspect these paths without modifying them. Serialized successors still re-read predecessor changes. Do not add broad blockers or split modules solely to clear an overlap warning. In particular, wild-mh5.2 and wild-nic.1 can proceed together after the initial protocol, but must coordinate src/main.rs, src/formats.rs and the local schema/reference.\n",
+            "design": "openspec/changes/add-local-contract-checking/design.md",
+            "id": "wild-mh5.5",
+            "issue_type": "task",
+            "labels": [
+              "complexity:l",
+              "design",
+              "proposal-pending"
+            ],
+            "metadata": {
+              "audit_handoff": "wild-mh5.6",
+              "base_commit": "ec45ee7f5fde23f6210c7398a00be3e1ef2fb4e5",
+              "complexity": "L",
+              "files": [
+                "openspec/changes/add-local-contract-checking/",
+                "openspec/specs/wild-extract/spec.md",
+                "openspec/specs/wild-adopt/spec.md",
+                "openspec/specs/wild-tiers/spec.md",
+                ".espectacular/wild-extract/",
+                ".espectacular/wild-adopt/",
+                ".espectacular/wild-tiers/",
+                "tests/runtime/"
+              ],
+              "lane": "DESIGN",
+              "meter": "ah check --changes add-local-contract-checking --run-tests",
+              "meter_available_at_creation": true,
+              "proposal": "add-local-contract-checking",
+              "review_fix": "wild-bi3",
+              "scenarios": [],
+              "shared_file_coordination": true,
+              "slice": "L5"
+            },
+            "owner": "charly.vibes@proton.me",
+            "parent": "wild-mh5",
+            "priority": 1,
+            "spec_id": "openspec/changes/add-local-contract-checking",
+            "status": "open",
+            "title": "Deliver the local checker with verified runtime conformance",
+            "updated_at": "2026-10-08T14:05:15Z"
+          },
+          {
+            "acceptance_criteria": "An uncommitted candidate authority file is refused before any edit or project execution; stale base/plan/environment commitments refuse.\nThe authorized fixture resolves the exact intended source/release through real Cargo; wrong selection records both identities and refuses.\nRuntime/target/provenance/license/organization constraints remain enforced independently of range changes; missing required evidence stays unknown.\nSymlink escape, failed isolation and interrupted execution leave 0 changes in the original worktree; pre-existing baseline failure is not attributed to the candidate.\nNew source and test files open with Purpose / Responsibilities / Rationale; edits that change an existing file contract update its Rationale.",
+            "comment_count": 0,
+            "created_at": "2026-10-08T13:41:00Z",
+            "created_by": "charly vibes",
+            "dependencies": [
+              {
+                "created_at": "2026-10-08T14:00:09Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "wild-aoq.5",
+                "issue_id": "wild-nic.2",
+                "metadata": "{}",
+                "type": "blocks"
+              },
+              {
+                "created_at": "2026-10-08T13:41:01Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "wild-mh5.3",
+                "issue_id": "wild-nic.2",
+                "metadata": "{}",
+                "type": "blocks"
+              },
+              {
+                "created_at": "2026-10-08T13:41:00Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "wild-nic",
+                "issue_id": "wild-nic.2",
+                "metadata": "{}",
+                "type": "parent-child"
+              },
+              {
+                "created_at": "2026-10-08T13:41:01Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "wild-nic.1",
+                "issue_id": "wild-nic.2",
+                "metadata": "{}",
+                "type": "blocks"
+              }
+            ],
+            "dependency_count": 3,
+            "dependent_count": 1,
+            "description": "## Parent\n\nwild-nic; openspec/changes/add-consumer-update-workflow/proposal.md\n\n## What to build\n\nA caller can evaluate a committed plan with trusted external authority, run baseline checks and actual offline Cargo resolution in a disposable workspace, and inspect the selected target and full closure. This slice provides evaluated host evidence; delivered-update status waits for the integrated checks in U3.\n\n**Context:** openspec/changes/add-consumer-update-workflow/design.md — Commands and immutable records; State transitions 3-5; isolation and environment constraints. Read all proposal deltas before implementing.\n**Lane:** DESIGN; **Complexity:** L. New public behavior/protocol or conformance reasoning is required. Design-lane slices need an interactive review of the named semantics before implementation, then their gates; they are not labelled AFK.\n**Tracer-bullet rationale:** The slice delivers the named observable workflow together with its record handling, interface, error reporting, executable checks and documentation; no standalone layer ticket is needed.\n\n**Files / Systems:**\n- `src/update.rs`\n- `src/cargo_host.rs`\n- `src/formats.rs`\n- `schemas/wild-local-v1.schema.json`\n- `tests/runtime/test_update_resolution.py`\n\n## Spec scenarios owned\n\n- Candidate self-authorization fails\n- Cargo selects a different artifact\n- Environment constraint survives range relaxation\n\n## Verifiable Value Claim\n\n**Must (hard gate):** 4 acceptance conditions below pass; 0 unreported acceptance bypasses or fabricated successful outcomes in the slice fixtures.\n**Meter:** `pytest -q tests/runtime/test_update_resolution.py` (exit 0 required; implement genuine command-level tests, not assertions mirroring implementation).\n**Baseline:** At bca2ec11bb63bc11b75765847c784e301ecfb003, Cargo.toml, src/, tests/runtime/ and experiments/update_eval.py are absent: 0 implemented outcomes for this slice. The named future test path is absent, so its pytest meter is expected to fail until the slice adds real executable tests; existing CI does not prove this behavior.\n**Regression suite:** `JUST_TEMPDIR=/tmp just ci` and `openspec validate --all --strict --no-interactive`. Review meters use the change overlay before archive and `ah check --run-tests` afterward; record both results.\n\n## Acceptance Criteria\n\n- An uncommitted candidate authority file is refused before any edit or project execution; stale base/plan/environment commitments refuse.\n- The authorized fixture resolves the exact intended source/release through real Cargo; wrong selection records both identities and refuses.\n- Runtime/target/provenance/license/organization constraints remain enforced independently of range changes; missing required evidence stays unknown.\n- Symlink escape, failed isolation and interrupted execution leave 0 changes in the original worktree; pre-existing baseline failure is not attributed to the candidate.\n- New source and test files open with Purpose / Responsibilities / Rationale; edits that change an existing file contract update its Rationale.\n- Actual CLI/runner artifacts are exercised and checked independently; no canned success responses.\n\n## Blocked by\n\nwild-aoq.5, wild-mh5.3, wild-nic.1\n\n## Workflow\n\n**CRITICAL: Follow Test Driven Development and Tidy First workflows.** Write failing end-to-end tests before implementation. Perform only necessary related cleanup before adding behavior, separately from semantic changes. For review slices, inspect existing tests first and reproduce missing behavior before fixes. Existing approval rules remain in force; this ticket does not add a new approval flow.\n\n## Anti-goals\n\nDo not weaken/delete incumbent assertions, mark missing runtime scenarios implemented, alter expected oracle outcomes to fit results, or disable a gate. Do not add dependencies or change lockfiles merely to clear tests: any dependency/lock change must be required by this documented slice, pinned and explained. Do not break v1 public formats or broaden the approved profile. Do not edit the caller's original project, bypass range checks with path replacement, synthesize evidence or consume hidden oracle data. Changes to tests/test_gate_wiring.py's capability count are permitted only when integrating the new evaluation capability, not to hide omissions.\n\n## Narrow fixture prerequisite\n\nwild-aoq.5 supplies the initial native update pair and E1/E4 examples. Broad E5 cohort wild-aoq.2 and metric engine wild-aoq.1 are not prerequisites for this slice. They remain prerequisites for comparative execution in wild-aoq.3.\n\n## Shared-file coordination\n\n- src/formats.rs: coordinate with wild-mh5.1, wild-mh5.2, wild-mh5.3, wild-mh5.4, wild-nic.1.\n- schemas/wild-local-v1.schema.json: coordinate with wild-mh5.1, wild-mh5.2, wild-mh5.3, wild-mh5.4, wild-nic.1, wild-nic.3, wild-nic.4.\n- src/update.rs: coordinate with wild-nic.1, wild-nic.3, wild-nic.4.\n\nBefore parallel work, compare each listed path with metadata.base_commit, agree narrow edits to shared commands/records, and re-read/revalidate the protocol after another ticket lands. Re-anchor only after revalidation. Review-only tickets inspect these paths without modifying them. Serialized successors still re-read predecessor changes. Do not add broad blockers or split modules solely to clear an overlap warning. In particular, wild-mh5.2 and wild-nic.1 can proceed together after the initial protocol, but must coordinate src/main.rs, src/formats.rs and the local schema/reference.\n",
+            "design": "openspec/changes/add-consumer-update-workflow/design.md",
+            "id": "wild-nic.2",
+            "issue_type": "task",
+            "labels": [
+              "complexity:l",
+              "design",
+              "proposal-pending"
+            ],
+            "metadata": {
+              "base_commit": "ec45ee7f5fde23f6210c7398a00be3e1ef2fb4e5",
+              "complexity": "L",
+              "files": [
+                "src/update.rs",
+                "src/cargo_host.rs",
+                "src/formats.rs",
+                "schemas/wild-local-v1.schema.json",
+                "tests/runtime/test_update_resolution.py"
+              ],
+              "lane": "DESIGN",
+              "meter": "pytest -q tests/runtime/test_update_resolution.py",
+              "meter_available_at_creation": false,
+              "proposal": "add-consumer-update-workflow",
+              "review_fix": "wild-bi3",
+              "scenarios": [
+                "Candidate self-authorization fails",
+                "Cargo selects a different artifact",
+                "Environment constraint survives range relaxation"
+              ],
+              "shared_file_coordination": true,
+              "slice": "U2"
+            },
+            "owner": "charly.vibes@proton.me",
+            "parent": "wild-nic",
+            "priority": 1,
+            "spec_id": "openspec/changes/add-consumer-update-workflow",
+            "status": "open",
+            "title": "Resolve and inspect the authorized target in an isolated workspace",
+            "updated_at": "2026-10-08T14:05:16Z"
+          },
+          {
+            "acceptance_criteria": "Identical predicates differing only in human/agent provenance produce identical checking results and distinct origin records.\nSame-contract changed implementations and changed harness/fixtures/budgets/environment cannot reuse stale executable evidence; current policy is recomputed.\nRequired unavailable isolation, timeout/crash and nondeterministic execution yield inconclusive law evidence, never sampled pass; runner failure remains operational error.\nCounterexamples block acceptance even with passing structure; sampled passes disclose tested scope and are never proof or structural assurance.\nNew source and test files open with Purpose / Responsibilities / Rationale; edits that change an existing file contract update its Rationale.",
+            "comment_count": 0,
+            "created_at": "2026-10-08T13:40:59Z",
+            "created_by": "charly vibes",
+            "dependencies": [
+              {
+                "created_at": "2026-10-08T13:40:59Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "wild-mh5",
+                "issue_id": "wild-mh5.4",
+                "metadata": "{}",
+                "type": "parent-child"
+              },
+              {
+                "created_at": "2026-10-08T13:41:00Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "wild-mh5.3",
+                "issue_id": "wild-mh5.4",
+                "metadata": "{}",
+                "type": "blocks"
+              }
+            ],
+            "dependency_count": 1,
+            "dependent_count": 3,
+            "description": "## Parent\n\nwild-mh5; openspec/changes/add-local-contract-checking/proposal.md\n\n## What to build\n\nA human or agent can supply a digest-bound executable obligation and receive method-labelled v1 law evidence on the candidate. Connect bounded law execution to the protected check and local report, preserving prose as unverified and ordinary Cargo logs as separate evidence.\n\n**Context:** openspec/changes/add-local-contract-checking/design.md — Authored obligations and trusted invocation; Evidence is bound and method labelled. Read all proposal deltas before implementing.\n**Lane:** DESIGN; **Complexity:** L. New public behavior/protocol or conformance reasoning is required. Design-lane slices need an interactive review of the named semantics before implementation, then their gates; they are not labelled AFK.\n**Tracer-bullet rationale:** The slice delivers the named observable workflow together with its record handling, interface, error reporting, executable checks and documentation; no standalone layer ticket is needed.\n\n**Files / Systems:**\n- `src/check.rs`\n- `src/harness.rs`\n- `src/formats.rs`\n- `schemas/wild-local-v1.schema.json`\n- `docs/wild-local-v1.md`\n- `tests/runtime/test_authored_laws.py`\n\n## Spec scenarios owned\n\n- Human and agent predicates receive equal checking\n- Same contract but changed implementation\n- Unsupported law isolation\n\n## Verifiable Value Claim\n\n**Must (hard gate):** 4 acceptance conditions below pass; 0 unreported acceptance bypasses or fabricated successful outcomes in the slice fixtures.\n**Meter:** `pytest -q tests/runtime/test_authored_laws.py` (exit 0 required; implement genuine command-level tests, not assertions mirroring implementation).\n**Baseline:** At bca2ec11bb63bc11b75765847c784e301ecfb003, Cargo.toml, src/, tests/runtime/ and experiments/update_eval.py are absent: 0 implemented outcomes for this slice. The named future test path is absent, so its pytest meter is expected to fail until the slice adds real executable tests; existing CI does not prove this behavior.\n**Regression suite:** `JUST_TEMPDIR=/tmp just ci` and `openspec validate --all --strict --no-interactive`. Review meters use the change overlay before archive and `ah check --run-tests` afterward; record both results.\n\n## Acceptance Criteria\n\n- Identical predicates differing only in human/agent provenance produce identical checking results and distinct origin records.\n- Same-contract changed implementations and changed harness/fixtures/budgets/environment cannot reuse stale executable evidence; current policy is recomputed.\n- Required unavailable isolation, timeout/crash and nondeterministic execution yield inconclusive law evidence, never sampled pass; runner failure remains operational error.\n- Counterexamples block acceptance even with passing structure; sampled passes disclose tested scope and are never proof or structural assurance.\n- New source and test files open with Purpose / Responsibilities / Rationale; edits that change an existing file contract update its Rationale.\n- Actual CLI/runner artifacts are exercised and checked independently; no canned success responses.\n\n## Blocked by\n\nwild-mh5.3\n\n## Workflow\n\n**CRITICAL: Follow Test Driven Development and Tidy First workflows.** Write failing end-to-end tests before implementation. Perform only necessary related cleanup before adding behavior, separately from semantic changes. For review slices, inspect existing tests first and reproduce missing behavior before fixes. Existing approval rules remain in force; this ticket does not add a new approval flow.\n\n## Anti-goals\n\nDo not weaken/delete incumbent assertions, mark missing runtime scenarios implemented, alter expected oracle outcomes to fit results, or disable a gate. Do not add dependencies or change lockfiles merely to clear tests: any dependency/lock change must be required by this documented slice, pinned and explained. Do not break v1 public formats or broaden the approved profile. Do not edit the caller's original project, bypass range checks with path replacement, synthesize evidence or consume hidden oracle data. Changes to tests/test_gate_wiring.py's capability count are permitted only when integrating the new evaluation capability, not to hide omissions.\n\n## Shared-file coordination\n\n- src/formats.rs: coordinate with wild-mh5.1, wild-mh5.2, wild-mh5.3, wild-nic.1, wild-nic.2.\n- schemas/wild-local-v1.schema.json: coordinate with wild-mh5.1, wild-mh5.2, wild-mh5.3, wild-nic.1, wild-nic.2, wild-nic.3, wild-nic.4.\n- docs/wild-local-v1.md: coordinate with wild-mh5.1, wild-mh5.2, wild-mh5.3, wild-nic.1, wild-nic.4.\n- src/check.rs: coordinate with wild-mh5.2, wild-mh5.3, wild-nic.3, wild-nic.4.\n\nBefore parallel work, compare each listed path with metadata.base_commit, agree narrow edits to shared commands/records, and re-read/revalidate the protocol after another ticket lands. Re-anchor only after revalidation. Review-only tickets inspect these paths without modifying them. Serialized successors still re-read predecessor changes. Do not add broad blockers or split modules solely to clear an overlap warning. In particular, wild-mh5.2 and wild-nic.1 can proceed together after the initial protocol, but must coordinate src/main.rs, src/formats.rs and the local schema/reference.\n",
+            "design": "openspec/changes/add-local-contract-checking/design.md",
+            "id": "wild-mh5.4",
+            "issue_type": "task",
+            "labels": [
+              "complexity:l",
+              "design",
+              "proposal-pending"
+            ],
+            "metadata": {
+              "base_commit": "ec45ee7f5fde23f6210c7398a00be3e1ef2fb4e5",
+              "complexity": "L",
+              "files": [
+                "src/check.rs",
+                "src/harness.rs",
+                "src/formats.rs",
+                "schemas/wild-local-v1.schema.json",
+                "docs/wild-local-v1.md",
+                "tests/runtime/test_authored_laws.py"
+              ],
+              "lane": "DESIGN",
+              "meter": "pytest -q tests/runtime/test_authored_laws.py",
+              "meter_available_at_creation": false,
+              "proposal": "add-local-contract-checking",
+              "review_fix": "wild-bi3",
+              "scenarios": [
+                "Human and agent predicates receive equal checking",
+                "Same contract but changed implementation",
+                "Unsupported law isolation"
+              ],
+              "shared_file_coordination": true,
+              "slice": "L4"
+            },
+            "owner": "charly.vibes@proton.me",
+            "parent": "wild-mh5",
+            "priority": 1,
+            "spec_id": "openspec/changes/add-local-contract-checking",
+            "status": "open",
+            "title": "Check authored behavior against the actual candidate artifact",
+            "updated_at": "2026-10-08T14:05:15Z"
+          },
+          {
+            "acceptance_criteria": "The attack table covers deleted laws/tests, reduced demand, changed policy/checker and regenerated weaker contracts with 0 silent acceptance bypasses.\nLocal self-selected commitments are not labelled independently enforced; untrusted candidate authority cannot select the accepted context.\nAn externally committed old/new obligation transition preserves unchanged obligations, records affected consumers, and reports intentional change rather than backward compatibility.\nCandidate additions remain proposals and cannot replace accepted obligations; execution evidence missing for a retained law remains unknown until genuinely checked.\nNew source and test files open with Purpose / Responsibilities / Rationale; edits that change an existing file contract update its Rationale.",
+            "comment_count": 0,
+            "created_at": "2026-10-08T13:40:57Z",
+            "created_by": "charly vibes",
+            "dependencies": [
+              {
+                "created_at": "2026-10-08T13:40:57Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "wild-mh5",
+                "issue_id": "wild-mh5.3",
+                "metadata": "{}",
+                "type": "parent-child"
+              },
+              {
+                "created_at": "2026-10-08T13:40:58Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "wild-mh5.2",
+                "issue_id": "wild-mh5.3",
+                "metadata": "{}",
+                "type": "blocks"
+              }
+            ],
+            "dependency_count": 1,
+            "dependent_count": 2,
+            "description": "## Parent\n\nwild-mh5; openspec/changes/add-local-contract-checking/proposal.md\n\n## What to build\n\nAn enforcing caller supplies the trusted base, checker, accepted obligations, policy, scope and environment outside candidate control. wild check preserves those commitments before considering candidate changes, reports unauthorized weakening and recognizes an externally authorized intentional transition. Deliver the local records, enforcement path, attacks and audit output together.\n\n**Context:** openspec/changes/add-local-contract-checking/design.md — Authored obligations and trusted invocation; protected-context and authored-obligation requirements. Read all proposal deltas before implementing.\n**Lane:** DESIGN; **Complexity:** L. New public behavior/protocol or conformance reasoning is required. Design-lane slices need an interactive review of the named semantics before implementation, then their gates; they are not labelled AFK.\n**Tracer-bullet rationale:** The slice delivers the named observable workflow together with its record handling, interface, error reporting, executable checks and documentation; no standalone layer ticket is needed.\n\n**Files / Systems:**\n- `src/check.rs`\n- `src/formats.rs`\n- `schemas/wild-local-v1.schema.json`\n- `docs/wild-local-v1.md`\n- `tests/runtime/test_protected_context.py`\n\n## Spec scenarios owned\n\n- Regeneration cannot erase intent\n- Candidate edits its own judge\n- Authorized bug-fix changes an old obligation\n\n## Verifiable Value Claim\n\n**Must (hard gate):** 4 acceptance conditions below pass; 0 unreported acceptance bypasses or fabricated successful outcomes in the slice fixtures.\n**Meter:** `pytest -q tests/runtime/test_protected_context.py` (exit 0 required; implement genuine command-level tests, not assertions mirroring implementation).\n**Baseline:** At bca2ec11bb63bc11b75765847c784e301ecfb003, Cargo.toml, src/, tests/runtime/ and experiments/update_eval.py are absent: 0 implemented outcomes for this slice. The named future test path is absent, so its pytest meter is expected to fail until the slice adds real executable tests; existing CI does not prove this behavior.\n**Regression suite:** `JUST_TEMPDIR=/tmp just ci` and `openspec validate --all --strict --no-interactive`. Review meters use the change overlay before archive and `ah check --run-tests` afterward; record both results.\n\n## Acceptance Criteria\n\n- The attack table covers deleted laws/tests, reduced demand, changed policy/checker and regenerated weaker contracts with 0 silent acceptance bypasses.\n- Local self-selected commitments are not labelled independently enforced; untrusted candidate authority cannot select the accepted context.\n- An externally committed old/new obligation transition preserves unchanged obligations, records affected consumers, and reports intentional change rather than backward compatibility.\n- Candidate additions remain proposals and cannot replace accepted obligations; execution evidence missing for a retained law remains unknown until genuinely checked.\n- New source and test files open with Purpose / Responsibilities / Rationale; edits that change an existing file contract update its Rationale.\n- Actual CLI/runner artifacts are exercised and checked independently; no canned success responses.\n\n## Blocked by\n\nwild-mh5.2\n\n## Workflow\n\n**CRITICAL: Follow Test Driven Development and Tidy First workflows.** Write failing end-to-end tests before implementation. Perform only necessary related cleanup before adding behavior, separately from semantic changes. For review slices, inspect existing tests first and reproduce missing behavior before fixes. Existing approval rules remain in force; this ticket does not add a new approval flow.\n\n## Anti-goals\n\nDo not weaken/delete incumbent assertions, mark missing runtime scenarios implemented, alter expected oracle outcomes to fit results, or disable a gate. Do not add dependencies or change lockfiles merely to clear tests: any dependency/lock change must be required by this documented slice, pinned and explained. Do not break v1 public formats or broaden the approved profile. Do not edit the caller's original project, bypass range checks with path replacement, synthesize evidence or consume hidden oracle data. Changes to tests/test_gate_wiring.py's capability count are permitted only when integrating the new evaluation capability, not to hide omissions.\n\n## Shared-file coordination\n\n- src/formats.rs: coordinate with wild-mh5.1, wild-mh5.2, wild-mh5.4, wild-nic.1, wild-nic.2.\n- schemas/wild-local-v1.schema.json: coordinate with wild-mh5.1, wild-mh5.2, wild-mh5.4, wild-nic.1, wild-nic.2, wild-nic.3, wild-nic.4.\n- docs/wild-local-v1.md: coordinate with wild-mh5.1, wild-mh5.2, wild-mh5.4, wild-nic.1, wild-nic.4.\n- src/check.rs: coordinate with wild-mh5.2, wild-mh5.4, wild-nic.3, wild-nic.4.\n\nBefore parallel work, compare each listed path with metadata.base_commit, agree narrow edits to shared commands/records, and re-read/revalidate the protocol after another ticket lands. Re-anchor only after revalidation. Review-only tickets inspect these paths without modifying them. Serialized successors still re-read predecessor changes. Do not add broad blockers or split modules solely to clear an overlap warning. In particular, wild-mh5.2 and wild-nic.1 can proceed together after the initial protocol, but must coordinate src/main.rs, src/formats.rs and the local schema/reference.\n",
+            "design": "openspec/changes/add-local-contract-checking/design.md",
+            "id": "wild-mh5.3",
+            "issue_type": "task",
+            "labels": [
+              "complexity:l",
+              "design",
+              "proposal-pending"
+            ],
+            "metadata": {
+              "base_commit": "ec45ee7f5fde23f6210c7398a00be3e1ef2fb4e5",
+              "complexity": "L",
+              "files": [
+                "src/check.rs",
+                "src/formats.rs",
+                "schemas/wild-local-v1.schema.json",
+                "docs/wild-local-v1.md",
+                "tests/runtime/test_protected_context.py"
+              ],
+              "lane": "DESIGN",
+              "meter": "pytest -q tests/runtime/test_protected_context.py",
+              "meter_available_at_creation": false,
+              "proposal": "add-local-contract-checking",
+              "review_fix": "wild-bi3",
+              "scenarios": [
+                "Regeneration cannot erase intent",
+                "Candidate edits its own judge",
+                "Authorized bug-fix changes an old obligation"
+              ],
+              "shared_file_coordination": true,
+              "slice": "L3"
+            },
+            "owner": "charly.vibes@proton.me",
+            "parent": "wild-mh5",
+            "priority": 1,
+            "spec_id": "openspec/changes/add-local-contract-checking",
+            "status": "open",
+            "title": "Keep candidate edits from weakening accepted obligations",
+            "updated_at": "2026-10-08T14:05:15Z"
+          },
+          {
+            "acceptance_criteria": "A target outside the original range produces a plan naming the exact change and base-file preconditions with 0 project-file modifications and 0 project-code executions.\nAmbiguous package identities, unsupported lock/manifests and inherited ranges without identified owner refuse with diagnostics rather than guessing.\nA plan-ready result discloses pending validation and never reports a delivered update or checked compatibility.\nNew source and test files open with Purpose / Responsibilities / Rationale; edits that change an existing file contract update its Rationale.",
+            "comment_count": 0,
+            "created_at": "2026-10-08T13:40:56Z",
+            "created_by": "charly vibes",
+            "dependencies": [
+              {
+                "created_at": "2026-10-08T13:40:56Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "wild-nic",
+                "issue_id": "wild-nic.1",
+                "metadata": "{}",
+                "type": "parent-child"
+              },
+              {
+                "created_at": "2026-10-08T13:40:57Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "wild-mh5.1",
+                "issue_id": "wild-nic.1",
+                "metadata": "{}",
+                "type": "blocks"
+              }
+            ],
+            "dependency_count": 1,
+            "dependent_count": 1,
+            "description": "## Parent\n\nwild-nic; openspec/changes/add-consumer-update-workflow/proposal.md\n\n## What to build\n\nA caller can request a named Cargo target and receive a committed update plan that records the original range, exact manifest edit, target/source identity, allowed actions and pending checks. Extend the local protocol only as needed for this command; no candidate or baseline code executes during planning.\n\n**Context:** openspec/changes/add-consumer-update-workflow/design.md — Commands and immutable records; State transitions 1-2. Read all proposal deltas before implementing.\n**Lane:** DESIGN; **Complexity:** L. New public behavior/protocol or conformance reasoning is required. Design-lane slices need an interactive review of the named semantics before implementation, then their gates; they are not labelled AFK.\n**Tracer-bullet rationale:** The slice delivers the named observable workflow together with its record handling, interface, error reporting, executable checks and documentation; no standalone layer ticket is needed.\n\n**Files / Systems:**\n- `src/main.rs`\n- `src/update.rs`\n- `src/formats.rs`\n- `schemas/wild-local-v1.schema.json`\n- `docs/wild-local-v1.md`\n- `tests/runtime/test_update_plan.py`\n\n## Spec scenarios owned\n\n- Plan without changing the application\n\n## Verifiable Value Claim\n\n**Must (hard gate):** 3 acceptance conditions below pass; 0 unreported acceptance bypasses or fabricated successful outcomes in the slice fixtures.\n**Meter:** `pytest -q tests/runtime/test_update_plan.py` (exit 0 required; implement genuine command-level tests, not assertions mirroring implementation).\n**Baseline:** At bca2ec11bb63bc11b75765847c784e301ecfb003, Cargo.toml, src/, tests/runtime/ and experiments/update_eval.py are absent: 0 implemented outcomes for this slice. The named future test path is absent, so its pytest meter is expected to fail until the slice adds real executable tests; existing CI does not prove this behavior.\n**Regression suite:** `JUST_TEMPDIR=/tmp just ci` and `openspec validate --all --strict --no-interactive`. Review meters use the change overlay before archive and `ah check --run-tests` afterward; record both results.\n\n## Acceptance Criteria\n\n- A target outside the original range produces a plan naming the exact change and base-file preconditions with 0 project-file modifications and 0 project-code executions.\n- Ambiguous package identities, unsupported lock/manifests and inherited ranges without identified owner refuse with diagnostics rather than guessing.\n- A plan-ready result discloses pending validation and never reports a delivered update or checked compatibility.\n- New source and test files open with Purpose / Responsibilities / Rationale; edits that change an existing file contract update its Rationale.\n- Actual CLI/runner artifacts are exercised and checked independently; no canned success responses.\n\n## Blocked by\n\nwild-mh5.1\n\n## Workflow\n\n**CRITICAL: Follow Test Driven Development and Tidy First workflows.** Write failing end-to-end tests before implementation. Perform only necessary related cleanup before adding behavior, separately from semantic changes. For review slices, inspect existing tests first and reproduce missing behavior before fixes. Existing approval rules remain in force; this ticket does not add a new approval flow.\n\n## Anti-goals\n\nDo not weaken/delete incumbent assertions, mark missing runtime scenarios implemented, alter expected oracle outcomes to fit results, or disable a gate. Do not add dependencies or change lockfiles merely to clear tests: any dependency/lock change must be required by this documented slice, pinned and explained. Do not break v1 public formats or broaden the approved profile. Do not edit the caller's original project, bypass range checks with path replacement, synthesize evidence or consume hidden oracle data. Changes to tests/test_gate_wiring.py's capability count are permitted only when integrating the new evaluation capability, not to hide omissions.\n\n## Shared-file coordination\n\n- src/main.rs: coordinate with wild-mh5.1, wild-mh5.2.\n- src/formats.rs: coordinate with wild-mh5.1, wild-mh5.2, wild-mh5.3, wild-mh5.4, wild-nic.2.\n- schemas/wild-local-v1.schema.json: coordinate with wild-mh5.1, wild-mh5.2, wild-mh5.3, wild-mh5.4, wild-nic.2, wild-nic.3, wild-nic.4.\n- docs/wild-local-v1.md: coordinate with wild-mh5.1, wild-mh5.2, wild-mh5.3, wild-mh5.4, wild-nic.4.\n- src/update.rs: coordinate with wild-nic.2, wild-nic.3, wild-nic.4.\n\nBefore parallel work, compare each listed path with metadata.base_commit, agree narrow edits to shared commands/records, and re-read/revalidate the protocol after another ticket lands. Re-anchor only after revalidation. Review-only tickets inspect these paths without modifying them. Serialized successors still re-read predecessor changes. Do not add broad blockers or split modules solely to clear an overlap warning. In particular, wild-mh5.2 and wild-nic.1 can proceed together after the initial protocol, but must coordinate src/main.rs, src/formats.rs and the local schema/reference.\n",
+            "design": "openspec/changes/add-consumer-update-workflow/design.md",
+            "id": "wild-nic.1",
+            "issue_type": "task",
+            "labels": [
+              "complexity:l",
+              "design",
+              "proposal-pending"
+            ],
+            "metadata": {
+              "base_commit": "ec45ee7f5fde23f6210c7398a00be3e1ef2fb4e5",
+              "complexity": "L",
+              "files": [
+                "src/main.rs",
+                "src/update.rs",
+                "src/formats.rs",
+                "schemas/wild-local-v1.schema.json",
+                "docs/wild-local-v1.md",
+                "tests/runtime/test_update_plan.py"
+              ],
+              "lane": "DESIGN",
+              "meter": "pytest -q tests/runtime/test_update_plan.py",
+              "meter_available_at_creation": false,
+              "proposal": "add-consumer-update-workflow",
+              "review_fix": "wild-bi3",
+              "scenarios": [
+                "Plan without changing the application"
+              ],
+              "shared_file_coordination": true,
+              "slice": "U1"
+            },
+            "owner": "charly.vibes@proton.me",
+            "parent": "wild-nic",
+            "priority": 1,
+            "spec_id": "openspec/changes/add-consumer-update-workflow",
+            "status": "open",
+            "title": "Propose an exact dependency update without editing the application",
+            "updated_at": "2026-10-08T14:05:15Z"
+          },
+          {
+            "acceptance_criteria": "A complete supported consumer accepts the unused-removal structural fixture and rejects the demanded-removal fixture.\nUnresolved returned-object, macro or function-pointer usages prevent scoped acceptance; newly required dependencies cannot be hidden by root demand.\nThe gap/break/malformed-input fixture trio yields unknown/reject/error and exits 1/1/2; accepted checks exit 0 with scoped assurance.\nProject source, manifests, locks, CI and adoption level remain unchanged; only explicitly requested report outputs are written.\nNew source and test files open with Purpose / Responsibilities / Rationale; edits that change an existing file contract update its Rationale.",
+            "comment_count": 0,
+            "created_at": "2026-10-08T13:40:54Z",
+            "created_by": "charly vibes",
+            "dependencies": [
+              {
+                "created_at": "2026-10-08T13:40:54Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "wild-mh5",
+                "issue_id": "wild-mh5.2",
+                "metadata": "{}",
+                "type": "parent-child"
+              },
+              {
+                "created_at": "2026-10-08T13:40:55Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "wild-mh5.1",
+                "issue_id": "wild-mh5.2",
+                "metadata": "{}",
+                "type": "blocks"
+              }
+            ],
+            "dependency_count": 1,
+            "dependent_count": 1,
+            "description": "## Parent\n\nwild-mh5; openspec/changes/add-local-contract-checking/proposal.md\n\n## What to build\n\nA caller can run wild check for immutable base/candidate bundles and a named consumer boundary, obtaining a v1 envelope plus local report. Resolve supported direct calls and aliases, keep all provider requirements, and distinguish unused removals from demanded breaks. This is local feedback, not trusted CI enforcement.\n\n**Context:** openspec/changes/add-local-contract-checking/design.md — Commands and data contract; Boundaries with existing design; consumer-demand and standalone-check requirements. Read all proposal deltas before implementing.\n**Lane:** DESIGN; **Complexity:** L. New public behavior/protocol or conformance reasoning is required. Design-lane slices need an interactive review of the named semantics before implementation, then their gates; they are not labelled AFK.\n**Tracer-bullet rationale:** The slice delivers the named observable workflow together with its record handling, interface, error reporting, executable checks and documentation; no standalone layer ticket is needed.\n\n**Files / Systems:**\n- `src/main.rs`\n- `src/check.rs`\n- `src/extract.rs`\n- `src/formats.rs`\n- `schemas/wild-local-v1.schema.json`\n- `docs/wild-local-v1.md`\n- `tests/runtime/test_scoped_check.py`\n\n## Spec scenarios owned\n\n- First result in an existing repository\n- A result separates policy from execution\n- Used and unused removals differ\n- Hidden usage blocks a scoped claim\n\n## Verifiable Value Claim\n\n**Must (hard gate):** 4 acceptance conditions below pass; 0 unreported acceptance bypasses or fabricated successful outcomes in the slice fixtures.\n**Meter:** `pytest -q tests/runtime/test_scoped_check.py` (exit 0 required; implement genuine command-level tests, not assertions mirroring implementation).\n**Baseline:** At bca2ec11bb63bc11b75765847c784e301ecfb003, Cargo.toml, src/, tests/runtime/ and experiments/update_eval.py are absent: 0 implemented outcomes for this slice. The named future test path is absent, so its pytest meter is expected to fail until the slice adds real executable tests; existing CI does not prove this behavior.\n**Regression suite:** `JUST_TEMPDIR=/tmp just ci` and `openspec validate --all --strict --no-interactive`. Review meters use the change overlay before archive and `ah check --run-tests` afterward; record both results.\n\n## Acceptance Criteria\n\n- A complete supported consumer accepts the unused-removal structural fixture and rejects the demanded-removal fixture.\n- Unresolved returned-object, macro or function-pointer usages prevent scoped acceptance; newly required dependencies cannot be hidden by root demand.\n- The gap/break/malformed-input fixture trio yields unknown/reject/error and exits 1/1/2; accepted checks exit 0 with scoped assurance.\n- Project source, manifests, locks, CI and adoption level remain unchanged; only explicitly requested report outputs are written.\n- New source and test files open with Purpose / Responsibilities / Rationale; edits that change an existing file contract update its Rationale.\n- Actual CLI/runner artifacts are exercised and checked independently; no canned success responses.\n\n## Blocked by\n\nwild-mh5.1\n\n## Workflow\n\n**CRITICAL: Follow Test Driven Development and Tidy First workflows.** Write failing end-to-end tests before implementation. Perform only necessary related cleanup before adding behavior, separately from semantic changes. For review slices, inspect existing tests first and reproduce missing behavior before fixes. Existing approval rules remain in force; this ticket does not add a new approval flow.\n\n## Anti-goals\n\nDo not weaken/delete incumbent assertions, mark missing runtime scenarios implemented, alter expected oracle outcomes to fit results, or disable a gate. Do not add dependencies or change lockfiles merely to clear tests: any dependency/lock change must be required by this documented slice, pinned and explained. Do not break v1 public formats or broaden the approved profile. Do not edit the caller's original project, bypass range checks with path replacement, synthesize evidence or consume hidden oracle data. Changes to tests/test_gate_wiring.py's capability count are permitted only when integrating the new evaluation capability, not to hide omissions.\n\n## Shared-file coordination\n\n- src/main.rs: coordinate with wild-mh5.1, wild-nic.1.\n- src/formats.rs: coordinate with wild-mh5.1, wild-mh5.3, wild-mh5.4, wild-nic.1, wild-nic.2.\n- schemas/wild-local-v1.schema.json: coordinate with wild-mh5.1, wild-mh5.3, wild-mh5.4, wild-nic.1, wild-nic.2, wild-nic.3, wild-nic.4.\n- docs/wild-local-v1.md: coordinate with wild-mh5.1, wild-mh5.3, wild-mh5.4, wild-nic.1, wild-nic.4.\n- src/check.rs: coordinate with wild-mh5.3, wild-mh5.4, wild-nic.3, wild-nic.4.\n\nBefore parallel work, compare each listed path with metadata.base_commit, agree narrow edits to shared commands/records, and re-read/revalidate the protocol after another ticket lands. Re-anchor only after revalidation. Review-only tickets inspect these paths without modifying them. Serialized successors still re-read predecessor changes. Do not add broad blockers or split modules solely to clear an overlap warning. In particular, wild-mh5.2 and wild-nic.1 can proceed together after the initial protocol, but must coordinate src/main.rs, src/formats.rs and the local schema/reference.\n",
+            "design": "openspec/changes/add-local-contract-checking/design.md",
+            "id": "wild-mh5.2",
+            "issue_type": "task",
+            "labels": [
+              "complexity:l",
+              "design",
+              "proposal-pending"
+            ],
+            "metadata": {
+              "base_commit": "ec45ee7f5fde23f6210c7398a00be3e1ef2fb4e5",
+              "complexity": "L",
+              "files": [
+                "src/main.rs",
+                "src/check.rs",
+                "src/extract.rs",
+                "src/formats.rs",
+                "schemas/wild-local-v1.schema.json",
+                "docs/wild-local-v1.md",
+                "tests/runtime/test_scoped_check.py"
+              ],
+              "lane": "DESIGN",
+              "meter": "pytest -q tests/runtime/test_scoped_check.py",
+              "meter_available_at_creation": false,
+              "proposal": "add-local-contract-checking",
+              "review_fix": "wild-bi3",
+              "scenarios": [
+                "First result in an existing repository",
+                "A result separates policy from execution",
+                "Used and unused removals differ",
+                "Hidden usage blocks a scoped claim"
+              ],
+              "shared_file_coordination": true,
+              "slice": "L2"
+            },
+            "owner": "charly.vibes@proton.me",
+            "parent": "wild-mh5",
+            "priority": 1,
+            "spec_id": "openspec/changes/add-local-contract-checking",
+            "status": "open",
+            "title": "Check consumer-specific updates without hiding unresolved demand",
+            "updated_at": "2026-10-08T14:05:15Z"
+          },
+          {
+            "acceptance_criteria": "Three clean runs of identical inputs produce identical canonical contract bytes; relocated/formatted supported sources preserve semantic identity while raw input/provenance identities remain accurate.\nEvery supported primitive/function fixture maps to the stated profile; known unsupported declarations are opaque and unknown inventories remain incomplete.\nMacro/generated exports cannot silently disappear; changed target/features/toolchain/dependencies invalidate old extraction.\nDuplicate keys, unknown versions/fields, invalid v1 semantics and escaped bundle references are refused; extraction performs zero source writes and zero network access.\nNew source and test files open with Purpose / Responsibilities / Rationale; edits that change an existing file contract update its Rationale.",
+            "comment_count": 0,
+            "created_at": "2026-10-08T13:40:53Z",
+            "created_by": "charly vibes",
+            "dependencies": [
+              {
+                "created_at": "2026-10-08T13:40:53Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "wild-mh5",
+                "issue_id": "wild-mh5.1",
+                "metadata": "{}",
+                "type": "parent-child"
+              },
+              {
+                "created_at": "2026-10-08T14:00:08Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "wild-aoq.5",
+                "issue_id": "wild-mh5.1",
+                "metadata": "{}",
+                "type": "blocks"
+              }
+            ],
+            "dependency_count": 1,
+            "dependent_count": 2,
+            "description": "## Parent\n\nwild-mh5; openspec/changes/add-local-contract-checking/proposal.md\n\n## What to build\n\nA caller can run wild extract on supplied Rust/Cargo bundles and receive canonical supported contracts, provenance and honest completeness. Deliver the minimal Rust executable, required v1 reader/canonicalization and local extraction protocol with this command. Inventory the declared rust-cargo-local-1 subset without executing project code.\n\n**Context:** openspec/changes/add-local-contract-checking/design.md — Initial profile: rust-cargo-local-1; Commands and data contract; tasks 1-2 and extraction portion of 4. Read all proposal deltas before implementing.\n**Lane:** DESIGN; **Complexity:** L. New public behavior/protocol or conformance reasoning is required. Design-lane slices need an interactive review of the named semantics before implementation, then their gates; they are not labelled AFK.\n**Tracer-bullet rationale:** The slice delivers the named observable workflow together with its record handling, interface, error reporting, executable checks and documentation; no standalone layer ticket is needed.\n\n**Files / Systems:**\n- `Cargo.toml`\n- `Cargo.lock`\n- `src/main.rs`\n- `src/lib.rs`\n- `src/formats.rs`\n- `src/extract.rs`\n- `schemas/wild-local-v1.schema.json`\n- `docs/wild-local-v1.md`\n- `tests/runtime/test_extract.py`\n\n## Spec scenarios owned\n\n- Repeated extraction and formatting\n- Generated export cannot disappear\n- Changed build input requires new extraction\n\n## Verifiable Value Claim\n\n**Must (hard gate):** 4 acceptance conditions below pass; 0 unreported acceptance bypasses or fabricated successful outcomes in the slice fixtures.\n**Meter:** `pytest -q tests/runtime/test_extract.py` (exit 0 required; implement genuine command-level tests, not assertions mirroring implementation).\n**Baseline:** At bca2ec11bb63bc11b75765847c784e301ecfb003, Cargo.toml, src/, tests/runtime/ and experiments/update_eval.py are absent: 0 implemented outcomes for this slice. The named future test path is absent, so its pytest meter is expected to fail until the slice adds real executable tests; existing CI does not prove this behavior.\n**Regression suite:** `JUST_TEMPDIR=/tmp just ci` and `openspec validate --all --strict --no-interactive`. Review meters use the change overlay before archive and `ah check --run-tests` afterward; record both results.\n\n## Acceptance Criteria\n\n- Three clean runs of identical inputs produce identical canonical contract bytes; relocated/formatted supported sources preserve semantic identity while raw input/provenance identities remain accurate.\n- Every supported primitive/function fixture maps to the stated profile; known unsupported declarations are opaque and unknown inventories remain incomplete.\n- Macro/generated exports cannot silently disappear; changed target/features/toolchain/dependencies invalidate old extraction.\n- Duplicate keys, unknown versions/fields, invalid v1 semantics and escaped bundle references are refused; extraction performs zero source writes and zero network access.\n- New source and test files open with Purpose / Responsibilities / Rationale; edits that change an existing file contract update its Rationale.\n- Actual CLI/runner artifacts are exercised and checked independently; no canned success responses.\n\n## Blocked by\n\nwild-aoq.5\n\n## Workflow\n\n**CRITICAL: Follow Test Driven Development and Tidy First workflows.** Write failing end-to-end tests before implementation. Perform only necessary related cleanup before adding behavior, separately from semantic changes. For review slices, inspect existing tests first and reproduce missing behavior before fixes. Existing approval rules remain in force; this ticket does not add a new approval flow.\n\n## Anti-goals\n\nDo not weaken/delete incumbent assertions, mark missing runtime scenarios implemented, alter expected oracle outcomes to fit results, or disable a gate. Do not add dependencies or change lockfiles merely to clear tests: any dependency/lock change must be required by this documented slice, pinned and explained. Do not break v1 public formats or broaden the approved profile. Do not edit the caller's original project, bypass range checks with path replacement, synthesize evidence or consume hidden oracle data. Changes to tests/test_gate_wiring.py's capability count are permitted only when integrating the new evaluation capability, not to hide omissions.\n\n## Narrow fixture prerequisite\n\nwild-aoq.5 supplies the initial native update pair and E1/E4 examples. Broad E5 cohort wild-aoq.2 and metric engine wild-aoq.1 are not prerequisites for this slice. They remain prerequisites for comparative execution in wild-aoq.3.\n\n## Shared-file coordination\n\n- src/main.rs: coordinate with wild-mh5.2, wild-nic.1.\n- src/formats.rs: coordinate with wild-mh5.2, wild-mh5.3, wild-mh5.4, wild-nic.1, wild-nic.2.\n- schemas/wild-local-v1.schema.json: coordinate with wild-mh5.2, wild-mh5.3, wild-mh5.4, wild-nic.1, wild-nic.2, wild-nic.3, wild-nic.4.\n- docs/wild-local-v1.md: coordinate with wild-mh5.2, wild-mh5.3, wild-mh5.4, wild-nic.1, wild-nic.4.\n\nBefore parallel work, compare each listed path with metadata.base_commit, agree narrow edits to shared commands/records, and re-read/revalidate the protocol after another ticket lands. Re-anchor only after revalidation. Review-only tickets inspect these paths without modifying them. Serialized successors still re-read predecessor changes. Do not add broad blockers or split modules solely to clear an overlap warning. In particular, wild-mh5.2 and wild-nic.1 can proceed together after the initial protocol, but must coordinate src/main.rs, src/formats.rs and the local schema/reference.\n",
+            "design": "openspec/changes/add-local-contract-checking/design.md",
+            "id": "wild-mh5.1",
+            "issue_type": "task",
+            "labels": [
+              "complexity:l",
+              "design",
+              "proposal-pending"
+            ],
+            "metadata": {
+              "base_commit": "ec45ee7f5fde23f6210c7398a00be3e1ef2fb4e5",
+              "complexity": "L",
+              "files": [
+                "Cargo.toml",
+                "Cargo.lock",
+                "src/main.rs",
+                "src/lib.rs",
+                "src/formats.rs",
+                "src/extract.rs",
+                "schemas/wild-local-v1.schema.json",
+                "docs/wild-local-v1.md",
+                "tests/runtime/test_extract.py"
+              ],
+              "lane": "DESIGN",
+              "meter": "pytest -q tests/runtime/test_extract.py",
+              "meter_available_at_creation": false,
+              "proposal": "add-local-contract-checking",
+              "review_fix": "wild-bi3",
+              "scenarios": [
+                "Repeated extraction and formatting",
+                "Generated export cannot disappear",
+                "Changed build input requires new extraction"
+              ],
+              "shared_file_coordination": true,
+              "slice": "L1"
+            },
+            "owner": "charly.vibes@proton.me",
+            "parent": "wild-mh5",
+            "priority": 1,
+            "spec_id": "openspec/changes/add-local-contract-checking",
+            "status": "open",
+            "title": "Extract Rust contracts with deterministic identities and visible gaps",
+            "updated_at": "2026-10-08T14:05:14Z"
+          },
+          {
+            "acceptance_criteria": "All 4 allowed/excluded by compatible/incompatible cells have independently specified artifact-bound fixtures and actual Cargo resolution/build evidence.\nOriginal exclusion is demonstrated without path substitutions or a handwritten semver oracle.\nThe corpus includes unused major removal, demanded patch removal, transitive, singleton, runtime/platform, dynamic, wrong-target, baseline-failure, migration and intent-change cases; unresolved cases retain that label.\nBootstrap development expectations are pinned by wild-aoq.5 before initial miner work. Freeze the full evaluation membership, expected behaviors, catalog and tool inputs before comparative trials; never tune or generate against sealed evaluation data. Fixture outputs disclose synthetic origin.\nNew source and test files open with Purpose / Responsibilities / Rationale; edits that change an existing file contract update its Rationale.\nPrepare independently adjudicated dynamic fixture expectations; actual-treatment result retention is verified by wild-aoq.3, not simulated here.",
+            "comment_count": 0,
+            "created_at": "2026-10-08T13:40:51Z",
+            "created_by": "charly vibes",
+            "dependencies": [
+              {
+                "created_at": "2026-10-08T14:00:09Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "wild-aoq.5",
+                "issue_id": "wild-aoq.2",
+                "metadata": "{}",
+                "type": "blocks"
+              },
+              {
+                "created_at": "2026-10-08T13:40:51Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "wild-aoq",
+                "issue_id": "wild-aoq.2",
+                "metadata": "{}",
+                "type": "parent-child"
+              },
+              {
+                "created_at": "2026-10-08T13:40:52Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "wild-aoq.1",
+                "issue_id": "wild-aoq.2",
+                "metadata": "{}",
+                "type": "blocks"
+              }
+            ],
+            "dependency_count": 2,
+            "dependent_count": 1,
+            "description": "## Parent\n\nwild-aoq; openspec/changes/add-update-evaluation-harness/proposal.md\n\n## What to build\n\nA researcher can reproduce a frozen local Cargo registry cohort through actual original/proposed manifests and independent consumer checks before tuning the miner. Include a development set and sealed evaluation set, raw artifact commitments, and a replay path in the evaluation CLI. No Wild checker is required to establish the fixture outcomes.\n\n**Context:** openspec/changes/add-update-evaluation-harness/design.md — Fixtures and independent grading; Delivery order and causal comparison. Read all proposal deltas before implementing.\n**Lane:** DESIGN; **Complexity:** L. New public behavior/protocol or conformance reasoning is required. Design-lane slices need an interactive review of the named semantics before implementation, then their gates; they are not labelled AFK.\n**Tracer-bullet rationale:** The slice delivers the named observable workflow together with its record handling, interface, error reporting, executable checks and documentation; no standalone layer ticket is needed.\n\n**Files / Systems:**\n- `experiments/update_eval.py`\n- `experiments/update_fixtures/`\n- `tests/test_update_fixture_replay.py`\n\n## Spec scenarios owned\n\n- Range barrier is actually overcome\n\n## Verifiable Value Claim\n\n**Must (hard gate):** 4 acceptance conditions below pass; 0 unreported acceptance bypasses or fabricated successful outcomes in the slice fixtures.\n**Meter:** `pytest -q tests/test_update_fixture_replay.py` (exit 0 required; implement genuine command-level tests, not assertions mirroring implementation).\n**Baseline:** At bca2ec11bb63bc11b75765847c784e301ecfb003, Cargo.toml, src/, tests/runtime/ and experiments/update_eval.py are absent: 0 implemented outcomes for this slice. The named future test path is absent, so its pytest meter is expected to fail until the slice adds real executable tests; existing CI does not prove this behavior.\n**Regression suite:** `JUST_TEMPDIR=/tmp just ci` and `openspec validate --all --strict --no-interactive`. Review meters use the change overlay before archive and `ah check --run-tests` afterward; record both results.\n\n## Acceptance Criteria\n\n- All 4 allowed/excluded by compatible/incompatible cells have independently specified artifact-bound fixtures and actual Cargo resolution/build evidence.\n- Original exclusion is demonstrated without path substitutions or a handwritten semver oracle.\n- The corpus includes unused major removal, demanded patch removal, transitive, singleton, runtime/platform, dynamic, wrong-target, baseline-failure, migration and intent-change cases; unresolved cases retain that label.\n- Bootstrap development expectations are pinned by wild-aoq.5 before initial miner work. Freeze the full evaluation membership, expected behaviors, catalog and tool inputs before comparative trials; never tune or generate against sealed evaluation data. Fixture outputs disclose synthetic origin.\n- New source and test files open with Purpose / Responsibilities / Rationale; edits that change an existing file contract update its Rationale.\n- Actual CLI/runner artifacts are exercised and checked independently; no canned success responses.\n\n## Blocked by\n\nwild-aoq.5, wild-aoq.1\n\n## Workflow\n\n**CRITICAL: Follow Test Driven Development and Tidy First workflows.** Write failing end-to-end tests before implementation. Perform only necessary related cleanup before adding behavior, separately from semantic changes. For review slices, inspect existing tests first and reproduce missing behavior before fixes. Existing approval rules remain in force; this ticket does not add a new approval flow.\n\n## Anti-goals\n\nDo not weaken/delete incumbent assertions, mark missing runtime scenarios implemented, alter expected oracle outcomes to fit results, or disable a gate. Do not add dependencies or change lockfiles merely to clear tests: any dependency/lock change must be required by this documented slice, pinned and explained. Do not break v1 public formats or broaden the approved profile. Do not edit the caller's original project, bypass range checks with path replacement, synthesize evidence or consume hidden oracle data. Changes to tests/test_gate_wiring.py's capability count are permitted only when integrating the new evaluation capability, not to hide omissions.\n\n## Fixture versus treatment ownership\n\nThis ticket owns expected dynamic fixture/oracle data only. wild-aoq.3 owns the actual-treatment scenario \"Unsupported dynamic usage is retained\" and must feed a real unknown result through grading and summary. Expected records are not runtime conformance. Extend the bootstrap corpus without changing its immutable commitments. Full E5 coverage and a sealed evaluation split remain required before comparative runs; their contents must not be used to tune the miner.\n\n## Shared-file coordination\n\n- experiments/update_eval.py: coordinate with wild-aoq.1, wild-aoq.3, wild-aoq.4.\n- experiments/update_fixtures/: coordinate with wild-aoq.3, wild-aoq.4.\n\nBefore parallel work, compare each listed path with metadata.base_commit, agree narrow edits to shared commands/records, and re-read/revalidate the protocol after another ticket lands. Re-anchor only after revalidation. Review-only tickets inspect these paths without modifying them. Serialized successors still re-read predecessor changes. Do not add broad blockers or split modules solely to clear an overlap warning. In particular, wild-mh5.2 and wild-nic.1 can proceed together after the initial protocol, but must coordinate src/main.rs, src/formats.rs and the local schema/reference.\n",
+            "design": "openspec/changes/add-update-evaluation-harness/design.md",
+            "id": "wild-aoq.2",
+            "issue_type": "task",
+            "labels": [
+              "complexity:l",
+              "design",
+              "proposal-pending"
+            ],
+            "metadata": {
+              "base_commit": "ec45ee7f5fde23f6210c7398a00be3e1ef2fb4e5",
+              "complexity": "L",
+              "files": [
+                "experiments/update_eval.py",
+                "experiments/update_fixtures/",
+                "tests/test_update_fixture_replay.py"
+              ],
+              "lane": "DESIGN",
+              "meter": "pytest -q tests/test_update_fixture_replay.py",
+              "meter_available_at_creation": false,
+              "proposal": "add-update-evaluation-harness",
+              "review_fix": "wild-bi3",
+              "scenarios": [
+                "Range barrier is actually overcome"
+              ],
+              "shared_file_coordination": true,
+              "slice": "E2"
+            },
+            "owner": "charly.vibes@proton.me",
+            "parent": "wild-aoq",
+            "priority": 1,
+            "spec_id": "openspec/changes/add-update-evaluation-harness",
+            "status": "open",
+            "title": "Replay independently graded Cargo range-misclassification cases",
+            "updated_at": "2026-10-08T14:05:16Z"
+          },
+          {
+            "acceptance_criteria": "The six-candidate fixture yields unsafe acceptance, recall and false-negative rates of 1/3, false blocks 0/3, unknown/error 1/6.\nZero valid deliveries produce null cost-per-update with all failed effort retained; three attempts for one task count once.\nArtifact mismatches, duplicate ids and incomplete commitments fail validation; policy-ineligible and oracle-unresolved cases stay visible outside binary rates.\nMissing cost is never zero; confirmatory mode rejects missing margins/stopping rules while fixture runs stay possible.\nNew source and test files open with Purpose / Responsibilities / Rationale; edits that change an existing file contract update its Rationale.",
+            "comment_count": 0,
+            "created_at": "2026-10-08T13:40:50Z",
+            "created_by": "charly vibes",
+            "dependencies": [
+              {
+                "created_at": "2026-10-08T13:40:50Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "wild-aoq",
+                "issue_id": "wild-aoq.1",
+                "metadata": "{}",
+                "type": "parent-child"
+              }
+            ],
+            "dependency_count": 0,
+            "dependent_count": 2,
+            "description": "## Parent\n\nwild-aoq; openspec/changes/add-update-evaluation-harness/proposal.md\n\n## What to build\n\nA researcher can validate committed study/run records and summarize candidate outcomes and completed tasks without inflating successes. Ship the evaluation record contract, validate/summarize CLI paths, numeric fixture, errors and documentation as one usable slice. Confirmatory mode refuses protocols missing preregistration; fixture mode remains available.\n\n**Context:** openspec/changes/add-update-evaluation-harness/design.md — Commands and records; Outcomes and exact denominators; Study gates and claims. Read all proposal deltas before implementing.\n**Lane:** DESIGN; **Complexity:** L. New public behavior/protocol or conformance reasoning is required. Design-lane slices need an interactive review of the named semantics before implementation, then their gates; they are not labelled AFK.\n**Tracer-bullet rationale:** The slice delivers the named observable workflow together with its record handling, interface, error reporting, executable checks and documentation; no standalone layer ticket is needed.\n\n**Files / Systems:**\n- `experiments/update_eval.py`\n- `experiments/update-protocol.schema.json`\n- `tests/test_update_eval_records.py`\n\n## Spec scenarios owned\n\n- Requested and graded artifacts differ\n- Missing margins prevent confirmatory claims\n- Six-candidate confusion table\n- No delivered update\n- Multiple attempts do not inflate completion\n- Ineligible and unresolved cases remain visible\n\n## Verifiable Value Claim\n\n**Must (hard gate):** 4 acceptance conditions below pass; 0 unreported acceptance bypasses or fabricated successful outcomes in the slice fixtures.\n**Meter:** `pytest -q tests/test_update_eval_records.py` (exit 0 required; implement genuine command-level tests, not assertions mirroring implementation).\n**Baseline:** At bca2ec11bb63bc11b75765847c784e301ecfb003, Cargo.toml, src/, tests/runtime/ and experiments/update_eval.py are absent: 0 implemented outcomes for this slice. The named future test path is absent, so its pytest meter is expected to fail until the slice adds real executable tests; existing CI does not prove this behavior.\n**Regression suite:** `JUST_TEMPDIR=/tmp just ci` and `openspec validate --all --strict --no-interactive`. Review meters use the change overlay before archive and `ah check --run-tests` afterward; record both results.\n\n## Acceptance Criteria\n\n- The six-candidate fixture yields unsafe acceptance, recall and false-negative rates of 1/3, false blocks 0/3, unknown/error 1/6.\n- Zero valid deliveries produce null cost-per-update with all failed effort retained; three attempts for one task count once.\n- Artifact mismatches, duplicate ids and incomplete commitments fail validation; policy-ineligible and oracle-unresolved cases stay visible outside binary rates.\n- Missing cost is never zero; confirmatory mode rejects missing margins/stopping rules while fixture runs stay possible.\n- New source and test files open with Purpose / Responsibilities / Rationale; edits that change an existing file contract update its Rationale.\n- Actual CLI/runner artifacts are exercised and checked independently; no canned success responses.\n\n## Blocked by\n\nNo technical predecessor; existing proposal review requirements still apply.\n\n## Workflow\n\n**CRITICAL: Follow Test Driven Development and Tidy First workflows.** Write failing end-to-end tests before implementation. Perform only necessary related cleanup before adding behavior, separately from semantic changes. For review slices, inspect existing tests first and reproduce missing behavior before fixes. Existing approval rules remain in force; this ticket does not add a new approval flow.\n\n## Anti-goals\n\nDo not weaken/delete incumbent assertions, mark missing runtime scenarios implemented, alter expected oracle outcomes to fit results, or disable a gate. Do not add dependencies or change lockfiles merely to clear tests: any dependency/lock change must be required by this documented slice, pinned and explained. Do not break v1 public formats or broaden the approved profile. Do not edit the caller's original project, bypass range checks with path replacement, synthesize evidence or consume hidden oracle data. Changes to tests/test_gate_wiring.py's capability count are permitted only when integrating the new evaluation capability, not to hide omissions.\n\n## Shared-file coordination\n\n- experiments/update_eval.py: coordinate with wild-aoq.2, wild-aoq.3, wild-aoq.4.\n\nBefore parallel work, compare each listed path with metadata.base_commit, agree narrow edits to shared commands/records, and re-read/revalidate the protocol after another ticket lands. Re-anchor only after revalidation. Review-only tickets inspect these paths without modifying them. Serialized successors still re-read predecessor changes. Do not add broad blockers or split modules solely to clear an overlap warning. In particular, wild-mh5.2 and wild-nic.1 can proceed together after the initial protocol, but must coordinate src/main.rs, src/formats.rs and the local schema/reference.\n",
+            "design": "openspec/changes/add-update-evaluation-harness/design.md",
+            "id": "wild-aoq.1",
+            "issue_type": "task",
+            "labels": [
+              "complexity:l",
+              "design",
+              "proposal-pending"
+            ],
+            "metadata": {
+              "base_commit": "ec45ee7f5fde23f6210c7398a00be3e1ef2fb4e5",
+              "complexity": "L",
+              "files": [
+                "experiments/update_eval.py",
+                "experiments/update-protocol.schema.json",
+                "tests/test_update_eval_records.py"
+              ],
+              "lane": "DESIGN",
+              "meter": "pytest -q tests/test_update_eval_records.py",
+              "meter_available_at_creation": false,
+              "proposal": "add-update-evaluation-harness",
+              "review_fix": "wild-bi3",
+              "scenarios": [
+                "Requested and graded artifacts differ",
+                "Missing margins prevent confirmatory claims",
+                "Six-candidate confusion table",
+                "No delivered update",
+                "Multiple attempts do not inflate completion",
+                "Ineligible and unresolved cases remain visible"
+              ],
+              "shared_file_coordination": true,
+              "slice": "E1"
+            },
+            "owner": "charly.vibes@proton.me",
+            "parent": "wild-aoq",
+            "priority": 1,
+            "spec_id": "openspec/changes/add-update-evaluation-harness",
+            "status": "open",
+            "title": "Report update outcomes without hiding failures or effort",
+            "updated_at": "2026-10-08T14:05:16Z"
+          },
+          {
+            "acceptance_criteria": "Fixture runs replay with complete records, misclassified ranges exercise real updates, attempts do not inflate completion, and all arms have equal protection and budgets.",
+            "comment_count": 0,
+            "created_at": "2026-10-08T13:18:32Z",
+            "created_by": "charly vibes",
+            "dependency_count": 0,
+            "dependent_count": 1,
+            "description": "## Scope\n\nDeliver add-update-evaluation-harness through the child outcome slices. Source: openspec/changes/add-update-evaluation-harness/proposal.md, design.md and tasks.md. This epic is a roll-up, not an executable XL task. Existing proposal review status is preserved; creating tickets does not start runtime work.\n\n## Success Criteria\n\nAll child outcomes and the final scenario-conformance review are complete; actual runtime tests cover every proposed scenario; deployed specification integration and CI pass. Do not close comparative research or broad native-platform conformance merely because this bounded epic completes.\n",
+            "design": "openspec/changes/add-update-evaluation-harness/proposal.md",
+            "id": "wild-aoq",
+            "issue_type": "epic",
+            "labels": [
+              "complexity:xl",
+              "design",
+              "proposal-pending"
+            ],
+            "metadata": {
+              "base_commit": "ec45ee7f5fde23f6210c7398a00be3e1ef2fb4e5",
+              "complexity": "XL",
+              "container_only": true,
+              "files": [
+                "openspec/changes/add-update-evaluation-harness/"
+              ],
+              "lane": "DESIGN",
+              "review_fix": "wild-bi3"
+            },
+            "notes": "Proposal has 11 future scenarios. Fixture/record work can start independently after approval; connecting end-to-end runs requires wild-mh5 and wild-nic. No full dependency on those issues so independent fixture work remains available.\nOutcome slices created at bca2ec11bb63bc11b75765847c784e301ecfb003:\nwild-aoq.1: Report update outcomes without hiding failures or effort\nwild-aoq.2: Replay independently graded Cargo range-misclassification cases\nwild-aoq.3: Compare all four arms under equal authority and protected grading\nwild-aoq.4: Publish a reproducible fixture comparison with honest scope limits\nDependencies are wired at child level. Review/approval status is unchanged. Child meters name planned tests; missing test files are not existing verification.\nIssue-review at bca2ec1 completed: NEEDS_UPDATES, 3 MEDIUM and 1 grouped LOW finding, no CRITICAL/HIGH. Review: .wai/projects/software-updates/reviews/2026-10-08-issue-review.md. Follow-up wild-bi3 covers initial-fixture prerequisite scope, integration versus REVIEW ownership, dynamic-result scenario ownership, and shared-file coordination. Original child scopes/dependencies unchanged by the review.\nReview corrections applied for wild-bi3. Existing release integration tickets now use DESIGN; independent REVIEW children inspect delivered/archived results: wild-aoq.4 -> wild-aoq.6. New narrow fixture ticket wild-aoq.5 starts independently of summary metrics; wild-aoq.2 retains full-cohort ownership, and wild-aoq.3 owns actual dynamic-treatment retention.",
+            "owner": "charly.vibes@proton.me",
+            "priority": 1,
+            "status": "open",
+            "title": "Implement the controlled update evaluation harness",
+            "updated_at": "2026-10-08T14:05:14Z"
+          },
+          {
+            "acceptance_criteria": "Real fixtures complete a compatible out-of-range update, reject an incompatible in-range candidate, retain constraints, and refuse changed commitments or wrong selected targets.",
+            "comment_count": 0,
+            "created_at": "2026-10-08T13:18:32Z",
+            "created_by": "charly vibes",
+            "dependency_count": 0,
+            "dependent_count": 1,
+            "description": "## Scope\n\nDeliver add-consumer-update-workflow through the child outcome slices. Source: openspec/changes/add-consumer-update-workflow/proposal.md, design.md and tasks.md. This epic is a roll-up, not an executable XL task. Existing proposal review status is preserved; creating tickets does not start runtime work.\n\n## Success Criteria\n\nAll child outcomes and the final scenario-conformance review are complete; actual runtime tests cover every proposed scenario; deployed specification integration and CI pass. Do not close comparative research or broad native-platform conformance merely because this bounded epic completes.\n",
+            "design": "openspec/changes/add-consumer-update-workflow/proposal.md",
+            "id": "wild-nic",
+            "issue_type": "epic",
+            "labels": [
+              "complexity:xl",
+              "design",
+              "proposal-pending"
+            ],
+            "metadata": {
+              "base_commit": "ec45ee7f5fde23f6210c7398a00be3e1ef2fb4e5",
+              "complexity": "XL",
+              "container_only": true,
+              "files": [
+                "openspec/changes/add-consumer-update-workflow/"
+              ],
+              "lane": "DESIGN",
+              "review_fix": "wild-bi3"
+            },
+            "notes": "Proposal has 12 future runtime scenarios. Requires wild-mh5; explicit target, plan authority, actual Cargo closure and pinned delivered diff. Approval pending.\nOutcome slices created at bca2ec11bb63bc11b75765847c784e301ecfb003:\nwild-nic.1: Propose an exact dependency update without editing the application\nwild-nic.2: Resolve and inspect the authorized target in an isolated workspace\nwild-nic.3: Deliver a validated pinned direct update beyond the original range\nwild-nic.4: Validate a supplied migration without rewriting its intended outcomes\nwild-nic.5: Verify the update workflow satisfies its 12 runtime scenarios\nDependencies are wired at child level. Review/approval status is unchanged. Child meters name planned tests; missing test files are not existing verification.\nSupersedes the earlier whole-epic wild-mh5 prerequisite: planning waits only for the initial local protocol; actual delivery/conformance depend on the needed checking slices. This preserves early work without weakening final checks.\nIssue-review at bca2ec1 completed: NEEDS_UPDATES, 3 MEDIUM and 1 grouped LOW finding, no CRITICAL/HIGH. Review: .wai/projects/software-updates/reviews/2026-10-08-issue-review.md. Follow-up wild-bi3 covers initial-fixture prerequisite scope, integration versus REVIEW ownership, dynamic-result scenario ownership, and shared-file coordination. Original child scopes/dependencies unchanged by the review.\nReview corrections applied for wild-bi3. Existing release integration tickets now use DESIGN; independent REVIEW children inspect delivered/archived results: wild-nic.5 -> wild-nic.6.",
+            "owner": "charly.vibes@proton.me",
+            "priority": 1,
+            "status": "open",
+            "title": "Implement the opt-in consumer update workflow",
+            "updated_at": "2026-10-08T14:05:14Z"
+          },
+          {
+            "acceptance_criteria": "Approved proposal scenarios have executable runtime coverage; repeated pinned inputs agree; gaps and unauthorized obligation changes cannot yield scoped acceptance.",
+            "comment_count": 0,
+            "created_at": "2026-10-08T13:18:31Z",
+            "created_by": "charly vibes",
+            "dependency_count": 0,
+            "dependent_count": 0,
+            "description": "## Scope\n\nDeliver add-local-contract-checking through the child outcome slices. Source: openspec/changes/add-local-contract-checking/proposal.md, design.md and tasks.md. This epic is a roll-up, not an executable XL task. Existing proposal review status is preserved; creating tickets does not start runtime work.\n\n## Success Criteria\n\nAll child outcomes and the final scenario-conformance review are complete; actual runtime tests cover every proposed scenario; deployed specification integration and CI pass. Do not close comparative research or broad native-platform conformance merely because this bounded epic completes.\n",
+            "design": "openspec/changes/add-local-contract-checking/proposal.md",
+            "id": "wild-mh5",
+            "issue_type": "epic",
+            "labels": [
+              "complexity:xl",
+              "design",
+              "proposal-pending"
+            ],
+            "metadata": {
+              "base_commit": "ec45ee7f5fde23f6210c7398a00be3e1ef2fb4e5",
+              "complexity": "XL",
+              "container_only": true,
+              "files": [
+                "openspec/changes/add-local-contract-checking/"
+              ],
+              "lane": "DESIGN",
+              "review_fix": "wild-bi3"
+            },
+            "notes": "Proposal has 13 future runtime scenarios. Rust/Cargo rust-cargo-local-1 profile is the proposed initial scope. Approval pending; broad wild-3rr remains open.\nOutcome slices created at bca2ec11bb63bc11b75765847c784e301ecfb003:\nwild-mh5.1: Extract Rust contracts with deterministic identities and visible gaps\nwild-mh5.2: Check consumer-specific updates without hiding unresolved demand\nwild-mh5.3: Keep candidate edits from weakening accepted obligations\nwild-mh5.4: Check authored behavior against the actual candidate artifact\nwild-mh5.5: Verify the local checker satisfies its 13 runtime scenarios\nDependencies are wired at child level. Review/approval status is unchanged. Child meters name planned tests; missing test files are not existing verification.\nIssue-review at bca2ec1 completed: NEEDS_UPDATES, 3 MEDIUM and 1 grouped LOW finding, no CRITICAL/HIGH. Review: .wai/projects/software-updates/reviews/2026-10-08-issue-review.md. Follow-up wild-bi3 covers initial-fixture prerequisite scope, integration versus REVIEW ownership, dynamic-result scenario ownership, and shared-file coordination. Original child scopes/dependencies unchanged by the review.\nReview corrections applied for wild-bi3. Existing release integration tickets now use DESIGN; independent REVIEW children inspect delivered/archived results: wild-mh5.5 -> wild-mh5.6.",
+            "owner": "charly.vibes@proton.me",
+            "priority": 1,
+            "status": "open",
+            "title": "Implement bounded local contract checking",
+            "updated_at": "2026-10-08T14:05:14Z"
+          },
+          {
+            "assignee": "charly vibes",
+            "comment_count": 0,
+            "created_at": "2026-10-07T17:42:20Z",
+            "created_by": "charly vibes",
+            "dependency_count": 0,
+            "dependent_count": 1,
+            "description": "Rule-of-5 review of commit 502690e found three HIGH and two MEDIUM findings. Preserve the existing mining/authoring matrix as a technical subdecision; compare entry products against the original easier-update objective. Add an opt-in end-to-end out-of-range candidate experiment, direct-update versus migration outcomes, common protected baselines across experiment arms, outcome-based evidence-reuse comparisons, and explicit accept/reject/unknown/error metric denominators. See .wai/projects/agentic-adoption/reviews/2026-10-07-rule-of-5.md. HIGH findings were evidence-checked with TypeSafe; MEDIUM findings remain UNVERIFIED. Do not change runtime semantics without the OpenSpec workflow.",
+            "id": "wild-6ig",
+            "issue_type": "task",
+            "labels": [
+              "review-required"
+            ],
+            "metadata": {
+              "correction_status": "applied",
+              "review_reason": "product_alignment_verifier_confidence_below_skill_gate"
+            },
+            "notes": "All five content corrections applied: new software-updates product matrix and design; original agentic-adoption matrix is supporting technical scope; equal protected enforcement A-D; outcome-based neutral reuse ratings; explicit confusion table/denominators; update-specific E3/E7 and real opt-in out-of-range E5. Resolution record: .wai/projects/agentic-adoption/reviews/2026-10-07-rule-of-5-resolution.md. Mechanical checks pass. TypeSafe correction checks: DRAFT-001 verified choice confidence 0.75 (below required 0.8, REVIEW_REQUIRED); CORR-001 0.96; EDGE-001 0.97. MEDIUM corrections inspected locally, not submitted per cap. Product-alignment review remains flagged under the invoked skill; do not treat this as unimplemented corrections or re-request edit authorization.",
+            "owner": "charly.vibes@proton.me",
+            "priority": 1,
+            "started_at": "2026-10-07T21:53:24Z",
+            "status": "open",
+            "title": "Re-anchor adoption matrix and experiments in contract-checked software updates",
+            "updated_at": "2026-10-07T22:04:30Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-12-24T19:45:42Z",
+            "created_by": "charly vibes",
+            "dependency_count": 0,
+            "dependent_count": 0,
+            "description": "Fleet rollout (DDL-3jm9): adopt the standard gate, wire just ci + CI bootstrap on ddl 0.15.2, prove gate green in CI, merge.",
+            "id": "wild-qhy",
+            "issue_type": "task",
+            "labels": [
+              "afk",
+              "complexity:s"
+            ],
+            "metadata": {
+              "estimate_minutes": 30,
+              "lane": "afk"
+            },
+            "owner": "charly.vibes@proton.me",
+            "priority": 2,
+            "status": "open",
+            "title": "Enroll wild in ddl gates standard",
+            "updated_at": "2026-12-24T19:45:45Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-10-07T17:02:08Z",
+            "created_by": "charly vibes",
+            "dependencies": [
+              {
+                "created_at": "2026-10-07T17:42:39Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "wild-6ig",
+                "issue_id": "wild-1xk",
+                "metadata": "{}",
+                "type": "blocks"
+              },
+              {
+                "created_at": "2026-10-08T13:19:15Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "wild-nic",
+                "issue_id": "wild-1xk",
+                "metadata": "{}",
+                "type": "blocks"
+              },
+              {
+                "created_at": "2026-10-08T13:19:15Z",
+                "created_by": "charly vibes",
+                "depends_on_id": "wild-aoq",
+                "issue_id": "wild-1xk",
+                "metadata": "{}",
+                "type": "blocks"
+              }
+            ],
+            "dependency_count": 3,
+            "dependent_count": 0,
+            "description": "The viability evaluation found that the recorded Python v2 experiment missed 3 of 4 failing combinations while declared version ranges missed 1 of 4; aggregate accuracy conceals this safety tradeoff. Freeze extractors before evaluation, split held-out projects/releases from development data, and compare host ranges plus CI, ecosystem compatibility tools, and Wild as an additional check. Where practical use Nix to pin build and oracle environments. Report missed breakages, false blocks, Unknown rate, coverage, execution cost, and human contract-maintenance time separately. This is a validation requirement for the value proposition, not evidence that the future v1 runtime has the prototype failure rates.",
+            "id": "wild-1xk",
+            "issue_type": "task",
+            "notes": "Agentic adoption protocol now specified in .wai/projects/agentic-adoption/designs/2026-10-07-mined-and-authored.md. E1 mining determinism/completeness, E2 human/agent obligation usefulness, E3 equal-budget arms A-D with independent outcomes, E4 resistance to candidate edits of acceptance criteria, E5 demand-scoped value, E6 cross-session integration, E7 four-week adoption. Thresholds are provisional; experiments have not run. Use existing CI with agent-generated tests as the strong baseline, freeze held-out evaluation, and report correctness, Unknown/refusal rates, human minutes, and total cost separately.\nAll five design corrections have been applied. Product matrix: .wai/projects/software-updates/designs/matrix; shared corrected protocol remains .wai/projects/agentic-adoption/designs/2026-10-07-mined-and-authored.md. Experimental arms share trusted enforcement and opt-in range-change authority; E3/E5 now measure actual pinned updates and migrations, with explicit outcome denominators. wild-6ig remains open only for the skill-required human review flag on product alignment (TypeSafe correction confidence 0.75 < 0.8); see resolution record.",
+            "owner": "charly.vibes@proton.me",
+            "priority": 2,
+            "status": "open",
+            "title": "Validate Wild upgrade decisions on a held-out corpus against existing checks",
+            "updated_at": "2026-10-07T22:04:30Z"
+          },
+          {
+            "comment_count": 0,
+            "created_at": "2026-10-06T15:38:26Z",
+            "created_by": "charly vibes",
+            "dependency_count": 0,
+            "dependent_count": 0,
+            "description": "The repaired specifications define intended behavior, not a completed wild tool. Implement the v1 canonical reader, semantic schema validation, subtype/accretion checker, certificate closure/proof verifier, policy/cache evaluation, and coordinated deployment interfaces against the explicit design acceptance cases. Existing gates validate document structure and the smaller prototypes only.",
+            "id": "wild-3rr",
+            "issue_type": "feature",
+            "labels": [
+              "complexity:l",
+              "design"
+            ],
+            "notes": "Bounded initial runtime slices proposed under wild-mh5 (local checking) and wild-nic (consumer updates); wild-aoq owns measurement infrastructure. These do not complete full registry/certificate/deployment conformance. See the three active OpenSpec changes.",
+            "owner": "charly.vibes@proton.me",
+            "priority": 2,
+            "status": "open",
+            "title": "Implement runtime conformance for the wild v1 design contracts",
+            "updated_at": "2026-10-08T13:31:39Z"
+          }
+        ]
+      },
+      {
+        "name": "git",
+        "observed_at": "2026-12-24T19:46:05.452522127+00:00",
+        "staleness": "fresh",
+        "payload": {
+          "ahead": null,
+          "behind": null,
+          "branch": "feat/standard-gate-enroll",
+          "dirty_files": 22,
+          "upstream_detail": "no upstream configured for this branch"
+        }
+      },
+      {
+        "name": "openspec",
+        "observed_at": "2026-12-24T19:46:05.633762917+00:00",
+        "staleness": "fresh",
+        "payload": {
+          "active_changes": 6,
+          "changes": [
+            {
+              "completedTasks": 13,
+              "lastModified": "2026-11-27T23:21:19.285Z",
+              "name": "widen-method-receiver-demands",
+              "status": "complete",
+              "totalTasks": 13
+            },
+            {
+              "completedTasks": 0,
+              "lastModified": "2026-11-27T22:02:08.068Z",
+              "name": "add-external-crate-awareness",
+              "status": "in-progress",
+              "totalTasks": 13
+            },
+            {
+              "completedTasks": 13,
+              "lastModified": "2026-11-27T21:55:17.060Z",
+              "name": "add-declared-bump-derivation",
+              "status": "in-progress",
+              "totalTasks": 14
+            },
+            {
+              "completedTasks": 3,
+              "lastModified": "2026-11-27T21:47:04.879Z",
+              "name": "add-wild-contract-bundle-convention",
+              "status": "in-progress",
+              "totalTasks": 10
+            },
+            {
+              "completedTasks": 9,
+              "lastModified": "2026-11-16T15:43:06.242Z",
+              "name": "add-conveys-clause",
+              "status": "complete",
+              "totalTasks": 9
+            },
+            {
+              "completedTasks": 8,
+              "lastModified": "2026-11-16T15:43:06.242Z",
+              "name": "add-on-absent-fallible",
+              "status": "complete",
+              "totalTasks": 8
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

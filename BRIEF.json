@@ -1,25 +1,25 @@
 {
   "ok": true,
   "envelope_version": "0.1",
-  "cli_version": "0.5.0",
+  "cli_version": "0.5.1",
   "envelope_kind": "ok",
   "data": {
     "schema_version": "brief.v1",
-    "as_of": "2026-12-15",
-    "generated_at": "2026-12-15T18:49:16.259951240Z",
+    "as_of": "2026-12-24",
+    "generated_at": "2026-12-24T19:46:04.673555272Z",
     "sources": [
       {
         "name": "beads",
-        "status": "missing",
-        "observed_at": null,
-        "staleness": "unknown",
-        "detail": ".beads/issues.jsonl does not exist"
+        "status": "present",
+        "observed_at": "2026-12-24T19:45:45Z",
+        "staleness": "fresh",
+        "detail": null
       },
       {
         "name": "git",
         "status": "present",
-        "observed_at": "2026-12-15T18:49:15Z",
-        "staleness": "fresh",
+        "observed_at": "2026-12-15T20:02:28Z",
+        "staleness": "stale",
         "detail": null
       },
       {
@@ -50,65 +50,360 @@
     },
     "purpose_lite": null,
     "focus": [],
-    "in_flight": [],
-    "blocked": [],
-    "next": [],
+    "in_flight": [
+      {
+        "id": "wild-6ig",
+        "title": "Re-anchor adoption matrix and experiments in contract-checked software updates",
+        "status": "open",
+        "priority": 1,
+        "blocked_by": [],
+        "age_days": 78,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "wild-aoq",
+        "title": "Implement the controlled update evaluation harness",
+        "status": "open",
+        "priority": 1,
+        "blocked_by": [],
+        "age_days": 77,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "wild-aoq.1",
+        "title": "Report update outcomes without hiding failures or effort",
+        "status": "open",
+        "priority": 1,
+        "blocked_by": [],
+        "age_days": 77,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "wild-aoq.2",
+        "title": "Replay independently graded Cargo range-misclassification cases",
+        "status": "open",
+        "priority": 1,
+        "blocked_by": [
+          "wild-aoq.1",
+          "wild-aoq.5"
+        ],
+        "age_days": 77,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "wild-aoq.3",
+        "title": "Compare all four arms under equal authority and protected grading",
+        "status": "open",
+        "priority": 1,
+        "blocked_by": [
+          "wild-aoq.1",
+          "wild-aoq.2",
+          "wild-mh5.4",
+          "wild-nic.4"
+        ],
+        "age_days": 77,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "wild-aoq.4",
+        "title": "Deliver the reproducible evaluation report and integrated capability",
+        "status": "open",
+        "priority": 1,
+        "blocked_by": [
+          "wild-aoq.3",
+          "wild-nic.5"
+        ],
+        "age_days": 77,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "wild-aoq.5",
+        "title": "Replay minimal independent Rust update and protection cases",
+        "status": "open",
+        "priority": 1,
+        "blocked_by": [],
+        "age_days": 77,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "wild-aoq.6",
+        "title": "Independently audit the delivered evaluation comparison",
+        "status": "open",
+        "priority": 1,
+        "blocked_by": [
+          "wild-aoq.4"
+        ],
+        "age_days": 77,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "wild-mh5",
+        "title": "Implement bounded local contract checking",
+        "status": "open",
+        "priority": 1,
+        "blocked_by": [],
+        "age_days": 77,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "wild-mh5.1",
+        "title": "Extract Rust contracts with deterministic identities and visible gaps",
+        "status": "open",
+        "priority": 1,
+        "blocked_by": [
+          "wild-aoq.5"
+        ],
+        "age_days": 77,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "wild-mh5.2",
+        "title": "Check consumer-specific updates without hiding unresolved demand",
+        "status": "open",
+        "priority": 1,
+        "blocked_by": [
+          "wild-mh5.1"
+        ],
+        "age_days": 77,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "wild-mh5.3",
+        "title": "Keep candidate edits from weakening accepted obligations",
+        "status": "open",
+        "priority": 1,
+        "blocked_by": [
+          "wild-mh5.2"
+        ],
+        "age_days": 77,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "wild-mh5.4",
+        "title": "Check authored behavior against the actual candidate artifact",
+        "status": "open",
+        "priority": 1,
+        "blocked_by": [
+          "wild-mh5.3"
+        ],
+        "age_days": 77,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "wild-mh5.5",
+        "title": "Deliver the local checker with verified runtime conformance",
+        "status": "open",
+        "priority": 1,
+        "blocked_by": [
+          "wild-mh5.4"
+        ],
+        "age_days": 77,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "wild-mh5.6",
+        "title": "Independently audit the delivered local checker",
+        "status": "open",
+        "priority": 1,
+        "blocked_by": [
+          "wild-mh5.5"
+        ],
+        "age_days": 77,
+        "reason": null,
+        "confirmed_at": null
+      }
+    ],
+    "blocked": [
+      {
+        "id": "wild-aoq.2",
+        "title": "Replay independently graded Cargo range-misclassification cases",
+        "status": "open",
+        "priority": 1,
+        "blocked_by": [
+          "wild-aoq.1",
+          "wild-aoq.5"
+        ],
+        "age_days": 77,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "wild-aoq.3",
+        "title": "Compare all four arms under equal authority and protected grading",
+        "status": "open",
+        "priority": 1,
+        "blocked_by": [
+          "wild-aoq.1",
+          "wild-aoq.2",
+          "wild-mh5.4",
+          "wild-nic.4"
+        ],
+        "age_days": 77,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "wild-aoq.4",
+        "title": "Deliver the reproducible evaluation report and integrated capability",
+        "status": "open",
+        "priority": 1,
+        "blocked_by": [
+          "wild-aoq.3",
+          "wild-nic.5"
+        ],
+        "age_days": 77,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "wild-aoq.6",
+        "title": "Independently audit the delivered evaluation comparison",
+        "status": "open",
+        "priority": 1,
+        "blocked_by": [
+          "wild-aoq.4"
+        ],
+        "age_days": 77,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "wild-mh5.1",
+        "title": "Extract Rust contracts with deterministic identities and visible gaps",
+        "status": "open",
+        "priority": 1,
+        "blocked_by": [
+          "wild-aoq.5"
+        ],
+        "age_days": 77,
+        "reason": null,
+        "confirmed_at": null
+      }
+    ],
+    "next": [
+      {
+        "id": "wild-6ig",
+        "title": "Re-anchor adoption matrix and experiments in contract-checked software updates",
+        "status": "open",
+        "priority": 1,
+        "blocked_by": [],
+        "age_days": 78,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "wild-aoq",
+        "title": "Implement the controlled update evaluation harness",
+        "status": "open",
+        "priority": 1,
+        "blocked_by": [],
+        "age_days": 77,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "wild-aoq.1",
+        "title": "Report update outcomes without hiding failures or effort",
+        "status": "open",
+        "priority": 1,
+        "blocked_by": [],
+        "age_days": 77,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "wild-aoq.5",
+        "title": "Replay minimal independent Rust update and protection cases",
+        "status": "open",
+        "priority": 1,
+        "blocked_by": [],
+        "age_days": 77,
+        "reason": null,
+        "confirmed_at": null
+      },
+      {
+        "id": "wild-mh5",
+        "title": "Implement bounded local contract checking",
+        "status": "open",
+        "priority": 1,
+        "blocked_by": [],
+        "age_days": 77,
+        "reason": null,
+        "confirmed_at": null
+      }
+    ],
     "parked": [],
     "needs_retriage": [],
     "recent": [
+      {
+        "sha": "2dc1d5d8e41374618ad601c9d09d52757000eebb",
+        "committed_at": "2026-12-15T20:02:28Z",
+        "subject": "Merge pull request #2 from charly-vibes/feat/fleet-pass-0.15.0",
+        "outcome": null
+      },
+      {
+        "sha": "d4e66f3ea8a9acd4f1366e1f307d34234cf36d9c",
+        "committed_at": "2026-12-15T19:57:21Z",
+        "subject": "ci: drop the manual specodelic alias shim - ddl 0.15.0+ installs both names natively (cp same-file failed)",
+        "outcome": null
+      },
+      {
+        "sha": "ffcc897829fbcd4daf56299b281ab03989534304",
+        "committed_at": "2026-12-15T19:38:08Z",
+        "subject": "chore: micro-pass - bajan 0.4.2, ddl 0.15.1 bootstrap, wai relocation symlink",
+        "outcome": null
+      },
+      {
+        "sha": "1afc8536eac44afcf5f3ad96420befd710a8e70d",
+        "committed_at": "2026-12-15T18:49:16Z",
+        "subject": "chore(ddl): relocate tool state into .ddl/",
+        "outcome": null
+      },
       {
         "sha": "8b96500c8d62db1e48c8e9ec096868261670bee5",
         "committed_at": "2026-12-15T18:49:15Z",
         "subject": "chore: fleet pass - ddl 0.15.0, verified bajan/kaya/podras releases, retire versions.ddl.toml, drop unverified escape",
         "outcome": null
-      },
-      {
-        "sha": "82bbb09bde241189bfb353f4e48ea143eb43f93d",
-        "committed_at": "2026-12-15T15:46:53Z",
-        "subject": "Merge pull request #1 from charly-vibes/feat/ddl-5f0m-env-rollout",
-        "outcome": null
-      },
-      {
-        "sha": "934717fb9495ebfea061ffbe431d88bba0de780b",
-        "committed_at": "2026-12-15T15:42:21Z",
-        "subject": "ci: drop the shim-chain diagnostics — the alias shim was the fix",
-        "outcome": null
-      },
-      {
-        "sha": "bf6e88b53c25a7d013a0b0c337f9a1fcb0c12848",
-        "committed_at": "2026-12-15T15:37:19Z",
-        "subject": "ci: provide the specodelic alias shim — ddl installs it only as spk, the corpus gate spawns specodelic",
-        "outcome": null
-      },
-      {
-        "sha": "33fb453711efa7f162076184b365c9e27192d231",
-        "committed_at": "2026-12-15T15:31:33Z",
-        "subject": "ci: add shim-chain diagnostics + exec-mode guard to the provision step (openspec spawn follow-up)",
-        "outcome": null
       }
     ],
     "health": {
-      "status": "unknown",
-      "basis": "none",
-      "signals": [],
+      "status": "amber",
+      "basis": "signals",
+      "signals": [
+        {
+          "kind": "orphan_commits",
+          "reason": "12 commits in the 14-day window link no tracker id or open work-item path: 1afc8536eac44afcf5f3ad96420befd710a8e70d (chore(ddl): relocate tool state into .ddl/); 33fb453711efa7f162076184b365c9e27192d231 (ci: add shim-chain diagnostics + exec-mode guard to the provision step (openspec spawn follow-up)); 5e9578e8970fb018d3ff665693bb0c9846e2bb58 (chore: bump ddl pin to 0.14.3 (coordinated fleet bump, npm-bind wrapper fix)); 6b84d1c0e4d3abbac99e0aef709989678411b3ae (chore(corpus): add scenario bindings tables for specodelic 0.16.0 (pin bump follow-through)); 8b96500c8d62db1e48c8e9ec096868261670bee5 (chore: fleet pass - ddl 0.15.0, verified bajan/kaya/podras releases, retire versions.ddl.toml, drop unverified escape); 8d8d1de1737a4ea9246893bf3b1139e7565619ac (chore: declare the tool environment and convert CI to the lock (DDL-5f0m)); 934717fb9495ebfea061ffbe431d88bba0de780b (ci: drop the shim-chain diagnostics — the alias shim was the fix); ac931131547255ed9195a85d435d5be6c748b52b (fix(ci): create ~/.cargo-gates/bin before the lefthook install — the removed cargo-install step implicitly created it); bf6e88b53c25a7d013a0b0c337f9a1fcb0c12848 (ci: provide the specodelic alias shim — ddl installs it only as spk, the corpus gate spawns specodelic); d4e66f3ea8a9acd4f1366e1f307d34234cf36d9c (ci: drop the manual specodelic alias shim - ddl 0.15.0+ installs both names natively (cp same-file failed)); e5294498402456eb50f5cb9fe616039e7b649024 (chore(gates): arm EGRP gates via ddl init --gates (DDL-c0a9.11)); ffcc897829fbcd4daf56299b281ab03989534304 (chore: micro-pass - bajan 0.4.2, ddl 0.15.1 bootstrap, wai relocation symlink)"
+        }
+      ],
       "owner": null,
-      "reason": null
+      "reason": "orphan_commits: 12 commits in the 14-day window link no tracker id or open work-item path: 1afc8536eac44afcf5f3ad96420befd710a8e70d (chore(ddl): relocate tool state into .ddl/); 33fb453711efa7f162076184b365c9e27192d231 (ci: add shim-chain diagnostics + exec-mode guard to the provision step (openspec spawn follow-up)); 5e9578e8970fb018d3ff665693bb0c9846e2bb58 (chore: bump ddl pin to 0.14.3 (coordinated fleet bump, npm-bind wrapper fix)); 6b84d1c0e4d3abbac99e0aef709989678411b3ae (chore(corpus): add scenario bindings tables for specodelic 0.16.0 (pin bump follow-through)); 8b96500c8d62db1e48c8e9ec096868261670bee5 (chore: fleet pass - ddl 0.15.0, verified bajan/kaya/podras releases, retire versions.ddl.toml, drop unverified escape); 8d8d1de1737a4ea9246893bf3b1139e7565619ac (chore: declare the tool environment and convert CI to the lock (DDL-5f0m)); 934717fb9495ebfea061ffbe431d88bba0de780b (ci: drop the shim-chain diagnostics — the alias shim was the fix); ac931131547255ed9195a85d435d5be6c748b52b (fix(ci): create ~/.cargo-gates/bin before the lefthook install — the removed cargo-install step implicitly created it); bf6e88b53c25a7d013a0b0c337f9a1fcb0c12848 (ci: provide the specodelic alias shim — ddl installs it only as spk, the corpus gate spawns specodelic); d4e66f3ea8a9acd4f1366e1f307d34234cf36d9c (ci: drop the manual specodelic alias shim - ddl 0.15.0+ installs both names natively (cp same-file failed)); e5294498402456eb50f5cb9fe616039e7b649024 (chore(gates): arm EGRP gates via ddl init --gates (DDL-c0a9.11)); ffcc897829fbcd4daf56299b281ab03989534304 (chore: micro-pass - bajan 0.4.2, ddl 0.15.1 bootstrap, wai relocation symlink)"
     },
     "truncation": {
       "applied": true,
       "omitted_counts": {
+        "blocked": 12,
+        "in_flight": 10,
+        "next": 3,
         "recent": 195
       }
     },
-    "head_sha": "8b96500c8d62db1e48c8e9ec096868261670bee5",
-    "source_hash": "6e9c223911f9fcadf627d37d0c2e0f761ab1194ad7a79e1df33014e02637bab5",
-    "warnings": [
-      {
-        "source": "beads",
-        "code": "beads_missing",
-        "detail": "missing .beads/issues.jsonl"
-      }
-    ]
+    "head_sha": "2dc1d5d8e41374618ad601c9d09d52757000eebb",
+    "source_hash": "e35273b4e7c93ca6954395499af28ec8549ca7cd342d62a9bb33db9c8dd179ff",
+    "warnings": []
   },
   "warnings": [],
   "hints": [],
